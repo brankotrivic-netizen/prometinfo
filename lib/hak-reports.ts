@@ -3,32 +3,32 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "28.11.2026. 13:29",
-  "text": "Snijeg ili susnježica mjestimice padaju na cestama u unutrašnjosti. Kolnici su mjestimice mokri ili vlažni i skliski, a zbog niskih temperatura moguća je poledica, osobito na mostovima i nadvožnjacima. Ponegdje ima magle. Zbog jakog vjetra vozi se uz zabrane i ograničenja za pojedine skupine vozila na cestama u priobalju ( opširnije u izvješću ). Vozačima savjetujemo da zbog otežanih uvjeta za vožnju brzinu i način vožnje prilagode trenutačnim vremenskim uvjetima, pripaze na sigurnosnu udaljenost između vozila i na put ne kreću bez obavezne zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: na zagrebačkoj obilaznici (A3) na prilazu zoni radova između čvora Jakuševec i Mosta Sava u smjeru Lipovca, …"
+  "updated": "28.11.2026. 20:55",
+  "text": "U unutrašnjosti mjestimice pada snijeg ili susnježica. Kolnici su mjestimice mokri ili vlažni i skliski, a zbog niskih temperatura moguća je poledica, osobito na mostovima i nadvožnjacima. Ponegdje ima magle. Zbog jakog vjetra vozi se uz zabrane i ograničenja za pojedine skupine vozila na cestama u priobalju ( opširnije u izvješću ). Vozačima savjetujemo da zbog otežanih uvjeta za vožnju brzinu i način vožnje prilagode trenutačnim vremenskim uvjetima, pripaze na sigurnosnu udaljenost između vozila i na put ne kreću bez obavezne zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: zbog prometne nesreće na državnoj cesti DC56 u mjestu Ramljane vozila se propuštaju naizmjence uz regulaciju prometne pol…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "28.11.2026. 13:19",
+  "updated": "28.11.2026. 19:40",
   "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "28.11.2026. 13:19",
-  "text": "Zbog nepovoljnih vremenskih uvjeta u prekidu su: trajektne linije: Porozina-Brestova, Prizna-Žigljen , Šibenik-Kaprije-Žirje katamaranske linije: Split-Bol-Jelsa, Novalja-Rab-Rijeka , Mali Lošinj-Cres-Rijeka , Pula-Zadar-Pula i Šibenik–Žirje–Kaprije brodska linija: Mali Lošinj-Unije-Susak Izmjene u redu plovidbe: 28. studenog katamaranska linija 9403 Zadar - Molat - Brgulje - Zapuntel - Ist - Zadar bez pristajanja u luku Zapuntel 28. studenog trajekt na liniji Dubrovnik-Koločep-Lopud-Suđurađ plovi po redu plovidbe za petak 29. studenog trajekt iz luke Split za luku Stari Grad isplovit će u 21:00, umjesto u 20:30 sati Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p u…"
+  "updated": "28.11.2026. 19:04",
+  "text": "Zbog nepovoljnih vremenskih uvjeta u prekidu su: trajektne linije: Porozina-Brestova, Prizna-Žigljen , Šibenik-Kaprije-Žirje katamaranske linije: Split-Bol-Jelsa, Novalja-Rab-Rijeka , Mali Lošinj-Cres-Rijeka , Pula-Zadar-Pula i Šibenik–Žirje–Kaprije brodska linija: Mali Lošinj-Unije-Susak Izmjene u redu plovidbe: Trajektna linija 632 Sućuraj - Drvenik s polaskom iz luke Sućuraj u 21:30 sati te povratkom iz luke Drvenik u 22:10 sati - u prekidu sutra, 29. studenog, trajekt na liniji Sućuraj - Drvenik s polaskom iz luke Sućuraj u 07:30 sati te povratkom iz luke Drvenik 08:15 sati - u prekidu ; linija će biti uspostavljena u 10:20 sati (umjesto 09:30 sati) iz luke Sućuraj zbog vremenskih nepril…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "28.11.2026. 13:19",
+  "updated": "28.11.2026. 18:06",
   "text": "Stanje u željezničkom putničkom prometu 27. studenoga 2026. u 8.00 sati Od 26. studenoga do 11. prosinca 2026., od ponedjeljka do petka, uvodi se vlak 18250 Sesvete 7.05 – Zagreb GK 7.22. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Koprivnica umjesto vlaka 2251 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Sveti Ivan Žabno putnike vlakova 2381, 2383 i 2385 od ponedjeljka …"
  },
  {
   "title": "Ograničenja za teretna vozila",
-  "updated": "28.11.2026. 05:22",
+  "updated": "28.11.2026. 18:06",
   "text": "NAREDBU O OGRANIČENJU PROMETA NA CESTAMA I. Ograničava se promet teretnim automobilima s ili bez prikolice čija najveća dopuštena masa prelazi 7,5 tona, vozilima koja su sama ili s priključnim vozilima dulja od 14 m (u daljnjem tekstu: teretni automobili), traktorima, zaprežnim vozilima, radnim vozilima i drugim strojevima te vozilima koji se na ravnoj cesti ne mogu kretati brzinom većom od 40 km/sat i vozilima za osposobljavanje kandidata za vozače (kada se obavlja obuka iz nastavnog predmeta upravljanje vozilom), na državnim trajektnim lukama Split i Zadar te na sljedećim državnim cestama: 1. na dijelu državne ceste D8, na relaciji: raskrižje s D40 (čvor Bakar) – Zadar – Split – granični p…"
  },
  {
   "title": "Prometna prognoza",
-  "updated": "28.11.2026. 07:29",
+  "updated": "28.11.2026. 18:06",
   "text": "Prometna prognoza za Hrvatsku za 29. studenoga 2026. U Gorskom kotaru i Lici mogući su susnježica i snijeg. Zbog niskih temperatura moguća je poledica, posebice na mostovima i nadvožnjacima. Vozačima savjetujemo da brzinu i način vožnje prilagode uvjetima na cestama, održavaju sigurnosni razmak između vozila i na put ne kreću bez propisne zimske opreme. Zbog olujne i orkanske bure moguća su ograničenja za pojedine skupine vozila na cestama u priobalju. Očekuju se gužve u teretnom prometu na graničnim prijelazima: Batina, Bajakovo, Tovarnik, Županja, Svilaj i Slavonski Brod te povremeno pojačan putnički promet na pojedinim graničnim prijelazima s Bosnom i Hercegovinom i Srbijom. Zbog nepovolj…"
  },
  {

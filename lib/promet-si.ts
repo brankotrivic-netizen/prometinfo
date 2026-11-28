@@ -1,51 +1,29 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-11-28T12:32:03.626Z";
+export const PROMET_SI_UPDATED = "2026-11-28T20:32:59.984Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;891541;e22b89ab-5107-4af4-9ab2-508e744acc8b",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Maribor - Ljubljana, priključek Celje center v smeri Ljubljane, dela, zaprt vozni pas.",
-  "loc": "A1-E57, Maribor - Ljubljana",
-  "lat": 46.25884,
-  "lng": 15.23281,
-  "start": "2026-11-28T06:48:44.373Z",
-  "end": "2026-11-28T15:00:00Z",
-  "ts": "2026-11-28T12:26:14.137Z"
+  "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-677, Pišece - Zg. Pohanca - Krško, Zdole - Krško, izmenično enosmerni promet, pomična zapora, rekonstrukcija vozišča, do 31. 12. 2026, med 17. in 8. uro. Popolna zapora dnevno med 8. in 17. uro.",
+  "loc": "R3-677, Pišece - Zgornja Pohanca - Krško",
+  "lat": 45.96375,
+  "lng": 15.5243,
+  "start": "2025-10-02T05:56:02.493Z",
+  "end": "2026-12-31T22:59:00Z",
+  "ts": "2026-11-28T16:00:29.643Z"
  },
  {
-  "id": "DARS;891532;f799112c-67d5-4ef3-ba0b-93469e05828d",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Karavanke - Ljubljana, pred predorom Šentvid v smeri Ljubljane, dela, zaprt vozni pas, skrajno desni.",
-  "loc": "A2-E61, Karavanke - Ljubljana",
-  "lat": 46.10303,
-  "lng": 14.46797,
-  "start": "2026-11-28T04:18:08.17Z",
-  "end": "2026-11-28T14:00:00Z",
-  "ts": "2026-11-28T11:56:14.94Z"
- },
- {
-  "id": "DARS;891544;c96d7ec3-eea5-4d32-87df-465ed2d23f9a",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Ljubljana - Karavanke, priključek Brnik - priključek Brnik v smeri Karavank, Avstrije, dela, oviran promet.",
-  "loc": "A2-E61, Ljubljana - Karavanke",
-  "lat": 46.21625,
-  "lng": 14.44333,
-  "start": "2026-11-28T07:41:02.22Z",
-  "end": "2026-11-28T17:00:38.66Z",
-  "ts": "2026-11-28T07:41:07.247Z"
- },
- {
-  "id": "DARS;891534;004e317a-4a90-4edb-9435-5e95af22934f",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Karavanke - Ljubljana, priključek Kranj vzhod - počivališče Voklo v smeri Ljubljane, dela, zaprt odstavni pas.",
-  "loc": "A2-E61, Karavanke - Ljubljana",
-  "lat": 46.23534,
-  "lng": 14.40666,
-  "start": "2026-11-28T04:36:23.073Z",
-  "end": "2026-11-28T17:00:00Z",
-  "ts": "2026-11-28T04:37:09.333Z"
+  "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R1-203, Predel - Bovec, pri trdnjavi Kluže, izmenično enosmerni promet, sanacija brežine, do 24. 12. 2026. Danes, 27. 11., popolne zapore ne bo.",
+  "loc": "R1-203, Predel - Bovec",
+  "lat": 46.36006,
+  "lng": 13.58984,
+  "start": "2026-10-05T07:34:00Z",
+  "end": "2026-12-24T16:00:00Z",
+  "ts": "2026-11-28T13:30:08.03Z"
  },
  {
   "id": "DARS;891527;6586e96e-f87c-48a6-897e-3388be5dd0cc",
