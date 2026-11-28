@@ -123,6 +123,10 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na regionalnoj cesti R-456 Priboj–Sapna zbog sanacionih radova svakog dana (osim nedjelje) u vremenu od 7 do 17 sati saobraća se usporeno, naizmjeničnim propuštanjem vozila."
    },
    {
+    "title": "Kakanj-Visoko",
+    "text": "Na regionalnoj cesti R-445 Kakanj-Visoko, zbog asfaltiranja od 07 do 15 sati obustavlja se saobraćaj na dionici Dobojski most-Separacija. Za vrijeme obustave putnička vozila mogu saobraćati lokalnom saobraćajnicom kroz naselja Koprivnica i Doboj, dok je saobraćaj teretnih vozila preusmjeren na autocestu A-1."
+   },
+   {
     "title": "Čelić-Pukiš",
     "text": "U toku su sanacioni radovi na regionalnom putu R-458 Čelić-Pukiš, zbog čega se svakim danom (osim nedjelje) u vremenu od 7 do 17 sati saobraća usporeno, jednom trakom."
    },
