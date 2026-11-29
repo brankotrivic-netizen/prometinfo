@@ -1,29 +1,18 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-11-29T12:45:21.577Z";
+export const PROMET_SI_UPDATED = "2026-11-29T20:56:23.345Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;873761;723ec33b-e020-48af-aec8-52f242b15a3a",
+  "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
   "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "RT-912, Zali log - Davča - Novaki, pri Davči, na treh odsekih, izmenično enosmerni promet, sanacije usada in brežin, do 17:00.",
-  "loc": "RT-912, Zali Log - Davča",
-  "lat": 46.18018,
-  "lng": 14.0462,
-  "start": "2026-09-01T08:05:29.417Z",
-  "end": "2026-11-29T16:00:00Z",
-  "ts": "2026-11-29T04:55:54.7Z"
- },
- {
-  "id": "DARS;891601;bbf2b1c8-c722-4ced-9362-28ef4cf918d8",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-679, Breg - Sevnica - Brestanica, v Sevnici, izmenično enosmerni promet, sanacija nivojskega prehoda, do 18:00.",
-  "loc": "R3-679, Breg - Sevnica - Brestanica",
-  "lat": 46.00543,
-  "lng": 15.3206,
-  "start": "2026-11-29T04:52:52.417Z",
-  "end": "2026-11-29T17:00:00Z",
-  "ts": "2026-11-29T04:55:21.513Z"
+  "desc": "R3-677, Pišece - Zg. Pohanca - Krško, Zdole - Krško, izmenično enosmerni promet, pomična zapora, rekonstrukcija vozišča, do 31. 12. 2026, med 17. in 8. uro. Popolna zapora dnevno med 8. in 17. uro.",
+  "loc": "R3-677, Pišece - Zgornja Pohanca - Krško",
+  "lat": 45.96375,
+  "lng": 15.5243,
+  "start": "2025-10-02T05:56:02.493Z",
+  "end": "2026-12-31T22:59:00Z",
+  "ts": "2026-11-29T16:00:40.167Z"
  },
  {
   "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
@@ -35,17 +24,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-10-05T07:34:00Z",
   "end": "2026-12-24T16:00:00Z",
   "ts": "2026-11-28T13:30:08.03Z"
- },
- {
-  "id": "DARS;891527;6586e96e-f87c-48a6-897e-3388be5dd0cc",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Maribor, priključek Ljubljana Šentjakob - priključek Domžale v smeri Celja, dela, zaprt prehitevalni pas.",
-  "loc": "A1-E57, Ljubljana - Maribor",
-  "lat": 46.09994,
-  "lng": 14.59264,
-  "start": "2026-11-27T23:04:59.737Z",
-  "end": "2026-11-29T17:00:16.167Z",
-  "ts": "2026-11-27T23:10:34.313Z"
  },
  {
   "id": "DARS;891519;f5ae8246-04b2-4235-b296-41c8eda6c1a0",
