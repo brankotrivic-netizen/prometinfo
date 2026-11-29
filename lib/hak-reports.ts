@@ -3,22 +3,22 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "28.11.2026. 20:55",
-  "text": "U unutrašnjosti mjestimice pada snijeg ili susnježica. Kolnici su mjestimice mokri ili vlažni i skliski, a zbog niskih temperatura moguća je poledica, osobito na mostovima i nadvožnjacima. Ponegdje ima magle. Zbog jakog vjetra vozi se uz zabrane i ograničenja za pojedine skupine vozila na cestama u priobalju ( opširnije u izvješću ). Vozačima savjetujemo da zbog otežanih uvjeta za vožnju brzinu i način vožnje prilagode trenutačnim vremenskim uvjetima, pripaze na sigurnosnu udaljenost između vozila i na put ne kreću bez obavezne zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: zbog prometne nesreće na državnoj cesti DC56 u mjestu Ramljane vozila se propuštaju naizmjence uz regulaciju prometne pol…"
+  "updated": "29.11.2026. 01:34",
+  "text": "U unutrašnjosti mjestimice pada snijeg ili susnježica. Kolnici su mjestimice mokri ili vlažni i skliski, a zbog niskih temperatura moguća je poledica, osobito na mostovima i nadvožnjacima. Ponegdje ima magle. Zbog jakog vjetra vozi se uz zabrane i ograničenja za pojedine skupine vozila na cestama u priobalju ( opširnije u izvješću ). Vozačima savjetujemo da zbog otežanih uvjeta za vožnju brzinu i način vožnje prilagode trenutačnim vremenskim uvjetima, pripaze na sigurnosnu udaljenost između vozila i na put ne kreću bez obavezne zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: Zbog vjetra: za sve skupine vozila zatvoreni su: autocesta A1 između čvorova Sveti Rok i Posedarje (preporuka obilaska sa…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "28.11.2026. 19:40",
+  "updated": "28.11.2026. 23:17",
   "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "28.11.2026. 19:04",
-  "text": "Zbog nepovoljnih vremenskih uvjeta u prekidu su: trajektne linije: Porozina-Brestova, Prizna-Žigljen , Šibenik-Kaprije-Žirje katamaranske linije: Split-Bol-Jelsa, Novalja-Rab-Rijeka , Mali Lošinj-Cres-Rijeka , Pula-Zadar-Pula i Šibenik–Žirje–Kaprije brodska linija: Mali Lošinj-Unije-Susak Izmjene u redu plovidbe: Trajektna linija 632 Sućuraj - Drvenik s polaskom iz luke Sućuraj u 21:30 sati te povratkom iz luke Drvenik u 22:10 sati - u prekidu sutra, 29. studenog, trajekt na liniji Sućuraj - Drvenik s polaskom iz luke Sućuraj u 07:30 sati te povratkom iz luke Drvenik 08:15 sati - u prekidu ; linija će biti uspostavljena u 10:20 sati (umjesto 09:30 sati) iz luke Sućuraj zbog vremenskih nepril…"
+  "updated": "28.11.2026. 23:17",
+  "text": "Zbog nepovoljnih vremenskih uvjeta u prekidu su: trajektne linije: Prizna-Žigljen , Šibenik-Kaprije-Žirje katamaranske linije: Split-Bol-Jelsa, Novalja-Rab-Rijeka , Mali Lošinj-Cres-Rijeka , Pula-Zadar-Pula i Šibenik–Žirje–Kaprije brodska linija: Mali Lošinj-Unije-Susak Izmjene u redu plovidbe: Trajektna linija 631 s polaskom iz luke Supetar u 22:45 sati te povratkom iz luke Split u 23:59 sati - u prekidu Trajektna linija 632 Sućuraj - Drvenik s polaskom iz luke Sućuraj u 21:30 sati te povratkom iz luke Drvenik u 22:10 sati - u prekidu sutra, 29. studenog, trajekt na liniji Sućuraj - Drvenik s polaskom iz luke Sućuraj u 07:30 sati te povratkom iz luke Drvenik 08:15 sati - u prekidu ; linija …"
  },
  {
   "title": "Željeznički promet",
-  "updated": "28.11.2026. 18:06",
+  "updated": "28.11.2026. 23:17",
   "text": "Stanje u željezničkom putničkom prometu 27. studenoga 2026. u 8.00 sati Od 26. studenoga do 11. prosinca 2026., od ponedjeljka do petka, uvodi se vlak 18250 Sesvete 7.05 – Zagreb GK 7.22. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Koprivnica umjesto vlaka 2251 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Sveti Ivan Žabno putnike vlakova 2381, 2383 i 2385 od ponedjeljka …"
  },
  {

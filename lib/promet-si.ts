@@ -1,8 +1,19 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-11-28T20:32:59.984Z";
+export const PROMET_SI_UPDATED = "2026-11-29T01:37:27.007Z";
 export const PROMET_SI: PrometSiEvent[] = [
+ {
+  "id": "DARS;891592;8505bc4b-e884-420b-9499-fd07265edff8",
+  "type": "MaintenanceWorks",
+  "desc": "A5, Pince - Maribor, priključek Murska Sobota - priključek Vučja vas v smeri Maribora, dela, zaprt prehitevalni pas.",
+  "loc": "A5, Pince - Maribor",
+  "lat": 46.59572,
+  "lng": 16.11552,
+  "start": "2026-11-28T22:36:45.477Z",
+  "end": "2026-11-29T04:00:00Z",
+  "ts": "2026-11-28T22:36:52.44Z"
+ },
  {
   "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
   "type": "RoadOrCarriagewayOrLaneManagement",
