@@ -1,18 +1,40 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-11-30T02:20:09.787Z";
+export const PROMET_SI_UPDATED = "2026-11-30T14:41:20.732Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-677, Pišece - Zg. Pohanca - Krško, Zdole - Krško, izmenično enosmerni promet, pomična zapora, rekonstrukcija vozišča, do 31. 12. 2026, med 17. in 8. uro. Popolna zapora dnevno med 8. in 17. uro.",
-  "loc": "R3-677, Pišece - Zgornja Pohanca - Krško",
-  "lat": 45.96375,
-  "lng": 15.5243,
-  "start": "2025-10-02T05:56:02.493Z",
-  "end": "2026-12-31T22:59:00Z",
-  "ts": "2026-11-29T16:00:40.167Z"
+  "id": "DARS;891637;ff189686-8960-474b-98f7-444a7962012b",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Koper - Ljubljana, priključek Kozina - priključek Divača v smeri Ljubljane, dela, zaprt vozni pas.",
+  "loc": "A1-E61, E70, Koper - Ljubljana",
+  "lat": 45.62787,
+  "lng": 13.95863,
+  "start": "2026-11-30T04:18:16.177Z",
+  "end": "2026-11-30T15:30:00Z",
+  "ts": "2026-11-30T14:03:30.21Z"
+ },
+ {
+  "id": "DARS;886476;931d7155-2bc4-4a98-80e5-5be138d4196c",
+  "type": "MaintenanceWorks",
+  "desc": "G1-11, Škofije - Koper, izvoz 4 Bertoki - uvoz Bertoki v smeri Kopra, dela, oviran promet.",
+  "loc": "G1-11, Škofije - Koper",
+  "lat": 45.54772,
+  "lng": 13.7659,
+  "start": "2026-10-31T07:06:02.763Z",
+  "end": "2026-12-31T14:00:00Z",
+  "ts": "2026-11-30T14:01:27.113Z"
+ },
+ {
+  "id": "DARS;891684;aaa8d619-6349-41e8-bde8-22c1b4bb00f6",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Ljubljana - Koper, priključek Divača - priključek Kozina v smeri Kopra, dela, zaprt vozni pas.",
+  "loc": "A1-E61, E70, Ljubljana - Koper",
+  "lat": 45.6491,
+  "lng": 13.96,
+  "start": "2026-11-30T06:29:06.34Z",
+  "end": "2026-11-30T17:30:00Z",
+  "ts": "2026-11-30T13:58:13.937Z"
  },
  {
   "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
@@ -23,7 +45,315 @@ export const PROMET_SI: PrometSiEvent[] = [
   "lng": 13.58984,
   "start": "2026-10-05T07:34:00Z",
   "end": "2026-12-24T16:00:00Z",
-  "ts": "2026-11-28T13:30:08.03Z"
+  "ts": "2026-11-30T13:30:10.517Z"
+ },
+ {
+  "id": "DARS;862066;04d16a1e-a98c-48f0-8f3c-e0a5afc3c47a",
+  "type": "MaintenanceWorks",
+  "desc": "A2, Karavanke - Ljubljana, predor Karavanke - priključek Jesenice zahod v smeri Ljubljane, dela, promet poteka po enem pasu.",
+  "loc": "A2-E61, Karavanke - Ljubljana",
+  "lat": 46.45238,
+  "lng": 13.99148,
+  "start": "2026-07-08T06:32:10.917Z",
+  "end": "2027-06-30T12:00:00Z",
+  "ts": "2026-11-30T12:57:57.66Z"
+ },
+ {
+  "id": "DARS;891668;477eb979-24bd-469f-8619-be49da3a0357",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-403, Bača - Kneža, pri Kneži, izmenično enosmerni promet, izvedba ukrepov pred padajočim kamenjem, do 18. 12. 2026. Od ponedeljka do petka popolna zapora dnevno od 7. do 13.30.",
+  "loc": "R2-403, Bača - Kneža",
+  "lat": 46.15967,
+  "lng": 13.81583,
+  "start": "2026-11-30T06:01:55.233Z",
+  "end": "2026-12-18T06:00:00Z",
+  "ts": "2026-11-30T12:30:40.387Z"
+ },
+ {
+  "id": "DARS;822956;ab1bfe7f-3774-4c9f-b43a-b887566b449a",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-733, Vavta vas - Dolenjske Toplice - Podturn, v Dolenjskih Toplicah, izmenično enosmerni promet, sanacija hotela Vital.",
+  "loc": "R3-733, Vavta Vas - Dolenjske Toplice - Podturn",
+  "lat": 45.75625,
+  "lng": 15.05888,
+  "start": "2025-11-17T09:01:34.307Z",
+  "end": "2026-12-01T22:59:00Z",
+  "ts": "2026-11-30T12:02:37.75Z"
+ },
+ {
+  "id": "DARS;878703;610286ee-cd97-452c-99d2-bf771f30f695",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R1-216, Krka - Žužemberk, pri Vrhovem pri Žužemberku, izmenično enosmerni promet, ureditev priključka, do 1. 12. 2026.",
+  "loc": "R1-216, Krka - Žužemberk",
+  "lat": 45.85064,
+  "lng": 14.90128,
+  "start": "2026-09-22T06:32:22.74Z",
+  "end": "2026-12-01T16:00:00Z",
+  "ts": "2026-11-30T12:02:13.867Z"
+ },
+ {
+  "id": "DARS;891404;51e3bc4f-3352-48fb-95a3-842cd7d01273",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-448, Priključek Nm Z - Nm (Ločna), Židnja vas, izmenično enosmerni promet, gradnje mobilne bazne postaje, do 1. 12. 2026.",
+  "loc": "R2-448, Priključek Nm Z - Nm (Ločna)",
+  "lat": 45.83779,
+  "lng": 15.16479,
+  "start": "2026-11-27T08:49:12.79Z",
+  "end": "2026-12-01T16:00:00Z",
+  "ts": "2026-11-30T12:01:43.237Z"
+ },
+ {
+  "id": "DARS;888666;a2f070ec-604d-4beb-af09-fdee6062dba1",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-429, Pristova - Dobrna, odcep v Dobrno, izmenično enosmerni promet, zamenjava strehe na objektu, do 1. 12. 2026.",
+  "loc": "R2-429, Odcep V Dobrno",
+  "lat": 46.33509,
+  "lng": 15.22467,
+  "start": "2026-11-13T06:00:00Z",
+  "end": "2026-12-01T09:00:00Z",
+  "ts": "2026-11-30T12:01:18.06Z"
+ },
+ {
+  "id": "DARS;882905;63d0e0b6-dba3-4518-afc4-ec69a4a62d74",
+  "type": "MaintenanceWorks",
+  "desc": "G1-4, Velenje - Črnova - Arja vas, oviran promet, občasno promet urejen izmenično enosmerno, postavitve dodatnih elementov za vodenje in zaščito motoristov, do 16:00.",
+  "loc": "G1-4, Velenje - Črnova",
+  "lat": 46.32714,
+  "lng": 15.18181,
+  "start": "2026-10-12T06:57:56.977Z",
+  "end": "2026-11-30T15:00:00Z",
+  "ts": "2026-11-30T11:59:40.673Z"
+ },
+ {
+  "id": "DARS;891766;d9821811-829f-4ede-9e4b-553b3173c532",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, zaprt odstavni pas.",
+  "loc": "A1-E57, Ljubljana - Maribor",
+  "lat": 46.25822,
+  "lng": 15.00964,
+  "start": "2026-11-30T10:51:02.807Z",
+  "end": "2026-11-30T16:00:00Z",
+  "ts": "2026-11-30T10:51:07.143Z"
+ },
+ {
+  "id": "DARS;890790;3b90efd3-983e-48c0-8f94-cf0fba677659",
+  "type": "MaintenanceWorks",
+  "desc": "R1-234, Dramlje - Šentjur, pri Dolah, oviran promet, gradbiščni priključek.",
+  "loc": "R1-234, Dramlje - Dole",
+  "lat": 46.248,
+  "lng": 15.38514,
+  "start": "2026-11-25T06:16:42.537Z",
+  "end": "2027-02-28T16:00:00Z",
+  "ts": "2026-11-30T09:52:45.643Z"
+ },
+ {
+  "id": "DARS;891741;23667a95-8827-4882-a2e9-1bc062230056",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-661, Črnomelj - Metlika - Krmačina, Deašiči - Boldraž, izmenično enosmerni promet, pomična zapora, obkopavanje ob robniki, do 16:00.",
+  "loc": "R3-661, Krmačina - Drašiči - Metlika",
+  "lat": 45.66862,
+  "lng": 15.36381,
+  "start": "2026-11-30T08:39:16.113Z",
+  "end": "2026-11-30T15:00:00Z",
+  "ts": "2026-11-30T08:40:47.94Z"
+ },
+ {
+  "id": "DARS;891737;041aafe8-469c-4e40-af38-dfb1069e13a3",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-660, Črnomelj - Adlešiči, v Črnomlju na Ločki cesti, izmenično enosmerni promet, pomična zapora, popravilo bankin, do 16:00.",
+  "loc": "R3-660, Črnomelj - Dolenjci",
+  "lat": 45.56434,
+  "lng": 15.20373,
+  "start": "2026-11-30T08:24:51.187Z",
+  "end": "2026-11-30T15:00:00Z",
+  "ts": "2026-11-30T08:26:07.493Z"
+ },
+ {
+  "id": "DARS;891728;05f1f53e-1df7-430a-952f-06ca1bf0f437",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-454, Ptuj - Sl. Bistrica, na Zgornji Hajdini, izmenično enosmerni promet, izgradnje fekalne konalizacije, do 31. 12. 2026.",
+  "loc": "R2-454, Hajdina (Mariborska cesta - Gomile)",
+  "lat": 46.41303,
+  "lng": 15.82934,
+  "start": "2026-11-30T07:59:55.137Z",
+  "end": "2026-12-31T16:00:00Z",
+  "ts": "2026-11-30T08:00:53.413Z"
+ },
+ {
+  "id": "DARS;891727;b8aa7b9c-23b5-4053-9a42-dd731bcf5834",
+  "type": "MaintenanceWorks",
+  "desc": "R1-229, Ptuj - Rogoznica, na Ptuju, na Slovenskogoriški cesti v križišču z Cesto 8. avgusta, oviran promet, dograditev kanalizacije, do 31. 3. 2027.",
+  "loc": "R1-229, Ptuj - Rogoznica",
+  "lat": 46.42969,
+  "lng": 15.88985,
+  "start": "2026-11-30T07:55:02.403Z",
+  "end": "2027-03-31T15:00:00Z",
+  "ts": "2026-11-30T07:57:55.49Z"
+ },
+ {
+  "id": "DARS;854083;ec22c7ed-0ca9-46ce-ad2a-b4a66e97b8a9",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-690, Majšperk - Jurovci, v Jurovcih, izmenično enosmerni promet, dograditev kanalizacije in izgradnja pločnika, do 21. 12. 2026.",
+  "loc": "NK-690, Majšperk - Jurovci",
+  "lat": 46.35619,
+  "lng": 15.86142,
+  "start": "2026-06-01T08:43:40.28Z",
+  "end": "2026-12-21T22:59:00Z",
+  "ts": "2026-11-30T07:54:08.57Z"
+ },
+ {
+  "id": "DARS;869047;e848247c-b229-4869-b53c-e0586e4ac0d8",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-603, Most na Soči - Ušnik, pri Modrejcah, izmenično enosmerni promet, gradnje vodovoda Modrejce.",
+  "loc": "R3-603, Most Na Soči - Ušnik",
+  "lat": 46.16266,
+  "lng": 13.73908,
+  "start": "2026-08-11T07:13:15.763Z",
+  "end": "2026-12-04T18:00:00Z",
+  "ts": "2026-11-30T07:53:18.337Z"
+ },
+ {
+  "id": "DARS;886688;4901cd99-eeed-493f-9121-9afa267c4e72",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-635, Kropa - Dražgoše, Jamnik, izmenično enosmerni promet, rekonstrukcije cestnega priključka in izvedbe podbojev, dnevno med 7. in 17. uro.",
+  "loc": "R3-635, Lipnica - Kropa - Rudno",
+  "lat": 46.26901,
+  "lng": 14.20661,
+  "start": "2026-11-02T07:59:29.02Z",
+  "end": "2026-12-01T16:00:00Z",
+  "ts": "2026-11-30T07:43:21.95Z"
+ },
+ {
+  "id": "DARS;891722;51995b1f-4e8d-46f4-b8cb-73b327336e99",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-447, Trzin - Domžale - Krtina, v Domžalah, dela, izmenično enosmerni promet, pomična zapora, do 16:00.",
+  "loc": "R2-447, Domžale - Trzin",
+  "lat": 46.1433,
+  "lng": 14.59216,
+  "start": "2026-11-30T07:41:35.593Z",
+  "end": "2026-11-30T15:00:00Z",
+  "ts": "2026-11-30T07:42:46.6Z"
+ },
+ {
+  "id": "DARS;891721;693e2acb-4770-46f6-94b8-c483bfbfc184",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R1-216, Soteska - Črmošnjice - Črnomelj, Občice - Črmošnjice, izmenično enosmerni promet, pomična zapora, obrezovanje rastlinja, do 16:00.",
+  "loc": "R1-216, Soteska - Črmošnjice",
+  "lat": 45.70851,
+  "lng": 15.07311,
+  "start": "2026-11-30T07:38:28.367Z",
+  "end": "2026-11-30T15:00:00Z",
+  "ts": "2026-11-30T07:40:14.683Z"
+ },
+ {
+  "id": "DARS;891719;9a711ff3-e9f4-40e8-84bd-95ad303f8681",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-606, Kanal - Lig - Mišček - Neblo, Mišček, izmenično enosmerni promet, pomična zapora, popravilo vozišča po nezgodi, do 16:00.",
+  "loc": "R3-606, Kanal - Lig - Mišček - Neblo",
+  "lat": 46.07824,
+  "lng": 13.54354,
+  "start": "2026-11-30T07:36:01.623Z",
+  "end": "2026-11-30T15:00:00Z",
+  "ts": "2026-11-30T07:36:37.49Z"
+ },
+ {
+  "id": "DARS;759775;bbad9525-3d72-4f31-93a6-15e8c29c3e18",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "G2-103, Nova Gorica - Tolmin, pri Doblarju na dveh lokacijah, izmenično enosmerni promet, rekonstrukcija 110 kV stikališča HE Doblar in sanacija podpornih vencev in zidov, do 14. 12. 2026.",
+  "loc": "G2-103, Ušnik - Plave",
+  "lat": 46.11372,
+  "lng": 13.68771,
+  "start": "2025-02-17T06:58:43Z",
+  "end": "2026-12-14T21:00:00Z",
+  "ts": "2026-11-30T07:21:39.38Z"
+ },
+ {
+  "id": "DARS;891700;2387862e-2ad0-442b-bf08-d436890c1fc7",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-646, Škofljica - Mali Vrh - Šmarje Sap, pri Škofljici, izmenično enosmerni promet, izvedba priklopa komunalnih vodov, do 5. 12. 2026.",
+  "loc": "R3-646, Škofljica - Šmarje Sap",
+  "lat": 45.98408,
+  "lng": 14.57874,
+  "start": "2026-11-30T07:16:39.643Z",
+  "end": "2026-12-05T22:59:00Z",
+  "ts": "2026-11-30T07:17:06.72Z"
+ },
+ {
+  "id": "DARS;831243;5b3d5ea4-c17d-4101-99dc-6204e52efb19",
+  "type": "MaintenanceWorks",
+  "desc": "R3-653, Hrib - Trava - Podplanina, Loški Potok - Travnik, oviran promet, rekonstrukcije ceste, do 28. 2. 2027.",
+  "loc": "R3-653, Hrib - Trava - Podplanina",
+  "lat": 45.69538,
+  "lng": 14.59511,
+  "start": "2026-01-21T07:41:21.383Z",
+  "end": "2027-02-28T16:00:00Z",
+  "ts": "2026-11-30T07:12:16.483Z"
+ },
+ {
+  "id": "DARS;867387;32f16a4f-dea2-44e7-9d82-a58068317721",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R1-210, Trebija - Cerkno, v Cerknem, na Gorenjski cesti, izmenično enosmerni promet, rekonstrukcija vozišča, do 31. 5. 2027.",
+  "loc": "R1-210, Sovodenj - Cerkno",
+  "lat": 46.12639,
+  "lng": 13.99246,
+  "start": "2026-08-03T06:12:31.143Z",
+  "end": "2027-05-31T15:00:00Z",
+  "ts": "2026-11-30T07:06:55.96Z"
+ },
+ {
+  "id": "DARS;890581;ac004356-38eb-4aa2-8e1e-a78b3ef1664e",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-676, Kapele - Rakovec, v Kapelah, izmenično enosmerni promet, ureditev ceste, do 1. 12. 2026.",
+  "loc": "R3-676, Kapele - Rakovec",
+  "lat": 45.9365,
+  "lng": 15.68623,
+  "start": "2026-11-25T06:00:00Z",
+  "end": "2026-12-01T16:00:00Z",
+  "ts": "2026-11-30T07:00:46.37Z"
+ },
+ {
+  "id": "DARS;891693;52439f91-ade9-483e-9a53-e2747cfe309c",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Ljubljana - Maribor, počivališče Tepanje - priključek Sl. Bistrica jug v smeri Maribora, dela, oviran promet.",
+  "loc": "A1-E57, Ljubljana - Maribor",
+  "lat": 46.36363,
+  "lng": 15.51283,
+  "start": "2026-11-30T06:48:50.517Z",
+  "end": "2026-11-30T16:00:20.353Z",
+  "ts": "2026-11-30T06:48:56.587Z"
+ },
+ {
+  "id": "DARS;891689;de26f293-08b5-49db-a3af-026d47ad92c8",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-424, Boštanj - Planina, Vejice - Prapretno, izmenično enosmerni promet, zaščita ceste pred padajočim kamenjem, do 20. 3. 2027.",
+  "loc": "R2-424, Boštanj - Planina",
+  "lat": 46.07482,
+  "lng": 15.38683,
+  "start": "2026-11-30T06:36:18.597Z",
+  "end": "2027-03-20T22:59:00Z",
+  "ts": "2026-11-30T06:38:03.63Z"
+ },
+ {
+  "id": "DARS;891688;8c4b15b7-ae10-4605-b928-2c3919e15086",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "G1-5, Celje - Krško, Radeče - Boštanj, na Vrhovem, izmenično enosmerni promet, izvedba NNO Vrhovo, do 5. 12. 2026.",
+  "loc": "G1-5, Radeče - Boštanj",
+  "lat": 46.03976,
+  "lng": 15.22184,
+  "start": "2026-11-30T06:29:03.267Z",
+  "end": "2026-12-05T22:59:00Z",
+  "ts": "2026-11-30T06:33:18.907Z"
+ },
+ {
+  "id": "DARS;891675;e3a03e5b-db1c-4b5d-a970-c358dc14d882",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Maribor - Šentilj, izvoz Šentilj - prehod Šentilj v smeri Šentilja, Avstrije, dela, oviran promet.",
+  "loc": "A1-E57, E59, Maribor - Šentilj",
+  "lat": 46.67709,
+  "lng": 15.64852,
+  "start": "2026-11-30T06:13:33.273Z",
+  "end": "2026-11-30T17:00:27.457Z",
+  "ts": "2026-11-30T06:13:39.097Z"
  },
  {
   "id": "DARS;891519;f5ae8246-04b2-4235-b296-41c8eda6c1a0",
@@ -35,17 +365,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-27T19:25:36.71Z",
   "end": "2026-12-20T22:59:00Z",
   "ts": "2026-11-27T21:13:26.62Z"
- },
- {
-  "id": "DARS;891404;51e3bc4f-3352-48fb-95a3-842cd7d01273",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-448, Priključek Nm Z - Nm (Ločna), Židnja vas, izmenično enosmerni promet, gradnje mobilne bazne postaje, do 30. 11. 2026.",
-  "loc": "R2-448, Priključek Nm Z - Nm (Ločna)",
-  "lat": 45.83779,
-  "lng": 15.16479,
-  "start": "2026-11-27T08:49:12.79Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-27T08:55:04.837Z"
  },
  {
   "id": "DARS;884535;fc848beb-8535-48b5-94d6-6643983a27f6",
@@ -103,17 +422,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-25T06:27:26.75Z"
  },
  {
-  "id": "DARS;890790;3b90efd3-983e-48c0-8f94-cf0fba677659",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-234, Dramlje - Šentjur, pri Dolah, izmenično enosmerni promet, izvedba gradbiščnega priključka, do 30. 11. 2026.",
-  "loc": "R1-234, Dramlje - Dole",
-  "lat": 46.248,
-  "lng": 15.38514,
-  "start": "2026-11-25T06:16:42.537Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-25T06:17:30.647Z"
- },
- {
   "id": "DARS;890658;d68f7ddb-de50-4cf2-910e-61f725b44c52",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "G1-5, Celje - Krško, pri Kompoljah, izmenično enosmerni promet, obrezovanje rastlinja, do 30. 11. 2026.",
@@ -123,17 +431,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-24T12:00:53.493Z",
   "end": "2026-11-30T16:00:00Z",
   "ts": "2026-11-24T12:01:58.857Z"
- },
- {
-  "id": "DARS;890581;ac004356-38eb-4aa2-8e1e-a78b3ef1664e",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-676, Kapele - Rakovec, v Kapelah, izmenično enosmerni promet, ureditev ceste, do 30. 11. 2026.",
-  "loc": "R3-676, Kapele - Rakovec",
-  "lat": 45.9365,
-  "lng": 15.68623,
-  "start": "2026-11-25T06:00:00Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-24T06:44:51.333Z"
  },
  {
   "id": "DARS;857373;53c04749-5c6d-428a-98a2-f14b1ec597e3",
@@ -224,17 +521,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-18T09:46:23.103Z"
  },
  {
-  "id": "DARS;862066;04d16a1e-a98c-48f0-8f3c-e0a5afc3c47a",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Karavanke - Ljubljana, predor Karavanke - priključek Jesenice zahod v smeri Ljubljane, dela, promet poteka po enem pasu.",
-  "loc": "A2-E61, Karavanke - Ljubljana",
-  "lat": 46.45238,
-  "lng": 13.99148,
-  "start": "2026-07-08T06:32:10.917Z",
-  "end": "2026-11-30T13:00:00Z",
-  "ts": "2026-11-18T07:28:30.84Z"
- },
- {
   "id": "DARS;841844;f39cf734-fe5a-4201-9cf8-d69a66d44106",
   "type": "MaintenanceWorks",
   "desc": "A1, Ljubljana - Koper, priključek Unec - počivališče Studenec v smeri Kopra, dela, promet poteka po dveh zoženih pasovih v vsako smer.",
@@ -301,17 +587,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-17T06:59:12.86Z"
  },
  {
-  "id": "DARS;886476;931d7155-2bc4-4a98-80e5-5be138d4196c",
-  "type": "MaintenanceWorks",
-  "desc": "G1-11, Škofije - Koper, izvoz 4 Bertoki - uvoz Bertoki v smeri Kopra, dela, oviran promet.",
-  "loc": "G1-11, Škofije - Koper",
-  "lat": 45.54772,
-  "lng": 13.7659,
-  "start": "2026-10-31T07:06:02.763Z",
-  "end": "2026-11-30T14:00:00Z",
-  "ts": "2026-11-16T13:12:29.7Z"
- },
- {
   "id": "DARS;877398;491bef98-8f54-45cf-b4ab-26c3623df584",
   "type": "MaintenanceWorks",
   "desc": "H4, Razdrto - Nova Gorica, priključek Vipava - priključek 2 Ajdovščina v smeri Vrtojbe, Italije, dela, zaprt vozni pas.",
@@ -332,28 +607,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-16T08:14:54.157Z",
   "end": "2027-01-31T22:59:00Z",
   "ts": "2026-11-16T08:15:41.58Z"
- },
- {
-  "id": "DARS;867364;8ce45e3c-cb12-429f-aba8-3638801b1f72",
-  "type": "MaintenanceWorks",
-  "desc": "R3-633, Jereka - Jezero, v Srednji vasi, oviran promet, ureditev pešpoti, do 30. 11. 2026.",
-  "loc": "R3-633, Jereka - Jezero",
-  "lat": 46.29497,
-  "lng": 13.9353,
-  "start": "2026-08-03T05:25:49.56Z",
-  "end": "2026-11-30T18:00:00Z",
-  "ts": "2026-11-16T07:19:36.423Z"
- },
- {
-  "id": "DARS;889108;d8b4cdc4-16cf-4026-b588-80cc87bae74e",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-220, Krško - Brežice, v Brežicah, izmenično enosmerni promet, ureditev križišča, kolesrskih in peš poti, do 30. 11. 2026.",
-  "loc": "R1-220, Krško - Brežice",
-  "lat": 45.90884,
-  "lng": 15.60085,
-  "start": "2026-11-16T14:00:00Z",
-  "end": "2026-11-30T22:59:00Z",
-  "ts": "2026-11-16T07:14:05.937Z"
  },
  {
   "id": "DARS;889102;fea8e872-f1ae-4c75-82d9-07e50c97aa9e",
@@ -433,28 +686,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-13T05:24:46.75Z"
  },
  {
-  "id": "DARS;878967;bf741d76-d25b-4f32-b881-e34ff3caee99",
-  "type": "MaintenanceWorks",
-  "desc": "R1-212, Cerknica - Bloška Polica, v Cerknici, oviran promet, semaforizacije križišča, do 30. 11. 2026.",
-  "loc": "R1-212, Cerknica - Bloška Polica",
-  "lat": 45.79385,
-  "lng": 14.36091,
-  "start": "2026-09-23T05:45:27.333Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-12T10:15:48.683Z"
- },
- {
-  "id": "DARS;857361;aec05a6e-0dd1-4d6a-98af-5364e56b44a2",
-  "type": "MaintenanceWorks",
-  "desc": "R1-212, Cerknica - Bloška Polica, v Cerknici, na Cesti 4. maja, oviran promet, gradnje krožišča, do 31. 12. 2026.",
-  "loc": "R1-212, Cerknica - Bloška Polica",
-  "lat": 45.79596,
-  "lng": 14.35482,
-  "start": "2026-06-15T07:04:33.64Z",
-  "end": "2026-12-31T16:00:00Z",
-  "ts": "2026-11-12T10:14:29.487Z"
- },
- {
   "id": "DARS;888079;494b1b33-b112-4c54-a7f9-60add4ace369",
   "type": "MaintenanceWorks",
   "desc": "G1-1, Maribor - Ptuj, v Mariboru na Ptujski cesti, pri bencinskem servisu, zaprt en prometni pas, izgradnje priključka s pasom za desno zavijanje, do 15. 12. 2026.",
@@ -464,17 +695,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-10T06:34:23.92Z",
   "end": "2026-12-15T22:59:00Z",
   "ts": "2026-11-12T10:06:53.763Z"
- },
- {
-  "id": "DARS;878703;610286ee-cd97-452c-99d2-bf771f30f695",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-216, Krka - Žužemberk, pri Vrhovem pri Žužemberku, izmenično enosmerni promet, ureditev priključka, do 30. 11. 2026.",
-  "loc": "R1-216, Krka - Žužemberk",
-  "lat": 45.85064,
-  "lng": 14.90128,
-  "start": "2026-09-22T06:32:22.74Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-12T08:53:43.27Z"
  },
  {
   "id": "DARS;865957;111ccac2-4aa8-4e72-8cb3-0ae5cd887f66",
@@ -497,17 +717,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-08-21T05:38:14.02Z",
   "end": "2026-12-01T22:59:00Z",
   "ts": "2026-11-12T08:00:52.227Z"
- },
- {
-  "id": "DARS;879377;75a0f17a-3408-4468-bcd1-2424ac54b256",
-  "type": "MaintenanceWorks",
-  "desc": "R1-228, Spuhlja - Zavrč, pri Markovcih, popolna zapora, promet poteka ob gradbišču izmenično enosmerno, ureditev navezave novozgrajene ceste, do 30. 11. 2026.",
-  "loc": "R1-228, Spuhlja - Zavrč",
-  "lat": 46.39137,
-  "lng": 15.94075,
-  "start": "2026-09-24T11:30:26.847Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-12T07:44:05.11Z"
  },
  {
   "id": "DARS;839556;fa74180b-a261-4830-9225-be082192db4a",
@@ -631,17 +840,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-03T06:52:12.66Z"
  },
  {
-  "id": "DARS;886688;4901cd99-eeed-493f-9121-9afa267c4e72",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-635, Kropa - Dražgoše, Jamnik, izmenično enosmerni promet, rekonstrukcije cestnega priključka in izvedbe podbojev, do 30. 11. 2026, dnevno med 7. in 17. uro.",
-  "loc": "R3-635, Lipnica - Kropa - Rudno",
-  "lat": 46.26901,
-  "lng": 14.20661,
-  "start": "2026-11-02T07:59:29.02Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-02T08:00:58.003Z"
- },
- {
   "id": "DARS;866199;8a0faa39-c0ad-4ef2-8e03-a36c7105551b",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "R3-661, Črnomelj - Metlika - Krmačina, Metlika - Drašiči, izmenično enosmerni promet, sanacija vozišča in izgradnja pločnika, do 27. 8. 2027.",
@@ -684,17 +882,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-01-24T08:24:07.857Z",
   "end": "2026-12-31T22:59:00Z",
   "ts": "2026-10-31T10:53:28.203Z"
- },
- {
-  "id": "DARS;809213;c6d3875c-267d-4e25-9cea-6d64d3cf9514",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-220, Krško - Brežice, Libna - Stari Grad, izmenično enosmerni promet, izgradnja peš povezave, do 30. 11. 2026.",
-  "loc": "R1-220, Krško - Brežice",
-  "lat": 45.94704,
-  "lng": 15.52979,
-  "start": "2025-09-02T05:00:00Z",
-  "end": "2026-11-30T22:59:00Z",
-  "ts": "2026-10-30T13:10:15.857Z"
  },
  {
   "id": "DARS;872038;1a19bb38-8a05-4863-885c-1bf190daf2e2",
@@ -752,17 +939,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-10-21T04:25:37.663Z"
  },
  {
-  "id": "DARS;759775;bbad9525-3d72-4f31-93a6-15e8c29c3e18",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "G2-103, Nova Gorica - Tolmin, pri Doblarju na dveh lokacijah, izmenično enosmerni promet, rekonstrukcija 110 kV stikališča HE Doblar in sanacija podpornih vencev in zidov, do 29. 12. 2026.",
-  "loc": "G2-103, Ušnik - Plave",
-  "lat": 46.11372,
-  "lng": 13.68771,
-  "start": "2025-02-17T06:58:43Z",
-  "end": "2026-12-29T21:00:00Z",
-  "ts": "2026-10-20T09:42:16.15Z"
- },
- {
   "id": "DARS;884239;f5c0e722-1503-4b8b-97b0-206ec96bd86f",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "R2-423, Črnolica - Lesično, pri Žegru, izmenično enosmerni promet, sanacije plazu Žegar, do 6. 5. 2027.",
@@ -816,17 +992,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-10-14T06:11:09.07Z",
   "end": "2026-12-24T22:59:00Z",
   "ts": "2026-10-14T06:11:55.27Z"
- },
- {
-  "id": "DARS;882905;63d0e0b6-dba3-4518-afc4-ec69a4a62d74",
-  "type": "MaintenanceWorks",
-  "desc": "G1-4, Velenje - Črnova - Arja vas, oviran promet, občasno promet urejen izmenično enosmerno, postavitve dodatnih elementov za vodenje in zaščito motoristov, do 30. 11. 2026.",
-  "loc": "G1-4, Velenje - Črnova",
-  "lat": 46.32714,
-  "lng": 15.18181,
-  "start": "2026-10-12T06:57:56.977Z",
-  "end": "2026-11-30T22:59:00Z",
-  "ts": "2026-10-12T06:59:05.663Z"
  },
  {
   "id": "DARS;849203;4d0827f0-77be-4e11-a5a6-ee34d424ff09",
@@ -1137,28 +1302,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-08-12T06:05:11.5Z"
  },
  {
-  "id": "DARS;869047;e848247c-b229-4869-b53c-e0586e4ac0d8",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-603, Most na Soči - Ušnik, pri Modrejcah, izmenično enosmerni promet, gradnje vodovoda Modrejce, do 30. 11. 2026.",
-  "loc": "R3-603, Most Na Soči - Ušnik",
-  "lat": 46.16266,
-  "lng": 13.73908,
-  "start": "2026-08-11T07:13:15.763Z",
-  "end": "2026-11-30T18:00:00Z",
-  "ts": "2026-08-11T07:14:29.77Z"
- },
- {
-  "id": "DARS;867387;32f16a4f-dea2-44e7-9d82-a58068317721",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-210, Trebija - Cerkno, v Cerknem, na Gorenjski cesti, izmenično enosmerni promet, rekonstrukcija vozišča, do 30. 11. 2026.",
-  "loc": "R1-210, Sovodenj - Cerkno",
-  "lat": 46.12639,
-  "lng": 13.99246,
-  "start": "2026-08-03T06:12:31.143Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-08-03T06:13:40.583Z"
- },
- {
   "id": "DARS;834544;9f5c11ec-11b2-4f11-b6b1-d17aef5261af",
   "type": "MaintenanceWorks",
   "desc": "G1-2, Slovenska Bistrica - Pragersko, pri AC priključku Slovenska Bistrica sever, oviran promet, rekonstrukcija ceste v sklopu novogradnje AC viadukta Devina, do 31. 12. 2026.",
@@ -1212,17 +1355,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-06-08T06:22:50.853Z",
   "end": "2026-12-20T22:59:00Z",
   "ts": "2026-06-08T06:23:22.787Z"
- },
- {
-  "id": "DARS;854060;150429e6-a399-4ee2-9f00-ef54295b404e",
-  "type": "MaintenanceWorks",
-  "desc": "RT-929, Areh - Šumik - Osankarica - Lukanja, oviran promet, sečnja in spravilo lesa, do 30. 11. 2026.",
-  "loc": "RT-929, Areh - Šumik - Osankarica - Lukanja",
-  "lat": 46.49484,
-  "lng": 15.46655,
-  "start": "2026-06-01T06:31:33.66Z",
-  "end": "2026-11-30T18:30:00Z",
-  "ts": "2026-06-01T06:32:23.04Z"
  },
  {
   "id": "DARS;848422;847050d9-5a68-4f35-a733-1c997350bbda",
@@ -1289,17 +1421,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2025-03-28T09:49:10.203Z",
   "end": "2026-12-31T17:00:00Z",
   "ts": "2026-02-13T15:18:45.4Z"
- },
- {
-  "id": "DARS;822956;ab1bfe7f-3774-4c9f-b43a-b887566b449a",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-733, Vavta vas - Dolenjske Toplice - Podturn, v Dolenjskih Toplicah, izmenično enosmerni promet, sanacija hotela Vital, do 30. 11. 2026.",
-  "loc": "R3-733, Vavta Vas - Dolenjske Toplice - Podturn",
-  "lat": 45.75625,
-  "lng": 15.05888,
-  "start": "2025-11-17T09:01:34.307Z",
-  "end": "2026-11-30T22:59:00Z",
-  "ts": "2026-01-05T06:53:49.89Z"
  },
  {
   "id": "DARS;687754;b0dcd4d8-60af-47b7-910c-b95f2497b1ad",
