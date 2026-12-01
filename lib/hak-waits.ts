@@ -3,8 +3,8 @@
 export interface HakWait { id: string; name: string; ulazMin: number | null; izlazMin: number | null; ulazTxt: string; izlazTxt: string; truckUlazMin: number | null; truckIzlazMin: number | null; truckUlazTxt: string; truckIzlazTxt: string; level: string; waitMinutes: number | null; ulazTs: string; izlazTs: string; ulazTsISO: string; izlazTsISO: string; ts: string; tsISO: string }
 export const HAK_WAITS: HakWait[] = [
  {
-  "id": "ba-brod",
-  "name": "Slavonski Brod (Bosanski Brod)",
+  "id": "hr-bajakovo",
+  "name": "Bajakovo (Batrovci)",
   "ulazMin": null,
   "izlazMin": null,
   "ulazTxt": "-",
@@ -23,16 +23,16 @@ export const HAK_WAITS: HakWait[] = [
   "tsISO": ""
  },
  {
-  "id": "hr-bajakovo",
-  "name": "Bajakovo (Batrovci)",
+  "id": "hr-tovarnik",
+  "name": "Tovarnik (Šid)",
   "ulazMin": null,
   "izlazMin": null,
   "ulazTxt": "-",
   "izlazTxt": "-",
-  "truckUlazMin": 30,
-  "truckIzlazMin": 30,
-  "truckUlazTxt": "do 30 min.",
-  "truckIzlazTxt": "do 30 min.",
+  "truckUlazMin": 120,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "2 h",
+  "truckIzlazTxt": "-",
   "level": "unknown",
   "waitMinutes": null,
   "ulazTs": "Nema podataka",

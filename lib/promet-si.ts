@@ -1,18 +1,62 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-11-30T14:41:20.732Z";
+export const PROMET_SI_UPDATED = "2026-12-01T05:03:08.472Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;891637;ff189686-8960-474b-98f7-444a7962012b",
+  "id": "DARS;891848;924b35d8-bc80-4b07-ba03-fc3fbda18eca",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Ljubljana - Koper, priključek Divača - priključek Kozina v smeri Kopra, dela, zaprt počasni pas.",
+  "loc": "A1-E61, E70, Ljubljana - Koper",
+  "lat": 45.6495,
+  "lng": 13.96005,
+  "start": "2026-12-01T04:49:22.913Z",
+  "end": "2026-12-01T10:00:00Z",
+  "ts": "2026-12-01T04:56:10.663Z"
+ },
+ {
+  "id": "DARS;891847;9d3906e1-bc44-4d77-a322-c3915e27c3d2",
+  "type": "MaintenanceWorks",
+  "desc": "G1-11, Škofije - Koper, razcep Srmin - razcep Srmin iz smeri Škofij proti Kopru, dela, zaprt vozni pas.",
+  "loc": "G1-11, Škofije - Koper",
+  "lat": 45.55638,
+  "lng": 13.78206,
+  "start": "2026-12-01T04:38:04.407Z",
+  "end": "2026-12-01T22:59:00Z",
+  "ts": "2026-12-01T04:38:40.937Z"
+ },
+ {
+  "id": "DARS;891846;5aba3bbf-ca15-4adb-b4ca-388c11020a2d",
   "type": "MaintenanceWorks",
   "desc": "A1, Koper - Ljubljana, priključek Kozina - priključek Divača v smeri Ljubljane, dela, zaprt vozni pas.",
   "loc": "A1-E61, E70, Koper - Ljubljana",
-  "lat": 45.62787,
-  "lng": 13.95863,
-  "start": "2026-11-30T04:18:16.177Z",
-  "end": "2026-11-30T15:30:00Z",
-  "ts": "2026-11-30T14:03:30.21Z"
+  "lat": 45.62181,
+  "lng": 13.95462,
+  "start": "2026-12-01T04:02:04.66Z",
+  "end": "2026-12-01T22:59:00Z",
+  "ts": "2026-12-01T04:02:43.797Z"
+ },
+ {
+  "id": "DARS;891519;f5ae8246-04b2-4235-b296-41c8eda6c1a0",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, zaprt odstavni pas.",
+  "loc": "A1-E57, Ljubljana - Maribor",
+  "lat": 46.25187,
+  "lng": 14.97324,
+  "start": "2026-11-27T19:25:36.71Z",
+  "end": "2026-12-20T19:04:00Z",
+  "ts": "2026-11-30T19:06:50.87Z"
+ },
+ {
+  "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-677, Pišece - Zg. Pohanca - Krško, Zdole - Krško, izmenično enosmerni promet, pomična zapora, rekonstrukcija vozišča, do 31. 12. 2026, med 17. in 8. uro. Popolna zapora dnevno med 8. in 17. uro.",
+  "loc": "R3-677, Pišece - Zgornja Pohanca - Krško",
+  "lat": 45.96375,
+  "lng": 15.5243,
+  "start": "2025-10-02T05:56:02.493Z",
+  "end": "2026-12-31T22:59:00Z",
+  "ts": "2026-11-30T16:00:34.653Z"
  },
  {
   "id": "DARS;886476;931d7155-2bc4-4a98-80e5-5be138d4196c",
@@ -24,17 +68,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-10-31T07:06:02.763Z",
   "end": "2026-12-31T14:00:00Z",
   "ts": "2026-11-30T14:01:27.113Z"
- },
- {
-  "id": "DARS;891684;aaa8d619-6349-41e8-bde8-22c1b4bb00f6",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Koper, priključek Divača - priključek Kozina v smeri Kopra, dela, zaprt vozni pas.",
-  "loc": "A1-E61, E70, Ljubljana - Koper",
-  "lat": 45.6491,
-  "lng": 13.96,
-  "start": "2026-11-30T06:29:06.34Z",
-  "end": "2026-11-30T17:30:00Z",
-  "ts": "2026-11-30T13:58:13.937Z"
  },
  {
   "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
@@ -114,28 +147,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-30T12:01:18.06Z"
  },
  {
-  "id": "DARS;882905;63d0e0b6-dba3-4518-afc4-ec69a4a62d74",
-  "type": "MaintenanceWorks",
-  "desc": "G1-4, Velenje - Črnova - Arja vas, oviran promet, občasno promet urejen izmenično enosmerno, postavitve dodatnih elementov za vodenje in zaščito motoristov, do 16:00.",
-  "loc": "G1-4, Velenje - Črnova",
-  "lat": 46.32714,
-  "lng": 15.18181,
-  "start": "2026-10-12T06:57:56.977Z",
-  "end": "2026-11-30T15:00:00Z",
-  "ts": "2026-11-30T11:59:40.673Z"
- },
- {
-  "id": "DARS;891766;d9821811-829f-4ede-9e4b-553b3173c532",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, zaprt odstavni pas.",
-  "loc": "A1-E57, Ljubljana - Maribor",
-  "lat": 46.25822,
-  "lng": 15.00964,
-  "start": "2026-11-30T10:51:02.807Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-30T10:51:07.143Z"
- },
- {
   "id": "DARS;890790;3b90efd3-983e-48c0-8f94-cf0fba677659",
   "type": "MaintenanceWorks",
   "desc": "R1-234, Dramlje - Šentjur, pri Dolah, oviran promet, gradbiščni priključek.",
@@ -145,28 +156,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-25T06:16:42.537Z",
   "end": "2027-02-28T16:00:00Z",
   "ts": "2026-11-30T09:52:45.643Z"
- },
- {
-  "id": "DARS;891741;23667a95-8827-4882-a2e9-1bc062230056",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-661, Črnomelj - Metlika - Krmačina, Deašiči - Boldraž, izmenično enosmerni promet, pomična zapora, obkopavanje ob robniki, do 16:00.",
-  "loc": "R3-661, Krmačina - Drašiči - Metlika",
-  "lat": 45.66862,
-  "lng": 15.36381,
-  "start": "2026-11-30T08:39:16.113Z",
-  "end": "2026-11-30T15:00:00Z",
-  "ts": "2026-11-30T08:40:47.94Z"
- },
- {
-  "id": "DARS;891737;041aafe8-469c-4e40-af38-dfb1069e13a3",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-660, Črnomelj - Adlešiči, v Črnomlju na Ločki cesti, izmenično enosmerni promet, pomična zapora, popravilo bankin, do 16:00.",
-  "loc": "R3-660, Črnomelj - Dolenjci",
-  "lat": 45.56434,
-  "lng": 15.20373,
-  "start": "2026-11-30T08:24:51.187Z",
-  "end": "2026-11-30T15:00:00Z",
-  "ts": "2026-11-30T08:26:07.493Z"
  },
  {
   "id": "DARS;891728;05f1f53e-1df7-430a-952f-06ca1bf0f437",
@@ -224,39 +213,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-30T07:43:21.95Z"
  },
  {
-  "id": "DARS;891722;51995b1f-4e8d-46f4-b8cb-73b327336e99",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-447, Trzin - Domžale - Krtina, v Domžalah, dela, izmenično enosmerni promet, pomična zapora, do 16:00.",
-  "loc": "R2-447, Domžale - Trzin",
-  "lat": 46.1433,
-  "lng": 14.59216,
-  "start": "2026-11-30T07:41:35.593Z",
-  "end": "2026-11-30T15:00:00Z",
-  "ts": "2026-11-30T07:42:46.6Z"
- },
- {
-  "id": "DARS;891721;693e2acb-4770-46f6-94b8-c483bfbfc184",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-216, Soteska - Črmošnjice - Črnomelj, Občice - Črmošnjice, izmenično enosmerni promet, pomična zapora, obrezovanje rastlinja, do 16:00.",
-  "loc": "R1-216, Soteska - Črmošnjice",
-  "lat": 45.70851,
-  "lng": 15.07311,
-  "start": "2026-11-30T07:38:28.367Z",
-  "end": "2026-11-30T15:00:00Z",
-  "ts": "2026-11-30T07:40:14.683Z"
- },
- {
-  "id": "DARS;891719;9a711ff3-e9f4-40e8-84bd-95ad303f8681",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-606, Kanal - Lig - Mišček - Neblo, Mišček, izmenično enosmerni promet, pomična zapora, popravilo vozišča po nezgodi, do 16:00.",
-  "loc": "R3-606, Kanal - Lig - Mišček - Neblo",
-  "lat": 46.07824,
-  "lng": 13.54354,
-  "start": "2026-11-30T07:36:01.623Z",
-  "end": "2026-11-30T15:00:00Z",
-  "ts": "2026-11-30T07:36:37.49Z"
- },
- {
   "id": "DARS;759775;bbad9525-3d72-4f31-93a6-15e8c29c3e18",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "G2-103, Nova Gorica - Tolmin, pri Doblarju na dveh lokacijah, izmenično enosmerni promet, rekonstrukcija 110 kV stikališča HE Doblar in sanacija podpornih vencev in zidov, do 14. 12. 2026.",
@@ -312,17 +268,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-11-30T07:00:46.37Z"
  },
  {
-  "id": "DARS;891693;52439f91-ade9-483e-9a53-e2747cfe309c",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Maribor, počivališče Tepanje - priključek Sl. Bistrica jug v smeri Maribora, dela, oviran promet.",
-  "loc": "A1-E57, Ljubljana - Maribor",
-  "lat": 46.36363,
-  "lng": 15.51283,
-  "start": "2026-11-30T06:48:50.517Z",
-  "end": "2026-11-30T16:00:20.353Z",
-  "ts": "2026-11-30T06:48:56.587Z"
- },
- {
   "id": "DARS;891689;de26f293-08b5-49db-a3af-026d47ad92c8",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "R2-424, Boštanj - Planina, Vejice - Prapretno, izmenično enosmerni promet, zaščita ceste pred padajočim kamenjem, do 20. 3. 2027.",
@@ -343,28 +288,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-30T06:29:03.267Z",
   "end": "2026-12-05T22:59:00Z",
   "ts": "2026-11-30T06:33:18.907Z"
- },
- {
-  "id": "DARS;891675;e3a03e5b-db1c-4b5d-a970-c358dc14d882",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Maribor - Šentilj, izvoz Šentilj - prehod Šentilj v smeri Šentilja, Avstrije, dela, oviran promet.",
-  "loc": "A1-E57, E59, Maribor - Šentilj",
-  "lat": 46.67709,
-  "lng": 15.64852,
-  "start": "2026-11-30T06:13:33.273Z",
-  "end": "2026-11-30T17:00:27.457Z",
-  "ts": "2026-11-30T06:13:39.097Z"
- },
- {
-  "id": "DARS;891519;f5ae8246-04b2-4235-b296-41c8eda6c1a0",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, zaprt odstavni pas.",
-  "loc": "A1-E57, Ljubljana - Maribor",
-  "lat": 46.25187,
-  "lng": 14.97324,
-  "start": "2026-11-27T19:25:36.71Z",
-  "end": "2026-12-20T22:59:00Z",
-  "ts": "2026-11-27T21:13:26.62Z"
  },
  {
   "id": "DARS;884535;fc848beb-8535-48b5-94d6-6643983a27f6",
@@ -420,17 +343,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-03-18T08:26:57.24Z",
   "end": "2027-01-17T16:00:00Z",
   "ts": "2026-11-25T06:27:26.75Z"
- },
- {
-  "id": "DARS;890658;d68f7ddb-de50-4cf2-910e-61f725b44c52",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "G1-5, Celje - Krško, pri Kompoljah, izmenično enosmerni promet, obrezovanje rastlinja, do 30. 11. 2026.",
-  "loc": "G1-5, Radeče - Boštanj",
-  "lat": 46.03403,
-  "lng": 15.26353,
-  "start": "2026-11-24T12:00:53.493Z",
-  "end": "2026-11-30T16:00:00Z",
-  "ts": "2026-11-24T12:01:58.857Z"
  },
  {
   "id": "DARS;857373;53c04749-5c6d-428a-98a2-f14b1ec597e3",
