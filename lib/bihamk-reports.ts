@@ -26,10 +26,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Dozvoljen je saobraćaj za vozila do 3,5 tone, dok je za vozila preko 3,5 t saobraćaj i dalje obustavljen."
    },
    {
-    "title": "Ozimica-Topčić Polje (Papratnica)",
-    "text": "Zbog radova na rekonstrukciji raskrsnice na M-17 Ozimica-Topčić Polje na lokalitetu Papratnica svaki dan, osim nedjelje) od 07 do 16:30 sati saobraća se jednom trakom, naizmjenično."
-   },
-   {
     "title": "Podromanija-Sumbulovac (prevoj Romanija)",
     "text": "Zbog radova na izgradnji dodatne trake za spora vozila na magistralnom putu Podromanija-Sumbulovac, prevoj Romanija (uspon iz pravca Podromanije) dolazit će do povremenih obustava saobraćaja."
    },
@@ -70,7 +66,7 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na lokalitetu Orljani, u toku su radovi, zbog čega se radnim danima saobraća usporedno, jednom trakom."
    },
    {
-    "title": "Bužim",
+    "title": "Izmjena režima saobraćaja u Bužimu",
     "text": "Na magistralnoj cesti M-4.3 u Bužimu, zbog urušavanja potpornog zida i pješačke staze na dionici između Doma zdravlja i Osnovne škole u Bužimu ( dužini od 35 metara) putnička vozila saobraćaju naizmjenično, jednom trakom, dok je saobaćaj obustavljen za teretna vozila."
    },
    {
@@ -80,10 +76,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    {
     "title": "Tasovčići-Stolac",
     "text": "Na dionici Jančica-Bobanovo zbog sanacionih radova, svakog radnog dana u vremenu od 07 do 16 sati, saobraća se usporeno-jednom trakom."
-   },
-   {
-    "title": "Stup-Jošanica",
-    "text": "Zbog sanacionih radova, svakim radnim danom saobraća se usporeno, jednom trakom."
    },
    {
     "title": "Turbe-Nević Polje",
@@ -98,8 +90,8 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na magistralnoj cesti Srbljani-Bosanska Krupa, zabranjen je saobraćaj za vozila čija ukupna masa prelazi 20 tona. Na istoj dionici, na lokaciji mosta preko rijeke Une (u blizini lokaliteta Crno Jezero) vozila saobraćaju naizmjenično, jednom trakom, uz postavljene semafore."
    },
    {
-    "title": "Busovača",
-    "text": "zbog neophodnih radova svakog radnog dana od 07 do 17 sati na mjestu radova saobraća se naizmjenično, jednom trakom."
+    "title": "Izmjena režima saobraćaja u Busovači",
+    "text": "Zbog izgradnje kružne raskrsnice, svakog radnog dana od 07 do 17 sati, saobraća se naizmjenično, jednom trakom."
    },
    {
     "title": "Brčko-Bijeljina",
@@ -121,10 +113,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    {
     "title": "Priboj–Sapna",
     "text": "Na regionalnoj cesti R-456 Priboj–Sapna zbog sanacionih radova svakog dana (osim nedjelje) u vremenu od 7 do 17 sati saobraća se usporeno, naizmjeničnim propuštanjem vozila."
-   },
-   {
-    "title": "Čelić-Pukiš",
-    "text": "U toku su sanacioni radovi na regionalnom putu R-458 Čelić-Pukiš, zbog čega se svakim danom (osim nedjelje) u vremenu od 7 do 17 sati saobraća usporeno, jednom trakom."
    },
    {
     "title": "Turbe-Skender Vakuf/Kneževo (Šešići-Smet)",
