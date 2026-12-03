@@ -1,18 +1,18 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-12-01T23:45:22.259Z";
+export const PROMET_SI_UPDATED = "2026-12-03T03:16:15.093Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;892017;bf27ffe4-0a28-4478-be09-ece3e81319e0",
+  "id": "DARS;892034;3e8423ee-45b2-4190-8d97-39b20cdaedf7",
   "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, odstavni pas.",
-  "loc": "A1-E57, Ljubljana - Maribor",
-  "lat": 46.25315,
-  "lng": 14.97536,
-  "start": "2026-12-01T18:45:14.433Z",
-  "end": "2026-12-31T22:59:56.1Z",
-  "ts": "2026-12-01T18:45:59.17Z"
+  "desc": "A2, Karavanke - Ljubljana, pred počivališčem Voklo v smeri Ljubljane, dela, oviran promet.",
+  "loc": "A2-E61, Karavanke - Ljubljana",
+  "lat": 46.23064,
+  "lng": 14.4155,
+  "start": "2026-12-02T04:29:06.047Z",
+  "end": "2026-12-03T16:00:00Z",
+  "ts": "2026-12-02T17:43:53.157Z"
  },
  {
   "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
@@ -23,7 +23,7 @@ export const PROMET_SI: PrometSiEvent[] = [
   "lng": 15.5243,
   "start": "2025-10-02T05:56:02.493Z",
   "end": "2026-12-31T22:59:00Z",
-  "ts": "2026-12-01T16:00:34.35Z"
+  "ts": "2026-12-02T16:00:00.677Z"
  },
  {
   "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
@@ -34,7 +34,7 @@ export const PROMET_SI: PrometSiEvent[] = [
   "lng": 13.58984,
   "start": "2026-10-05T07:34:00Z",
   "end": "2026-12-24T16:00:00Z",
-  "ts": "2026-12-01T13:30:09.563Z"
+  "ts": "2026-12-02T13:30:45Z"
  },
  {
   "id": "DARS;891668;477eb979-24bd-469f-8619-be49da3a0357",
@@ -45,7 +45,40 @@ export const PROMET_SI: PrometSiEvent[] = [
   "lng": 13.81583,
   "start": "2026-11-30T06:01:55.233Z",
   "end": "2026-12-18T06:00:00Z",
-  "ts": "2026-12-01T12:30:39.517Z"
+  "ts": "2026-12-02T12:30:11.74Z"
+ },
+ {
+  "id": "DARS;892064;54d94e09-249f-4fa3-86e6-a608217bf032",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "G2-103, Nova Gorica - Tolmin, pri Čiginju, izmenično enosmerni promet, ureditev ceste, do 23. 1. 2027.",
+  "loc": "G2-103, Peršeti - Ušnik",
+  "lat": 46.15434,
+  "lng": 13.71682,
+  "start": "2026-12-02T06:45:06.397Z",
+  "end": "2027-01-23T22:59:00Z",
+  "ts": "2026-12-02T06:45:50.273Z"
+ },
+ {
+  "id": "DARS;892058;c58393da-b693-492c-b049-0a5b5b0cf654",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R2-419, Križaj - Čatež ob Savi, pri Velikem Mrševim, izmenično enosmerni promet, obrezovanje rastlinja, do 4. 12. 2026, dnevno med 7. in 17. uro.",
+  "loc": "R2-419, Križaj - Čatež ob Savi",
+  "lat": 45.88285,
+  "lng": 15.47969,
+  "start": "2026-12-02T06:23:15.327Z",
+  "end": "2026-12-04T16:00:00Z",
+  "ts": "2026-12-02T06:24:14.377Z"
+ },
+ {
+  "id": "DARS;892017;bf27ffe4-0a28-4478-be09-ece3e81319e0",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, odstavni pas.",
+  "loc": "A1-E57, Ljubljana - Maribor",
+  "lat": 46.25315,
+  "lng": 14.97536,
+  "start": "2026-12-01T18:45:14.433Z",
+  "end": "2026-12-31T22:59:56.1Z",
+  "ts": "2026-12-01T18:45:59.17Z"
  },
  {
   "id": "DARS;891954;83c5a09c-02df-4930-9032-d6a39dff16f2",
@@ -332,17 +365,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-03-18T08:26:57.24Z",
   "end": "2027-01-17T16:00:00Z",
   "ts": "2026-11-25T06:27:26.75Z"
- },
- {
-  "id": "DARS;890404;7e2ef4c9-6083-4842-bd2b-fc19a7233719",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-454, Maribor - Ptuj, pri Hajdošah, Gorečja vas, izmenično enosmerni promet, pomična zapora, obnove asfaltne prevleke na kolesarski stezi, do 2. 12. 2026.",
-  "loc": "R2-454, Miklavž - Hajdina",
-  "lat": 46.43605,
-  "lng": 15.81533,
-  "start": "2026-11-23T08:06:13.61Z",
-  "end": "2026-12-02T22:59:00Z",
-  "ts": "2026-11-23T08:09:09.13Z"
  },
  {
   "id": "DARS;879544;2a2e2e95-4aec-47bc-8c44-e376e1176fdb",
@@ -651,17 +673,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-06T08:51:09.583Z",
   "end": "2026-12-22T16:00:00Z",
   "ts": "2026-11-06T08:51:59.283Z"
- },
- {
-  "id": "DARS;887318;dd87edb7-caa2-4f9c-bf5f-2e2523d32d01",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-648, Pri Cerkvi - Struge - Smuka, v kraju Pri Cerkvi - Struge, izmenično enosmerni promet, obnova vodovoda, do 18. 12. 2026.",
-  "loc": "R3-648, Pri Cerkvi - Struge - Smuka",
-  "lat": 45.7828,
-  "lng": 14.77856,
-  "start": "2026-11-05T09:17:01.773Z",
-  "end": "2026-12-18T22:59:00Z",
-  "ts": "2026-11-05T09:19:15.513Z"
  },
  {
   "id": "DARS;886263;a8984756-60cf-4cb6-bdd3-74b0073b8522",

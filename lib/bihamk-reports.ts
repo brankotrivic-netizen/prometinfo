@@ -123,10 +123,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "u toku su sanacioni radovi, zbog čega se svakim danom (osim nedjelje) u vremenu od 7 do 17 sati saobraća usporeno, jednom trakom"
    },
    {
-    "title": "Most Ostrožac",
-    "text": "na regionalnoj cesti R-437 na mostu Ostrožac, zbog radova od 08 do 16 sati svakog radnog dana, povremeno se obustavlja saobraćaj (jedan sat obustava, jedan sat propuštanje vozila)."
-   },
-   {
     "title": "Visoko-Kiseljak",
     "text": "Na regionalnoj cesti R-443 Visoko-Kiseljak (dionica od skretanja za Tušnjiće prema Kiseljaku) zbog sanacionih radova od 10 do 15:30 sati saobraća se usporeno, jednom trakom (osim nedjelje)."
    },
