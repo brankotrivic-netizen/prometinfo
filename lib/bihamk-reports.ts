@@ -135,6 +135,10 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na regionalnoj cesti R-413a Čajdraš-Ovnak (Jagodići), zbog sanacionih radova od 08 do 17 sati, svaki dan osim nedjelje, saobraća se usporeno, jednom trakom."
    },
    {
+    "title": "Kakanj-Visoko (pružni prelaz Ćatići)",
+    "text": "Zbog izvođenja radova na pružnom prelazu Ćatići na regionalnoj cesti R-445 Kakanj-Visoko u subotu 05.12. od 08 do 20 sati doći će do obustave saobraćaja. Putnička vozila će se preusmjeriti na alternativni pravac ulicom Vatrogasna-D.Banjevac-podvožnjak ispod autoceste A-1 (pored Kamenog dvorca spoj sa R-454), a teretna vozila na autocestu A-1."
+   },
+   {
     "title": "Rudo-Granični prelaz Uvac",
     "text": "Zbog oštećenja mosta, zabranjen je saobraćaj za teretna vozila i autobuse, dok je za putnička vozila brzina kretanja na mostu ograničena na 20 km/h."
    }
