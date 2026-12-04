@@ -1,18 +1,29 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-12-04T13:58:22.050Z";
+export const PROMET_SI_UPDATED = "2026-12-04T21:47:43.791Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;892451;a15c1c5a-61c8-4fca-919d-33714014b3fd",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Obrežje - Ljubljana, priključek Bič - priključek Ivančna Gorica v smeri Ljubljane, dela, oviran promet.",
-  "loc": "A2-E70, Obrežje - Ljubljana",
-  "lat": 45.93123,
-  "lng": 14.84539,
-  "start": "2026-12-04T08:02:18.427Z",
-  "end": "2026-12-04T16:00:00Z",
-  "ts": "2026-12-04T13:57:40.473Z"
+  "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-677, Pišece - Zg. Pohanca - Krško, Zdole - Krško, izmenično enosmerni promet, pomična zapora, rekonstrukcija vozišča, do 31. 12. 2026, med 17. in 8. uro. Popolna zapora dnevno med 8. in 17. uro.",
+  "loc": "R3-677, Pišece - Zgornja Pohanca - Krško",
+  "lat": 45.96375,
+  "lng": 15.5243,
+  "start": "2025-10-02T05:56:02.493Z",
+  "end": "2026-12-31T22:59:00Z",
+  "ts": "2026-12-04T16:00:06.753Z"
+ },
+ {
+  "id": "DARS;887913;54c47c58-a847-48a2-b145-93a9a7045fde",
+  "type": "RoadOrCarriagewayOrLaneManagement",
+  "desc": "R3-707, Sp. Selnica - Duh na Ostrem vrhu, pri Zgornjem Slemenu, izmenično enosmerni promet, izvedba kablovoda, do 31. 12. 2026, popolna zapora vsak dan med 8. in 16. uro.",
+  "loc": "R3-707, Spodnja Selnica - Duh na Ostrem vrhu",
+  "lat": 46.59853,
+  "lng": 15.49998,
+  "start": "2026-11-09T08:30:31.413Z",
+  "end": "2026-12-31T06:59:00Z",
+  "ts": "2026-12-04T15:00:34.987Z"
  },
  {
   "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
@@ -48,17 +59,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-12-04T13:14:29.467Z"
  },
  {
-  "id": "DARS;892469;d5244a00-be20-4779-a912-ab5adf6411f1",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Ljubljana - Maribor, priključek Vransko - priključek Šentrupert v smeri Maribora, dela, zaprt vozni pas.",
-  "loc": "A1-E57, Ljubljana - Maribor",
-  "lat": 46.2519,
-  "lng": 14.97329,
-  "start": "2026-12-04T10:06:24.493Z",
-  "end": "2026-12-04T15:00:00Z",
-  "ts": "2026-12-04T12:39:52.78Z"
- },
- {
   "id": "DARS;891668;477eb979-24bd-469f-8619-be49da3a0357",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "R2-403, Bača - Kneža, pri Kneži, izmenično enosmerni promet, izvedba ukrepov pred padajočim kamenjem, do 18. 12. 2026. Od ponedeljka do petka popolna zapora dnevno od 7. do 13.30.",
@@ -68,17 +68,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-11-30T06:01:55.233Z",
   "end": "2026-12-18T06:00:00Z",
   "ts": "2026-12-04T12:30:15.303Z"
- },
- {
-  "id": "DARS;892475;c7de251f-adc8-4d9e-9709-dfb079e41584",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Karavanke - Ljubljana, priključek Brnik - priključek Brnik v smeri Ljubljane, dela, oviran promet.",
-  "loc": "A2-E61, Karavanke - Ljubljana",
-  "lat": 46.22626,
-  "lng": 14.42428,
-  "start": "2026-12-04T11:40:03.113Z",
-  "end": "2026-12-04T16:00:27.457Z",
-  "ts": "2026-12-04T11:40:04.79Z"
  },
  {
   "id": "DARS;759775;bbad9525-3d72-4f31-93a6-15e8c29c3e18",
@@ -136,17 +125,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-12-04T08:19:54.53Z"
  },
  {
-  "id": "DARS;891891;778b0e44-3581-4749-a59c-c4ec567811d1",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "G1-7, Kozina - Starod, pri Markovščini, izmenično enosmerni promet, vzdrževalna dela, do 15:00.",
-  "loc": "G1-7, Obrov - Kozina",
-  "lat": 45.55767,
-  "lng": 14.03908,
-  "start": "2026-12-01T06:43:59.16Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T08:14:14.273Z"
- },
- {
   "id": "DARS;869047;e848247c-b229-4869-b53c-e0586e4ac0d8",
   "type": "MaintenanceWorks",
   "desc": "R3-603, Most na Soči - Ušnik, pri Modrejcah, oviran promet, gradnje vodovoda Modrejce, do 31. 12. 2026.",
@@ -156,50 +134,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-08-11T07:13:15.763Z",
   "end": "2026-12-31T18:00:00Z",
   "ts": "2026-12-04T08:13:27.157Z"
- },
- {
-  "id": "DARS;892454;e24af9c0-31b1-4d43-a12d-a391754e085f",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-405, Famlje - Ribnica, Gornje Vreme - Suhorje, izmenično enosmerni promet, pomična zapora, obrezovanje rastlinja, do 15:00.",
-  "loc": "R2-405, Famlje - Ribnica",
-  "lat": 45.65395,
-  "lng": 14.06444,
-  "start": "2026-12-04T08:07:15.65Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T08:08:45.913Z"
- },
- {
-  "id": "DARS;892453;b3f2916b-3c62-4b63-b791-2e20c50febb7",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "G1-7, Kozina - Starod, pri Podgradu, izmenično enosmerni promet, pomična zapora, urejanje brežin, do 15:00.",
-  "loc": "G1-7, Podgrad - Obrov",
-  "lat": 45.52755,
-  "lng": 14.13022,
-  "start": "2026-12-04T08:05:17.82Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T08:06:55.963Z"
- },
- {
-  "id": "DARS;892452;e76258d1-d15f-4ff1-a391-0361821b3138",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-604, Ročinj - Lig, pri Kambreškem, izmenično enosmerni promet, pomična zapora, čiščenje cestišča, do 16:00.",
-  "loc": "R3-604, Ročinj - Lig",
-  "lat": 46.12551,
-  "lng": 13.66105,
-  "start": "2026-12-04T08:03:15.623Z",
-  "end": "2026-12-04T15:00:00Z",
-  "ts": "2026-12-04T08:04:56.567Z"
- },
- {
-  "id": "DARS;892449;9a1f84ef-8821-472d-8bf4-ded6bdbfefa0",
-  "type": "MaintenanceWorks",
-  "desc": "H4, Razdrto - Nova Gorica, uvoz Vipava v smeri Vrtojbe, Italije, dela, oviran promet.",
-  "loc": "H4, Razdrto - Nova Gorica",
-  "lat": 45.83722,
-  "lng": 13.95415,
-  "start": "2026-12-04T08:00:22.983Z",
-  "end": "2026-12-04T18:00:00Z",
-  "ts": "2026-12-04T08:00:35.173Z"
  },
  {
   "id": "DARS;892443;23822a24-aa73-457c-a609-6ccc3d74b69a",
@@ -224,17 +158,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-12-04T07:32:48.547Z"
  },
  {
-  "id": "DARS;892441;edc5fe25-d324-4d86-8506-68ee4b7b6ecb",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Koper - Ljubljana, priključek Unec - priključek Logatec v smeri Ljubljane, dela, zaprt odstavni pas.",
-  "loc": "A1-E61, E70, Koper - Ljubljana",
-  "lat": 45.82845,
-  "lng": 14.29195,
-  "start": "2026-12-04T07:30:52.353Z",
-  "end": "2026-12-04T18:00:00Z",
-  "ts": "2026-12-04T07:31:09.363Z"
- },
- {
   "id": "DARS;892439;3a9e99ab-949f-4b96-a5b1-37d9d684f82c",
   "type": "RoadOrCarriagewayOrLaneManagement",
   "desc": "R2-411, Kranj - Podtabor, pri Naklem, izmenično enosmerni promet, rekonstrukcija ceste, do 20. 12. 2026.",
@@ -257,61 +180,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "ts": "2026-12-04T07:09:34.117Z"
  },
  {
-  "id": "DARS;892428;d40671d7-b9cd-4e4d-bb82-abbe32ee4992",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-420, Brežice - Dobova - Rigonce, pri Brežicah, izmenično enosmerni promet, popravilo varnostne ograje, do 15:00.",
-  "loc": "R2-420, Brežice - Dobova - Rigonce",
-  "lat": 45.9008,
-  "lng": 15.61133,
-  "start": "2026-12-04T11:00:00Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T06:25:47.443Z"
- },
- {
-  "id": "DARS;892427;43da99f9-9280-4cc2-929b-3d59a4c91c69",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-419, Križaj - Čatež ob Savi, pri Krški vasi, izmenično enosmerni promet, popravilo varnostne ograje, do 15:00.",
-  "loc": "R2-419, Križaj - Čatež ob Savi",
-  "lat": 45.89185,
-  "lng": 15.58244,
-  "start": "2026-12-04T06:23:10.89Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T06:24:16.65Z"
- },
- {
-  "id": "DARS;892426;5b5a71cf-f70e-4e0a-9777-4f6bfbf6596b",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R1-225, Radmirje - Mozirje, Grušovlje - Šentjanž, izmenično enosmerni promet, pomična zapora, popravilo bankin, do 15:00.",
-  "loc": "R1-225, Radmirje - Mozirje",
-  "lat": 46.31612,
-  "lng": 14.88246,
-  "start": "2026-12-04T06:21:58.803Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T06:22:45.89Z"
- },
- {
-  "id": "DARS;892418;7e34cdc2-9c97-4f2a-8837-0828b771aa1c",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-657, Petrina - Grivac - Mirtoviči, Kuželj - Srobotnik, izmenično enosmerni promet, pomična zapora, popravilo varnostne ograje, do 15:00.",
-  "loc": "R3-657, Petrina - Grivac - Mirtoviči",
-  "lat": 45.48996,
-  "lng": 14.8004,
-  "start": "2026-12-04T05:56:53.697Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-04T05:57:31.793Z"
- },
- {
-  "id": "DARS;892377;09f5c025-ce55-4f7a-9d30-15eedeaab6f5",
-  "type": "MaintenanceWorks",
-  "desc": "A2, Karavanke - Ljubljana, počivališče Voklo - priključek Brnik v smeri Ljubljane, dela, zaprt odstavni pas, zavarovanje gradbišča.",
-  "loc": "A2-E61, Karavanke - Ljubljana",
-  "lat": 46.22574,
-  "lng": 14.42532,
-  "start": "2026-12-03T18:09:16.05Z",
-  "end": "2026-12-04T17:00:00Z",
-  "ts": "2026-12-03T18:10:40.343Z"
- },
- {
   "id": "DARS;886263;a8984756-60cf-4cb6-bdd3-74b0073b8522",
   "type": "MaintenanceWorks",
   "desc": "A1, Ljubljana - Maribor, razcep Zadobrova - priključek Domžale v smeri Celja, dela, promet poteka po dveh zoženih pasovih.",
@@ -321,17 +189,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-10-30T04:09:25.343Z",
   "end": "2027-01-10T08:00:00Z",
   "ts": "2026-12-03T09:49:33.273Z"
- },
- {
-  "id": "DARS;892274;92c1208d-c2b6-40f9-ae72-594e8092d698",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-419, Križaj - Čatež ob Savi, na Čatežu ob Savi, izmenično enosmerni promet, zamenjava pokrova jaška, do 4. 12. 2026.",
-  "loc": "R2-419, Križaj - Čatež ob Savi",
-  "lat": 45.89337,
-  "lng": 15.59852,
-  "start": "2026-12-03T08:17:54.353Z",
-  "end": "2026-12-04T14:00:00Z",
-  "ts": "2026-12-03T08:18:40.893Z"
  },
  {
   "id": "DARS;839556;fa74180b-a261-4830-9225-be082192db4a",
@@ -376,17 +233,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2026-12-02T06:45:06.397Z",
   "end": "2027-01-23T22:59:00Z",
   "ts": "2026-12-02T06:45:50.273Z"
- },
- {
-  "id": "DARS;892058;c58393da-b693-492c-b049-0a5b5b0cf654",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R2-419, Križaj - Čatež ob Savi, pri Velikem Mrševim, izmenično enosmerni promet, obrezovanje rastlinja, do 4. 12. 2026, dnevno med 7. in 17. uro.",
-  "loc": "R2-419, Križaj - Čatež ob Savi",
-  "lat": 45.88285,
-  "lng": 15.47969,
-  "start": "2026-12-02T06:23:15.327Z",
-  "end": "2026-12-04T16:00:00Z",
-  "ts": "2026-12-02T06:24:14.377Z"
  },
  {
   "id": "DARS;892017;bf27ffe4-0a28-4478-be09-ece3e81319e0",
