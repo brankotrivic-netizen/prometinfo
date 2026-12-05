@@ -1,29 +1,18 @@
 // SAMODEJNO ZAJETO: promet.si / NAP (DARS) — slovenski prometni dogodki/dela (DATEX II).
 // Prikazani le trenutno veljavni. Vir: b2b.nap.si (DARS). desc = uradni slovenski opis.
 export interface PrometSiEvent { id: string; type: string; desc: string; loc: string; lat: number | null; lng: number | null; start: string; end: string; ts: string }
-export const PROMET_SI_UPDATED = "2026-12-04T21:47:43.791Z";
+export const PROMET_SI_UPDATED = "2026-12-05T12:45:32.054Z";
 export const PROMET_SI: PrometSiEvent[] = [
  {
-  "id": "DARS;815489;4d2873e7-b889-4a83-8711-55d412b61653",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-677, Pišece - Zg. Pohanca - Krško, Zdole - Krško, izmenično enosmerni promet, pomična zapora, rekonstrukcija vozišča, do 31. 12. 2026, med 17. in 8. uro. Popolna zapora dnevno med 8. in 17. uro.",
-  "loc": "R3-677, Pišece - Zgornja Pohanca - Krško",
-  "lat": 45.96375,
-  "lng": 15.5243,
-  "start": "2025-10-02T05:56:02.493Z",
-  "end": "2026-12-31T22:59:00Z",
-  "ts": "2026-12-04T16:00:06.753Z"
- },
- {
-  "id": "DARS;887913;54c47c58-a847-48a2-b145-93a9a7045fde",
-  "type": "RoadOrCarriagewayOrLaneManagement",
-  "desc": "R3-707, Sp. Selnica - Duh na Ostrem vrhu, pri Zgornjem Slemenu, izmenično enosmerni promet, izvedba kablovoda, do 31. 12. 2026, popolna zapora vsak dan med 8. in 16. uro.",
-  "loc": "R3-707, Spodnja Selnica - Duh na Ostrem vrhu",
-  "lat": 46.59853,
-  "lng": 15.49998,
-  "start": "2026-11-09T08:30:31.413Z",
-  "end": "2026-12-31T06:59:00Z",
-  "ts": "2026-12-04T15:00:34.987Z"
+  "id": "DARS;892599;eed08aa5-cc76-4d41-afe6-9ebc9789350d",
+  "type": "MaintenanceWorks",
+  "desc": "A2, Ljubljana - Obrežje, priključek Ivančna Gorica - priključek Bič v smeri Novega mesta, dela, oviran promet.",
+  "loc": "A2-E70, Ljubljana - Obrežje",
+  "lat": 45.93424,
+  "lng": 14.81704,
+  "start": "2026-12-05T07:42:50.037Z",
+  "end": "2026-12-05T14:00:00Z",
+  "ts": "2026-12-05T12:14:07.21Z"
  },
  {
   "id": "DARS;881585;23dec5b7-3887-4f5d-8027-f04b5b5d6802",
@@ -34,7 +23,40 @@ export const PROMET_SI: PrometSiEvent[] = [
   "lng": 13.58984,
   "start": "2026-10-05T07:34:00Z",
   "end": "2026-12-24T16:00:00Z",
-  "ts": "2026-12-04T13:30:47.92Z"
+  "ts": "2026-12-05T07:00:59.35Z"
+ },
+ {
+  "id": "DARS;892593;1ed214e6-0b22-4d63-8d3c-b66adcd6797c",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Koper - Ljubljana, počivališče Ravbarkomanda - priključek Unec v smeri Ljubljane, dela, zaprt vozni pas.",
+  "loc": "A1-E61, E70, Koper - Ljubljana",
+  "lat": 45.79233,
+  "lng": 14.22998,
+  "start": "2026-12-05T06:53:26.583Z",
+  "end": "2026-12-05T13:00:00Z",
+  "ts": "2026-12-05T06:53:29.527Z"
+ },
+ {
+  "id": "DARS;892591;94a62c00-008f-498a-bd51-d12e93244e8f",
+  "type": "MaintenanceWorks",
+  "desc": "A2, Ljubljana - Karavanke, počivališče Voklo - počivališče Voklo v smeri Karavank, Avstrije, dela, oviran promet.",
+  "loc": "A2-E61, Ljubljana - Karavanke",
+  "lat": 46.22065,
+  "lng": 14.43553,
+  "start": "2026-12-05T06:25:57.57Z",
+  "end": "2026-12-05T16:00:36.603Z",
+  "ts": "2026-12-05T06:26:00.063Z"
+ },
+ {
+  "id": "DARS;888463;c812cdbe-00ef-49e4-98b5-4f54868c9666",
+  "type": "MaintenanceWorks",
+  "desc": "A1, Maribor - Ljubljana, izvoz Vransko - uvoz Vransko v smeri Ljubljane, dela, odstavni pas.",
+  "loc": "A1-E57, Maribor - Ljubljana",
+  "lat": 46.25202,
+  "lng": 14.97323,
+  "start": "2026-11-12T05:37:06.08Z",
+  "end": "2026-12-31T22:00:00Z",
+  "ts": "2026-12-05T06:04:51.053Z"
  },
  {
   "id": "DARS;892438;e2c4f620-d326-48cc-8401-b445f7d6953e",
@@ -420,17 +442,6 @@ export const PROMET_SI: PrometSiEvent[] = [
   "start": "2025-10-15T06:04:12.81Z",
   "end": "2027-05-15T21:59:00Z",
   "ts": "2026-11-27T08:13:07.307Z"
- },
- {
-  "id": "DARS;888463;c812cdbe-00ef-49e4-98b5-4f54868c9666",
-  "type": "MaintenanceWorks",
-  "desc": "A1, Maribor - Ljubljana, izvoz Vransko - uvoz Vransko v smeri Ljubljane, dela, odstavni pas.",
-  "loc": "A1-E57, Maribor - Ljubljana",
-  "lat": 46.25202,
-  "lng": 14.97323,
-  "start": "2026-11-12T05:37:06.08Z",
-  "end": "2026-12-06T22:00:00Z",
-  "ts": "2026-11-27T07:29:17.357Z"
  },
  {
   "id": "DARS;839549;c2fb3fde-5b97-4a9f-beda-20f15fb6f642",
