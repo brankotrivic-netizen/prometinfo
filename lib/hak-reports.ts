@@ -3,32 +3,32 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "5.12.2026. 13:40",
-  "text": "Kolnici su mokri ili vlažni i skliski u većem dijelu unutrašnjosti, gdje mjestimice i povremeno pada slab snijeg. Zbog niskih temperatura moguća je poledica, osobito na mostovima i nadvožnjacima. Ponegdje ima i magle. Zastoji su mogući povremeno na dionicama cesta gdje traju radovi te na gradskim prometnicama i obilaznicama. Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama te da na put ne kreću bez zimske opreme. Zbog jakog vjetra samo za osobna vozila otvorena je autocesta A6 Rijeka-Zagreb između čvorova Delnice i Kikovica (obilazak za ostale skupine je DC3 kroz Gorski kotar). Na autocesti A7 između čvorova Rijeka istok i Šmrika i Jadranskoj magistrali (DC8) između …"
+  "updated": "5.12.2026. 21:58",
+  "text": "Kolnici su mokri ili vlažni i skliski u većem dijelu unutrašnjosti, a zbog niskih temperatura moguća je poledica, osobito na mostovima i nadvožnjacima. Ponegdje ima i magle. Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te da na put ne kreću bez zimske opreme. Zbog vjetra: samo za osobna vozila otvorene su: autocesta A6 Rijeka-Zagreb između čvorova Delnice i Kikovica (obilazak za ostale skupine je DC3 kroz Gorski kotar); omiška obilaznica (DC553). ostale zabrane: na autocesti A7 između čvorova Rijeka istok i Šmrika i Jadranskoj magistrali (DC8) između Novog Vinodolskog i Karlobaga zabrana je prometa za autobuse na kat, vo…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "5.12.2026. 12:26",
+  "updated": "5.12.2026. 21:58",
   "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "5.12.2026. 12:26",
-  "text": "U prekidu je katamaranska linija Novalja-Rab-Rijeka. Izmjene u redu plovidbe: 05. prosinca katamaran na liniji Split - Bol - Jelsa s polaskom iz luke Split u 16:30 plovi na relaciji Split -Stari Grad bez uplova u luke Bol i Jelsa 05. prosinca katamaran na liniji Rijeka-Cres-Martinšćica-Unije-Susak-Mali Lošinj plovi bez pristajanja u luku Martinšćica 05. prosinca liniju Olib - Silba - Premuda - Zadar i obratno u 14:00 sati s polaskom iz Zadra preuzima katamaran Kalelarga (umjesto katamarana Borik ) 0 6. prosinca trajekt će u II. polaznom putovanju iz luke Vis za luku Split isploviti u 17:30 sati (umjesto u 16:30 sati), a u povratnom putovanju iz luke Split za luku Vis isploviti u 20:00 sati (…"
+  "updated": "5.12.2026. 21:58",
+  "text": "U prekidu je trajektna linija Sućuraj-Drvenik. Linije u prekidu 06. prosinca: katamaranska linija: Pula-Zadar-Pula. Izmjene u redu plovidbe: 05. prosinca katamaran na liniji Rijeka-Cres-Martinšćica-Unije-Susak-Mali Lošinj plovi bez pristajanja u luku Martinšćica 0 6. prosinca trajekt će u II. polaznom putovanju iz luke Vis za luku Split isploviti u 17:30 sati (umjesto u 16:30 sati), a u povratnom putovanju iz luke Split za luku Vis isploviti u 20:00 sati (umjesto u 19:00 sati). 12. prosinca trajekt će iz luke Preko za luku Zadar/Gaženica isploviti u 01:00 sat do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "5.12.2026. 12:20",
+  "updated": "5.12.2026. 21:58",
   "text": "Stanje u željezničkom putničkom prometu Od 26. studenoga do 11. prosinca 2026., od ponedjeljka do petka, uvodi se vlak 18250 Sesvete 7.05 – Zagreb GK 7.22. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Koprivnica umjesto vlaka 2251 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Sveti Ivan Žabno putnike vlakova 2381, 2383 i 2385 od ponedjeljka do petka, osim praznikom i blagd…"
  },
  {
   "title": "Ograničenja za teretna vozila",
-  "updated": "5.12.2026. 11:25",
+  "updated": "5.12.2026. 16:50",
   "text": "NAREDBU O OGRANIČENJU PROMETA NA CESTAMA I. Ograničava se promet teretnim automobilima s ili bez prikolice čija najveća dopuštena masa prelazi 7,5 tona, vozilima koja su sama ili s priključnim vozilima dulja od 14 m (u daljnjem tekstu: teretni automobili), traktorima, zaprežnim vozilima, radnim vozilima i drugim strojevima te vozilima koji se na ravnoj cesti ne mogu kretati brzinom većom od 40 km/sat i vozilima za osposobljavanje kandidata za vozače (kada se obavlja obuka iz nastavnog predmeta upravljanje vozilom), na državnim trajektnim lukama Split i Zadar te na sljedećim državnim cestama: 1. na dijelu državne ceste D8, na relaciji: raskrižje s D40 (čvor Bakar) – Zadar – Split – granični p…"
  },
  {
   "title": "Prometna prognoza",
-  "updated": "5.12.2026. 11:25",
+  "updated": "5.12.2026. 16:50",
   "text": "Prometna prognoza za Hrvatsku za 6. prosinca 2026. Tijekom jutra vidljivost će mjestimice biti smanjena zbog magle. Na cestama gdje ima magle, kolnici su vlažni i skliski. Zbog niskih temperatura moguća je poledica, posebice na mostovima, vijaduktima i nadvožnjacima kao i zasjenjenim i vlažnim dijelovima kolnika. Zbog vjetra u priobalju moguće su zabrane prometa za pojedine skupine vozila, posebice na cestama u podvelebitskom području. Dulja čekanja u prometu teretnih vozila očekuju se na graničnim prijelazima Svilaj, Jasenovac, Bajakovo i Tovarnik. Zbog vjetra mogući su poremećaji u redu plovidbe u pomorskom prometu. Zbog promjenjive vremenske situacije pratite aktualne informacije o stanju…"
  },
  {
@@ -38,22 +38,22 @@ export const HAK_REPORTS: HakReport[] = [
  },
  {
   "title": "Vožnja po mokrim i skliskim kolnicima",
-  "updated": "5.12.2026. 10:50",
+  "updated": "5.12.2026. 16:50",
   "text": "Kod vožnje po mokrim i skliskim kolnicima, savjetujemo Vam: provjeriti stanje guma i metlica brisača, obvezno uključiti kratka svjetla i danju, bez obzira na vidljivost, držati propisani sigurnosni razmak između vozila, osobito kod vožnje u koloni, izbjegavati nagla kočenja, voziti opreznije, ne precjenjujte svoje vozačke sposobnosti i ne dovodite bespotrebno u opasnost sebe, svoje suputnike i sve ostale sudionike u prometu. Video - HAK savjetnik za zimu - vožnja po mokrim i skliskim kolnicima Podsjećamo vozače da je sukladno članku 102. Zakona o sigurnosti prometa na cestama (NN 70/2019) od 1. studenog do 31. ožujka i danju na motornim vozilima obavezno korištenje dnevnih ili kratkih svjeta…"
  },
  {
   "title": "Vožnja zimi, po magli ili poledici",
-  "updated": "5.12.2026. 10:50",
+  "updated": "5.12.2026. 16:50",
   "text": "Savjeti za vožnju zimi i u uvjetima smanjene vidljivosti na cestama: informirajte se prije polaska na put o stanju i prohodnosti cestapodsjetite se na obvezu korištenja zimske opreme, na zimskim dionicama određenih cesta u Hrvatskoj od 15.11. do 15.4. provjerite pripremljenost Vašeg vozila za vožnju zimi - zimska oprema, rashladna tekućina, tekućina za stakla, metlice brisača, rasvjeta i sl. nemojte voziti brzo, povećajte razmak između vozila i prilagodite brzinu uvjetima na cesti. Sigurna brzina vožnje u uvjetima snijega, leda ili magle uvijek je niža od najveće dopuštene brzine na toj dionici opreznije vozite na hladnijim mjestima gdje je moguća poledica - mostovi, nadvožnjaci i sl. vozite…"
  },
  {
   "title": "Savjeti za sigurnu vožnju",
-  "updated": "5.12.2026. 10:51",
+  "updated": "5.12.2026. 16:50",
   "text": "Prije svakog kretanja na put: planirajte put i uzmite u obzir alternativne pravce - najkraći put na karti nije nužno i najbrži odmorite se - umorni vozači gube koncentraciju pa se na dužim putovanjima treba češće odmarati provjerite ulje, rashladnu, kočionu i tekućinu za pranje vjetrobranskog stakla - ako je razina niska rashladna tekućina može se dopuniti destiliranom vodom ili vodom iz slavine (ne više od 3 dcl) provjerite tlak u gumama, stanje i dubinu utora na njima (barem 3 mm) ponesite nešto za jelo i (osvježavajuće) piće. Katkad putovanje traje duže od očekivanog provjerite imate li rezervni kotač, rezervne žaruljice i osigurače provjerite imate li sigurnosnu opremu (reflektirajući pr…"
  },
  {
   "title": "Savjeti MUP-a i HAK-a motociklistima",
-  "updated": "5.12.2026. 10:50",
+  "updated": "5.12.2026. 16:50",
   "text": "Savjeti MUP-a i HAK-a motociklistima: uvijek nosite zaštitnu kacigu i ostalu opremu (jakna, hlače, štitnici, čizme i rukavice) očistite vizir kacige i pravilno je zategnite preporuka je da nosite svjetliju odjeću i kacigu, \"življih\" boja, odnosno s reflektirajućim detaljima provjerite tlak u gumama upalite dnevno ili kratko svjetlo ne upravljajte pod utjecajem alkohola ili droga poštujte dopuštena ograničenja brzine ne precjenjujte svoje vozačke sposobnosti vozite s upaljenim svjetlima, tako ste uočljiviji drugima nemojte pretjecati gdje nije dopušteno ili je rizično prilagodite brzinu vožnje uvjetima na cesti (stanju i karakteristikama ceste) prilikom vožnje u skupini, vozite u slijedu jeda…"
  }
 ];
