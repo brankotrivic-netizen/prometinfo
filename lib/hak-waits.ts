@@ -3,23 +3,23 @@
 export interface HakWait { id: string; name: string; ulazMin: number | null; izlazMin: number | null; ulazTxt: string; izlazTxt: string; truckUlazMin: number | null; truckIzlazMin: number | null; truckUlazTxt: string; truckIzlazTxt: string; level: string; waitMinutes: number | null; ulazTs: string; izlazTs: string; ulazTsISO: string; izlazTsISO: string; ts: string; tsISO: string }
 export const HAK_WAITS: HakWait[] = [
  {
-  "id": "hr-bajakovo",
-  "name": "Bajakovo (Batrovci)",
-  "ulazMin": null,
+  "id": "ba-gradiska",
+  "name": "Stara Gradiška (Bosanska Gradiška)",
+  "ulazMin": 60,
   "izlazMin": null,
-  "ulazTxt": "-",
+  "ulazTxt": "1 h",
   "izlazTxt": "-",
-  "truckUlazMin": 60,
+  "truckUlazMin": null,
   "truckIzlazMin": null,
-  "truckUlazTxt": "1 h",
+  "truckUlazTxt": "-",
   "truckIzlazTxt": "-",
-  "level": "unknown",
-  "waitMinutes": null,
-  "ulazTs": "Nema podataka",
+  "level": "moderate",
+  "waitMinutes": 60,
+  "ulazTs": "6.12.2026. 13:09:08",
   "izlazTs": "Nema podataka",
-  "ulazTsISO": "",
+  "ulazTsISO": "2026-12-06T13:09:08+02:00",
   "izlazTsISO": "",
-  "ts": "",
-  "tsISO": ""
+  "ts": "6.12.2026. 13:09:08",
+  "tsISO": "2026-12-06T13:09:08+02:00"
  }
 ];
