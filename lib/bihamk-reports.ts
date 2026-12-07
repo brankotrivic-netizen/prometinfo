@@ -90,10 +90,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na magistralnoj cesti Srbljani-Bosanska Krupa, zabranjen je saobraćaj za vozila čija ukupna masa prelazi 20 tona. Na istoj dionici, na lokaciji mosta preko rijeke Une (u blizini lokaliteta Crno Jezero) vozila saobraćaju naizmjenično, jednom trakom, uz postavljene semafore."
    },
    {
-    "title": "Izmjena režima saobraćaja u Busovači",
-    "text": "Zbog izgradnje kružne raskrsnice, svakog radnog dana od 07 do 17 sati, saobraća se naizmjenično, jednom trakom."
-   },
-   {
     "title": "Brčko-Bijeljina",
     "text": "Zbog radova na proširenju mosta, izmijenjen je režim saobraćaja na ulazu u Bijeljinu. Vozila ukupne mase do 3,5 tone usmjeravaju se preko privremene obilaznice koja se nalazi u neposrednoj blizini gradilišta, dok se vozila preko 3,5 tone ukupne mase usmjeravaju kroz naselje Velika Obarska."
    },
@@ -106,10 +102,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
  {
   "label": "Regionalne ceste",
   "items": [
-   {
-    "title": "Zenica-Lašva",
-    "text": "Zbog sanacionih radova na regionalnoj cesti Zenica-Lašva od 08 do 17 sati, svaki dan osim nedjelje, saobraća se usporeno, jednom trakom."
-   },
    {
     "title": "Priboj–Sapna",
     "text": "Na regionalnoj cesti R-456 Priboj–Sapna zbog sanacionih radova svakog dana (osim nedjelje) u vremenu od 7 do 17 sati saobraća se usporeno, naizmjeničnim propuštanjem vozila."
