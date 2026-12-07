@@ -3,22 +3,22 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "6.12.2026. 21:03",
+  "updated": "7.12.2026. 02:57",
   "text": "Autoceste A1 između čvorova Sveti Rok i Rovanjska i A6 između čvorova Delnice i Kikovica otvorene su za sve skupine vozila. Niske su temperature te je na cestama u unutrašnjosti moguća poledica. Zastoji su povremeno na dionicama cesta gdje traju radovi. Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez zimske opreme. Zbog jakog vjetra na Jadranskoj magistrali (DC8) između Senja i Karlobaga i omiškoj obilaznici (DC553) zabrana je prometa za autobuse na kat, vozila s prikolicama i motocikle, a na Jadranskoj magistrali (DC8) između Karlobaga i Svete Marije Magdalene dodatno je zabrana za dostavna i vozila …"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "6.12.2026. 19:49",
+  "updated": "7.12.2026. 02:57",
   "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "6.12.2026. 21:14",
+  "updated": "7.12.2026. 02:57",
   "text": "U prekidu je trajektna linija Prizna-Žigljen . Izmjene u redu plovidbe: 7. prosinca trajek na liniji 632 Sućuraj-Drvenik zbog nepovoljnih vremenskih uvijeta isplovit će u 07:00 sati, umjesto u 06:30 sati iz luke Sućuraj 12. prosinca trajekt će iz luke Preko za luku Zadar/Gaženica isploviti u 01:00 sat do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske linije (redovi plovidbe s c…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "6.12.2026. 17:54",
+  "updated": "6.12.2026. 23:33",
   "text": "Stanje u željezničkom putničkom prometu Od 26. studenoga do 11. prosinca 2026., od ponedjeljka do petka, uvodi se vlak 18250 Sesvete 7.05 – Zagreb GK 7.22. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Koprivnica umjesto vlaka 2251 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Sveti Ivan Žabno putnike vlakova 2381, 2383 i 2385 od ponedjeljka do petka, osim praznikom i blagd…"
  },
  {
