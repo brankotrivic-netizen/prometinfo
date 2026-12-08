@@ -42,10 +42,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na magistralnoj cesti Jablanica-Blidinje, na dionici Jablanica-Kosne Luke, zbog radova svakog dana (osim nedjelje) od 7 do 17 sati saobraća se usporeno, naizmjeničnim propuštanjem vozila."
    },
    {
-    "title": "M-17 Ilidža",
-    "text": "Zbog radova na izgradnji dva kružna toka (spoj magistralnog puta M-17 sa ulicom Samira Ćatovića Kobre i spoj magistralnog puta M-17 sa ulicom Željeznička-Emira Bogunića Čarlija), saobraćaj je preusmjeren na alternativne pravce. Molimo vozače za oprez i poštivanje privremene signalizacije."
-   },
-   {
     "title": "Lončari-Pelagićevo",
     "text": "U toku je izgradnja kružne raskrsnice, zbog čega se putnička vozila usmjeravaju na alernativni pravac, dok teretna vozila prolaze kroz raskrsnicu. Obavezno je poštivanje postavljene signalizacije."
    },
@@ -87,7 +83,7 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    },
    {
     "title": "Srbljani-Bosanska Krupa",
-    "text": "Na magistralnoj cesti Srbljani-Bosanska Krupa, zabranjen je saobraćaj za vozila čija ukupna masa prelazi 20 tona. Na istoj dionici, na lokaciji mosta preko rijeke Une (u blizini lokaliteta Crno Jezero) vozila saobraćaju naizmjenično, jednom trakom, uz postavljene semafore."
+    "text": "Zbog oštećenja na mostu, zabranjen je saobraćaj za vozila čija ukupna masa prelazi 20 tona (osim autobusa), dok vozila do 20 tona preko mosta saobraćaju naizmjenično, jednom trakom. Alternativni pravac za vozila iznad 20 tona je Srbljani-Cazin-Ljusina."
    },
    {
     "title": "Brčko-Bijeljina",
@@ -124,7 +120,7 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    },
    {
     "title": "Čajdraš-Ovnak (Jagodići)",
-    "text": "Na regionalnoj cesti R-413a Čajdraš-Ovnak (Jagodići), zbog sanacionih radova od 08 do 17 sati, svaki dan osim nedjelje, saobraća se usporeno, jednom trakom."
+    "text": "Na regionalnoj cesti R-413a Čajdraš-Ovnak (Jagodići), zbog sanacionih radova od 08 do 17 sati, svaki dan osim nedjelje, saobraća se usporeno."
    },
    {
     "title": "Rudo-Granični prelaz Uvac",
