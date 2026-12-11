@@ -86,10 +86,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Zbog oštećenja na mostu, zabranjen je saobraćaj za vozila čija ukupna masa prelazi 20 tona (osim autobusa), dok vozila do 20 tona preko mosta saobraćaju naizmjenično, jednom trakom. Alternativni pravac za vozila iznad 20 tona je Srbljani-Cazin-Ljusina."
    },
    {
-    "title": "Brčko-Bijeljina",
-    "text": "Zbog radova na proširenju mosta, izmijenjen je režim saobraćaja na ulazu u Bijeljinu. Vozila ukupne mase do 3,5 tone usmjeravaju se preko privremene obilaznice koja se nalazi u neposrednoj blizini gradilišta, dok se vozila preko 3,5 tone ukupne mase usmjeravaju kroz naselje Velika Obarska."
-   },
-   {
     "title": "Brod na Drini-GP Hum/Šćepan Polje",
     "text": "Zbog brojnih odrona i opasnosti od klizišta na magistralnom putu Brod na Drini-GP Hum/Šćepan Polje putnička vozila saobraćaju otežano, dok teretna ne mogu proći."
    }
@@ -117,10 +113,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    {
     "title": "Visoko-Kiseljak",
     "text": "Na regionalnoj cesti R-443 Visoko-Kiseljak (dionica od skretanja za Tušnjiće prema Kiseljaku) zbog sanacionih radova od 10 do 15:30 sati saobraća se usporeno, jednom trakom (osim nedjelje)."
-   },
-   {
-    "title": "Čajdraš-Ovnak (Jagodići)",
-    "text": "Na regionalnoj cesti R-413a Čajdraš-Ovnak (Jagodići), zbog sanacionih radova od 08 do 17 sati, svaki dan osim nedjelje, saobraća se usporeno."
    },
    {
     "title": "Rudo-Granični prelaz Uvac",
