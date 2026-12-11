@@ -2439,8 +2439,8 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeCam()
     if(pr.note) html+='<p class="meta">ℹ️ '+pr.note+'</p>';
     if(!all.length){ html+='<p class="meta">Na tej poti ni mejne kontrole (Schengen) — preveri le gostoto prometa na zemljevidu.</p>'; }
     else {
-      var mc=myCross(pr), list=pr.recommended.map(function(id){ return [id,'recommended']; }).concat(pr.alternative.map(function(id){ return [id,'alternative']; }), pr.avoid.map(function(id){ return [id,'avoid']; }));
-      list.sort(function(a,b){ return (b[0]===mc?1:0)-(a[0]===mc?1:0); });
+      var list=pr.recommended.map(function(id){ return [id,'recommended']; }).concat(pr.alternative.map(function(id){ return [id,'alternative']; }), pr.avoid.map(function(id){ return [id,'avoid']; }));
+      // fiksen vrstni red poti (Gradiška → Gradina → Kozarska Dubica); izbrani prehod ostane na svojem mestu, le označen
       list.forEach(function(x){ html+=crossingCard(x[0],x[1]); });
     }
     var cams=routeCams(pr);
