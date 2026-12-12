@@ -3,32 +3,32 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "11.12.2026. 20:54",
-  "text": "Kolnici su mokri ili vlažni i skliski u većem dijelu zemlje. Mogući su odroni, osobito na cestama u gorskim predjelima i duž Jadranske magistrale (DC8). Ponegdje ima magle. U priobalju puše vjetar, na Jadranskoj magistrali (DC8) između Karlobaga i Svete Marije Magdalene zabrana je prometa za I. skupinu (motocikli, vozila s prikolicama, autobusi na kat). Pozivamo vozače da brzinu i način vožnje prilagode trenutačnim vremenskim uvjetima, pripaze na sigurnosnu udaljenost između vozila te ne kreću na put bez obavezne zimske opreme. Povremena su usporavanja zbog veće gustoće prometa na gradskim prometnicama i obilaznicama te u zonama radova i privremene regulacije prometa. Potreban je dodatan opr…"
+  "updated": "12.12.2026. 11:27",
+  "text": "Za sve skupine vozila otvoreni su: autocesta A1 Zagreb-Split-Dubrovnik (osim na dionici Bisko-Split u smjeru Zagreba koja je zatvorena zbog radova) autocesta A6 Rijeka-Zagreb Paški most Krčki most državna cesta DC1 Karlovac-Knin-Split stara cesta kroz Gorski kotar-DC3 Most dr. Franja Tuđmana u Dubrovniku Zbog vjetra na Jadranskoj magistrali (DC8) između Senja i Svete Marije Magdalene zabrana je prometa za autobuse na kat, vozila s prikolicama i motocikle (I. skupina vozila). Kolnici su mjestimice vlažni i skliski u većem dijelu zemlje. Moguća je poledica te odroni, posebice na cestama u gorskim predjelima i duž Jadranske magistrale (DC8). Vozačima savjetujemo da brzinu i način vožnje prilago…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "11.12.2026. 19:04",
+  "updated": "12.12.2026. 11:11",
   "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "11.12.2026. 19:04",
-  "text": "U pomorskom prometu nema poteškoća. Izmjene u redu plovidbe: 12. prosinca trajekt iz luke Preko za luku Zadar/Gaženica isplovit će u 01:00 sat 13. prosinca trajekt će iz luke Split za luku Vela Luka isploviti u 18:00 sati (umjesto u 17:00 sati) dok će iz luke Vela Luke za luku Ubli isploviti u 21:00 sat (umjesto u 20:15 sati) 24. prosinca (četvrtak) katamaran na liniji 9403 Ist - Zapuntel - Brgulje - Molat - Zadar će u povratnom putovanju iz luke Zadar isploviti u 17:00 sati (dolazak u luku Ist u 18:50 sati) umjesto u 11:00 sati do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:3…"
+  "updated": "12.12.2026. 11:11",
+  "text": "Zbog vjetra u prekidu je trajektna linija Sumartin-Makarska. Izmjene u redu plovidbe: 13. prosinca trajekt će iz luke Split za luku Vela Luka isploviti u 18:00 sati (umjesto u 17:00 sati) dok će iz luke Vela Luke za luku Ubli isploviti u 21:00 sat (umjesto u 20:15 sati) 24. prosinca (četvrtak) katamaran na liniji 9403 Ist - Zapuntel - Brgulje - Molat - Zadar će u povratnom putovanju iz luke Zadar isploviti u 17:00 sati (dolazak u luku Ist u 18:50 sati) umjesto u 11:00 sati na dan 24. prosinca 2026. godine (četvrtak) trajekt će iz luke Zadar/Gaženica za luku Iž Mali/Bršanj isploviti u 13:30 sati, a iz luke Iž Mali/Bršanj za luku Zadar/Gaženica u 17:30 sati do 31. prosinca polasci trajekta iz …"
  },
  {
   "title": "Željeznički promet",
-  "updated": "11.12.2026. 17:49",
+  "updated": "12.12.2026. 10:17",
   "text": "Stanje u željezničkom putničkom prometu 11. prosinca 2026. u 8.00 sati Od 26. studenoga do 11. prosinca 2026., od ponedjeljka do petka, uvodi se vlak 18250 Sesvete 7.05 – Zagreb GK 7.22. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Koprivnica umjesto vlaka 2251 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Sveti Ivan Žabno putnike vlakova 2381, 2383 i 2385 od ponedjeljka d…"
  },
  {
   "title": "Ograničenja za teretna vozila",
-  "updated": "11.12.2026. 17:49",
+  "updated": "11.12.2026. 22:04",
   "text": "NAREDBU O OGRANIČENJU PROMETA NA CESTAMA I. Ograničava se promet teretnim automobilima s ili bez prikolice čija najveća dopuštena masa prelazi 7,5 tona, vozilima koja su sama ili s priključnim vozilima dulja od 14 m (u daljnjem tekstu: teretni automobili), traktorima, zaprežnim vozilima, radnim vozilima i drugim strojevima te vozilima koji se na ravnoj cesti ne mogu kretati brzinom većom od 40 km/sat i vozilima za osposobljavanje kandidata za vozače (kada se obavlja obuka iz nastavnog predmeta upravljanje vozilom), na državnim trajektnim lukama Split i Zadar te na sljedećim državnim cestama: 1. na dijelu državne ceste D8, na relaciji: raskrižje s D40 (čvor Bakar) – Zadar – Split – granični p…"
  },
  {
   "title": "Prometna prognoza",
-  "updated": "11.12.2026. 09:19",
+  "updated": "12.12.2026. 10:17",
   "text": "Prometna prognoza za Hrvatsku za 12. prosinca 2026. Vozit će se po mokrim te vlažnim i skliskim kolnicima, osobito na istoku i jugu zemlje. Magla će tijekom jutra smanjivati vidljivost na cestama u unutrašnjosti. Zbog jake bure, mjestimice s olujnim udarima moguće su zabrane i ograničenja za pojedine skupine vozila na cestama u priobalju. Na gradskim prometnicama i obilaznicama, posebice ujutro i poslijepodne, očekuju se gužve i zastoji, koji su tijekom dana mogući i u zonama radova i privremene regulacije prometa. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Pojačan prome…"
  },
  {
