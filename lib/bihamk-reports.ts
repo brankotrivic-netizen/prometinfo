@@ -111,10 +111,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "na regionalnoj cesti R-437 na mostu Ostrožac, zbog radova od 08 do 16 sati svakog radnog dana, povremeno se obustavlja saobraćaj (jedan sat obustava, jedan sat propuštanje vozila)."
    },
    {
-    "title": "Visoko-Kiseljak",
-    "text": "Na regionalnoj cesti R-443 Visoko-Kiseljak (dionica od skretanja za Tušnjiće prema Kiseljaku) zbog sanacionih radova od 10 do 15:30 sati saobraća se usporeno, jednom trakom (osim nedjelje)."
-   },
-   {
     "title": "Čajdraš-Ovnak (Jagodići)",
     "text": "Jagodići - zbog sanacionih radova od 07 do 16 sati obustavlja se saobraćaj. Za vrijeme obustave putnička vozila saobraćaju kroz naselje Kozarci, dok se teretna vozila i autobusi usmjeravaju na putni pravac Ovnak-Han Bila-Bila-Vitez."
    },
