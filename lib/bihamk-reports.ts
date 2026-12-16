@@ -111,10 +111,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "na regionalnoj cesti R-437 na mostu Ostrožac, zbog radova od 08 do 16 sati svakog radnog dana, povremeno se obustavlja saobraćaj (jedan sat obustava, jedan sat propuštanje vozila)."
    },
    {
-    "title": "Čajdraš-Ovnak (Jagodići)",
-    "text": "Jagodići - zbog sanacionih radova od 07 do 16 sati obustavlja se saobraćaj. Za vrijeme obustave putnička vozila saobraćaju kroz naselje Kozarci, dok se teretna vozila i autobusi usmjeravaju na putni pravac Ovnak-Han Bila-Bila-Vitez."
-   },
-   {
     "title": "Rudo-Granični prelaz Uvac",
     "text": "Zbog oštećenja mosta, zabranjen je saobraćaj za teretna vozila i autobuse, dok je za putnička vozila brzina kretanja na mostu ograničena na 20 km/h."
    }
