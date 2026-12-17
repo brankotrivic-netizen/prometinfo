@@ -3,22 +3,22 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "17.12.2026. 11:22",
-  "text": "Ceste su mjestimice mokre i skliske, a moguća je i poledica. Ponegdje u unutrašnjosti ima i magle. Pozivamo vozače da brzinu i način vožnje prilagode uvjetima, pripaze na sigurnosnu udaljenost između vozila i ne kreću na put bez obavezne zimske opreme. Povremena su usporavanja zbog veće gustoće prometa na gradskim prometnicama i obilaznicama te u zonama radova i privremene regulacije prometa. Potreban je dodatan oprez i strpljenje. IZVANREDNI PROMETNI DOGAĐAJI: prometna nesreća na autocesti A3 na 232+550 km između čvora Slavonski Brod istok i čvora Sredanci u smjeru Lipovca, vozi se uz ograničenje brzine od 40 km/h danas do 17 sati zbog radova je zatvorena dionica DC1 Gračac-Knin, na predjel…"
+  "updated": "17.12.2026. 21:16",
+  "text": "Kolnici su mjestimice vlažni i skliski. Ponegdje ima i magle. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama te održavaju sigurnosni razmak između vozila. IZVANREDNI PROMETNI DOGAĐAJI: OPREZ! zbog kvara prometne signalizacije na pružnom prijelazu Stupno na raskrižju DC36 i mjesta Staro Pračno vozači se pozivaju na dodatan oprez . AUTOCESTE A1 Zagreb-Split-Dubrovnik do 18. prosinca zbog radova zatvorena je dionica između čvorova Bisko i Split u smjeru Zagreba. Obilazak: čvor Bisko (A1)-DC220-ŽC6260-čvor Split (A1). Iz smjera Zagreba autocestom do čvora Split vozi se nesmetano, a dalje u smjeru Dubrovnika vozila izlaze s autoceste na čvoru Split (naplata Dugopolje)…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "17.12.2026. 10:06",
+  "updated": "17.12.2026. 20:21",
   "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "17.12.2026. 10:06",
-  "text": "U pomorskom prometu nema poteškoća. Izmjene u redu plovidbe: 24. prosinca (četvrtak) katamaran na liniji 9403 Ist - Zapuntel - Brgulje - Molat - Zadar će u povratnom putovanju iz luke Zadar isploviti u 17:00 sati (dolazak u luku Ist u 18:50 sati) umjesto u 11:00 sati 24. prosinca (četvrtak) trajekt će iz luke Zadar/Gaženica za luku Iž Mali/Bršanj isploviti u 13:30 sati, a iz luke Iž Mali/Bršanj za luku Zadar/Gaženica u 17:30 sati do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovi…"
+  "updated": "17.12.2026. 19:56",
+  "text": "Zbog vjetra u prekidu su: t rajektna linija Zadar/Gaženica–Ist/Kosirača–Olib–Silba–Premuda/Krijal–Mali Lošinj (održat će se u subotu, 19.12.2026., s polaskom u 09:00 sati iz luke Zadar/Gaženica) katamaranska linija Pula-Zadar-Pula Izmjene u redu plovidbe: 24. prosinca (četvrtak) katamaran na liniji 9403 Ist - Zapuntel - Brgulje - Molat - Zadar će u povratnom putovanju iz luke Zadar isploviti u 17:00 sati (dolazak u luku Ist u 18:50 sati) umjesto u 11:00 sati 24. prosinca (četvrtak) trajekt će iz luke Zadar/Gaženica za luku Iž Mali/Bršanj isploviti u 13:30 sati, a iz luke Iž Mali/Bršanj za luku Zadar/Gaženica u 17:30 sati do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Prek…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "17.12.2026. 08:07",
+  "updated": "17.12.2026. 19:24",
   "text": "Stanje u željezničkom putničkom prometu 17. prosinca 2026. u 8.00 sati Zbog izvanrednog događaja i policijskog očevida u prekidu je željeznički promet između stajališta Kustošija i Zagreb Zapadnog kolodvora. Dana 17. i 18. prosinca autobusima će biti prevezeni putnici sljedećih vlakova: - 4802 Rijeka 10.30 – Permani stj. 11.19 - 4803 Permani stj. 11.27 – Rijeka 12.17 - 4804 Rijeka 12.23 – Permani stj. 12.57 - 4805 Permani stj. 13.05 – Rijeka 13.39. Od 14. do 31. prosinca, osim vikendom i blagdanom, autobusom će biti prevezeni putnici vlaka 5829 Perković 13.26 – Šibenik 13.56. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnik…"
  },
  {
