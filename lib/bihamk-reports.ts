@@ -103,10 +103,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "U toku su sanacioni radovi, zbog čega se svakim danom (osim nedjelje) u vremenu od 7 do 17 sati saobraća usporeno, jednom trakom."
    },
    {
-    "title": "Ciljuge-Dubrave Donje",
-    "text": "u toku su sanacioni radovi, zbog čega se svakim danom (osim nedjelje) u vremenu od 7 do 17 sati saobraća usporeno, jednom trakom"
-   },
-   {
     "title": "Most Ostrožac",
     "text": "na regionalnoj cesti R-437 na mostu Ostrožac, zbog radova od 08 do 16 sati svakog radnog dana, povremeno se obustavlja saobraćaj (jedan sat obustava, jedan sat propuštanje vozila)."
    },

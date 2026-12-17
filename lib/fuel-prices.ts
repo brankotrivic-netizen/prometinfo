@@ -301,9 +301,9 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Švedska",
   "flag": "🇸🇪",
-  "p95": "18,340 SEK (1,62 EUR)",
+  "p95": "18,340 SEK (1,61 EUR)",
   "p98": "19,440 SEK (1,71 EUR)",
-  "diesel": "22,770 SEK (2,01 EUR)",
+  "diesel": "22,770 SEK (2,00 EUR)",
   "date": "12. 12. 2026"
  },
  {
