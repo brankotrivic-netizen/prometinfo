@@ -1,6 +1,6 @@
 // Samostojen HTML osnutek (brez streznika): zdruzi zive BiH podatke (BIHAMK)
 // z registrom vseh prehodov + gumbi za uradno kamero. Zagon: npm run preview
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { deflateSync } from "node:zlib";
 import { resolve } from "node:path";
 import { scrapeAll } from "../lib/scrapers";
@@ -1045,6 +1045,7 @@ ${fuelHtml}
   <div class="modalbox">
     <div class="modalhead"><span id="camTitle"></span><button onclick="closeCam()">✕</button></div>
     <div style="text-align:center"><img id="camBig" referrerpolicy="no-referrer" alt=""></div>
+    <details id="gvPilot" hidden><summary style="cursor:pointer;padding:10px">Primerjaj premik vozil · lokalni preizkus</summary><iframe title="Gornji Varoš – primerjava" sandbox="allow-scripts" style="border:0;width:100%;height:68vh" srcdoc="${readFileSync(resolve(process.cwd(),"pilot.html"),"utf8").replace(/&/g,"&amp;").replace(/"/g,"&quot;")}"></iframe></details>
     <div id="camCheckBar" style="display:none"></div>
     <div class="modalfoot"><button class="cam" onclick="refreshBig()">🔄 Osveži</button> Živa slika (osvežuje se na 15 s) · <a id="camOpen" href="#" target="_blank" rel="noopener noreferrer">odpri v novem zavihku ↗</a></div>
   </div>
@@ -1377,7 +1378,7 @@ window.reloadAll=function(returnCrossing){
   if('caches' in window) jobs.push(caches.keys().then(function(keys){ return Promise.all(keys.filter(function(k){return k.indexOf('prometinfo-')===0;}).map(function(k){return caches.delete(k);})); }).catch(function(){}));
   Promise.all(jobs).finally(function(){ var base=location.href.split('#')[0].split('?')[0]; location.replace(base+'?appUpdate='+Date.now()+(returnCrossing?'&crossing='+encodeURIComponent(returnCrossing):'')); });
 };
-function openCam(img,title){ if(!img)return; var m=document.getElementById('camModal'); document.getElementById('camTitle').textContent=title||'Kamera'; var big=document.getElementById('camBig'); big.setAttribute('data-base',img); big.src=img; var op=document.getElementById('camOpen'); if(op)op.href=img; m.style.display='flex'; if(_camTimer)clearInterval(_camTimer); _camTimer=setInterval(function(){ big.src=camBust(img); },15000); }
+function openCam(img,title){ if(!img)return; var pilot=document.getElementById('gvPilot'); if(pilot){pilot.open=false;pilot.hidden=!/gornji varo[sš]/i.test(title||'');} var m=document.getElementById('camModal'); document.getElementById('camTitle').textContent=title||'Kamera'; var big=document.getElementById('camBig'); big.setAttribute('data-base',img); big.src=img; var op=document.getElementById('camOpen'); if(op)op.href=img; m.style.display='flex'; if(_camTimer)clearInterval(_camTimer); _camTimer=setInterval(function(){ big.src=camBust(img); },15000); }
 function closeCam(){ var m=document.getElementById('camModal'); if(m)m.style.display='none'; if(_camTimer){clearInterval(_camTimer);_camTimer=null;} var big=document.getElementById('camBig'); if(big){big.src='';big.removeAttribute('data-base');} var cb=document.getElementById('camCheckBar'); if(cb){cb.style.display='none';cb.innerHTML='';} }
 document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeCam(); });
 (function favInit(){
