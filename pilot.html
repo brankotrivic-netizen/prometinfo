@@ -76,15 +76,34 @@ async function scan(img){
  }
  return list
 }
+let loading;
+function readyModel(){
+ if(!loading)loading=(async()=>{
+  if(!window.tf)await script('https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js');
+  if(!window.cocoSsd)await script('https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js');
+  if(!model){await tf.ready();model=await cocoSsd.load({base:'lite_mobilenet_v2'})}
+
+ })().catch(e=>{loading=null;throw e});
+ return loading
+}
+if(typeof window!=='undefined'&&window.parent!==window)window.addEventListener('message',async e=>{
+ const d=e.data;
+ if(e.source!==window.parent||d?.kind!=='gv-scan'||!(d.img instanceof ImageData)||d.img.width!==800||d.img.height!==450)return;
+ let counts;
+ try{
+  await readyModel();
+  const list=await scan(d.img);
+  counts=names.map((_,i)=>list.filter(v=>v.i===i).length)
+ }catch{}
+ window.parent.postMessage({kind:'gv-result',id:d.id,counts},'*')
+});
 auto.onclick=async()=>{
  resetAuto();render();
  if(!frames.some(f=>f.img)){status.textContent='Najprej izberi sliko.';return}
  const id=revision;auto.disabled=true;
  status.textContent='Nalagam model in iščem vozila …';
  try{
-  if(!window.tf)await script('https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js');
-  if(!window.cocoSsd)await script('https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js');
-  if(!model){await tf.ready();model=await cocoSsd.load({base:'lite_mobilenet_v2'})}
+  await readyModel();
   const boxes=[];
   for(const f of frames){
    if(id!==revision)return;
