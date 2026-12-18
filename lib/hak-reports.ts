@@ -3,8 +3,8 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "18.12.2026. 21:26",
-  "text": "Ceste su mjestimice mokre i skliske, a ponegdje u unutrašnjosti ima i magle. Zbog jakog vjetra na autocesti A7 između čvora Rijeka istok i čvora Šmrika zabrana je prometa za autobuse na kat, motocikle i vozila s priključnim vozilom (I. skupina vozila)Pozivamo vozače da brzinu i način vožnje prilagode uvjetima na cestama, pripaze na sigurnosnu udaljenost između vozila i ne kreću na put bez zimske opreme. Povremena su usporavanja zbog veće gustoće prometa na gradskim prometnicama i obilaznicama te u zonama radova i privremene regulacije prometa. Potreban je dodatan oprez i strpljenje. IZVANREDNI PROMETNI DOGAĐAJI: zbog prometne nesreće prekinut je promet na DC66 u Loborici, DC31 u Velikoj Gori…"
+  "updated": "18.12.2026. 23:02",
+  "text": "Ceste su mjestimice mokre i skliske, a ponegdje u unutrašnjosti ima i magle. Zbog jakog vjetra na autocesti A7 između čvora Rijeka istok i čvora Šmrika zabrana je prometa za autobuse na kat, motocikle i vozila s priključnim vozilom (I. skupina vozila)Pozivamo vozače da brzinu i način vožnje prilagode uvjetima na cestama, pripaze na sigurnosnu udaljenost između vozila i ne kreću na put bez zimske opreme. Povremena su usporavanja zbog veće gustoće prometa na gradskim prometnicama i obilaznicama te u zonama radova i privremene regulacije prometa. Potreban je dodatan oprez i strpljenje. IZVANREDNI PROMETNI DOGAĐAJI: OPREZ! zbog kvara prometne signalizacije na pružnom prijelazu Stupno na raskrižj…"
  },
  {
   "title": "Granični prijelazi",
