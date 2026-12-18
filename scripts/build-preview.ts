@@ -850,7 +850,7 @@ h1{font-size:24px}
 .vwrap .vlab{font-size:12px;color:var(--muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
 .vwrap video{width:100%;border-radius:8px;background:#000;aspect-ratio:16/9}
 .modalfoot{margin-top:12px;color:var(--muted);font-size:11px}
-#camBig{display:block;max-width:100%;max-height:80vh;width:auto;height:auto;border-radius:10px;background:#000;min-height:200px}
+#camBig{display:block;max-width:100%;max-height:60vh;width:auto;height:auto;border-radius:10px;background:#000}
 .popcams{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:5px;margin:7px 0 4px}
 .popcam{width:100%;height:82px;object-fit:cover;border-radius:6px;cursor:zoom-in;display:block;background:#000}
 .popsrc{font-size:11px;color:var(--muted)}
@@ -2983,7 +2983,7 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeCam()
   }
   window.addEventListener('appinstalled',function(){ var b=document.getElementById('installBtn'); if(b)b.style.display='none'; });
 })();
-</script></body></html>`;
+</script><script>${readFileSync(resolve(process.cwd(),"gv-live.js"),"utf8")}</script></body></html>`;
 
   const out = resolve(process.cwd(), "osnutek-preview.html");
   writeFileSync(out, html, "utf8");
