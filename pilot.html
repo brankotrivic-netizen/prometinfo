@@ -5,10 +5,11 @@
 <small>PROMETINFO / LOKALNI PREIZKUS</small><h2>Gornji Varoš · proti BiH</h2>
 <p>Izberi dve sliki istega pogleda brez robov aplikacije, v razmerju 16 : 9. Uporabi čas na kameri. Sliki ostaneta na napravi.</p>
 <section><label>Razmik v sekundah <input type="number" min="1" max="3600" value="15" id="dt" style="width:90px"></label>
-<p>Izberi pas. Na obeh slikah označi sredino sprednjega odbijača istega vozila. Če vozila ne prepoznaš, pas preskoči.</p>
+<p>Za ročni popravek izberi pas. Na obeh slikah označi sredino sprednjega odbijača istega vozila. Če vozila ne prepoznaš, pas preskoči.</p>
 <div id="lanes"></div></section>
 <article>1 · Prej <input type="file" accept="image/*"><canvas hidden width="800" height="450"></canvas></article>
 <article>2 · Pozneje <input type="file" accept="image/*"><canvas hidden width="800" height="450"></canvas></article>
+<section><button id="auto" class="active">Samodejno zaznaj vozila</button><p style="white-space:pre-line" id="summary" aria-live="polite"></p><small>Poskusna zaznava · ob kliku se prek spleta naloži model COCO-SSD. Sliki se obdelata v brskalniku.</small></section>
 <section><output aria-live="polite"></output><p id="details"></p>
 <button id="undo">Počisti pas</button> <button id="reset">Ponastavi</button></section>
 <p>Primerjava uporablja približno perspektivo te kamere. Rezultat velja za označena vozila v izbranem intervalu. Premik kamere ali menjava pasu meritev razveljavi. Za primerjavo kolon ponovi meritev na več parih slik. Čas čakanja in metri še niso umerjeni.</p>
@@ -20,11 +21,96 @@ let lane=0;
 const buttons=names.map((name,i)=>{
  const b=document.createElement('button');b.textContent=name;b.onclick=()=>{lane=i;render()};$('#lanes').append(b);return b
 });
+let model,revision=0;
+const auto=$('#auto'),status=$('#summary');
+function resetAuto(){
+ revision++;status.textContent='';
+ for(const f of frames){f.boxes=[];f.points=[]}
+}
+async function script(url){
+ await new Promise((ok,fail)=>{
+  const s=document.createElement('script');s.src=url;s.onload=ok;s.onerror=fail;
+  s.referrerPolicy='no-referrer';document.head.append(s)
+ })
+}
+function vehicles(predictions,img){
+ const result=[];
+ for(const item of predictions){
+  if(!['car','truck','bus','motorcycle'].includes(item.class)||item.score<.42)continue;
+  const [l,t,w,h]=item.bbox,x=l+w/2,y=t+h;
+  if((y>445&&w<65)||w>245||h>210||y<170||x<0||x>465+(y-130)*.29||y>452||w<15||h<12)continue;
+  const slope=(x-476)/(y-120);
+  const i=slope< -2.02?0:slope< -0.94?1:2;
+  if(slope< -3.25||slope>0.15)continue;
+  const sig=[];
+  for(let row=1;row<=5;row++)for(let col=1;col<=5;col++){
+   const k=4*(800*Math.floor(t+h*row/6)+Math.floor(l+w*col/6));
+   for(let c=0;c<3;c++)sig.push(img.data[k+c])
+  }
+  result.push({i,x,y,l,t,w,h,sig,edge:l<2||y>447})
+ }
+ return result
+}
+function match(a,list){
+ if(a.edge)return;
+ const candidates=[];
+ for(const b of list){
+  if(b.edge||a.i!==b.i||Math.abs(b.y-a.y)>90)continue;
+  const scale=(b.y-120)/(a.y-120);
+  if(Math.abs(Math.log(b.w/a.w/scale))>.32||Math.abs(b.x-476-(a.x-476)*scale)>Math.max(26,b.w*.6))continue;
+  const d=a.sig.reduce((v,n,k)=>v+Math.abs(n-b.sig[k]),0)/a.sig.length;
+  if(d<40)candidates.push({b,d})
+ }
+ candidates.sort((p,q)=>p.d-q.d);
+ if(candidates.length&&candidates[0].d<28&&(!candidates[1]||candidates[1].d-candidates[0].d>9))return candidates[0].b
+}
+async function scan(img){
+ const list=vehicles(await model.detect(img,60,.42),img);
+ const c=document.createElement('canvas');c.width=300;c.height=300;
+ c.getContext('2d').putImageData(img,-250,-150);
+ const extra=await model.detect(c,30,.42);
+ for(const p of extra){p.bbox[0]+=250;p.bbox[1]+=150}
+ for(const v of vehicles(extra,img)){
+  if(v.l<254||v.i!==2)continue;
+  if(!list.some(u=>Math.abs(u.x-v.x)<.55*Math.max(u.w,v.w)&&Math.abs(u.y-v.y)<.55*Math.max(u.h,v.h)))list.push(v)
+ }
+ return list
+}
+auto.onclick=async()=>{
+ resetAuto();render();
+ if(!frames.some(f=>f.img)){status.textContent='Najprej izberi sliko.';return}
+ const id=revision;auto.disabled=true;
+ status.textContent='Nalagam model in iščem vozila …';
+ try{
+  if(!window.tf)await script('https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js');
+  if(!window.cocoSsd)await script('https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js');
+  if(!model){await tf.ready();model=await cocoSsd.load({base:'lite_mobilenet_v2'})}
+  const boxes=[];
+  for(const f of frames){
+   if(id!==revision)return;
+   boxes.push(f.img?await scan(f.img):[])
+  }
+  if(id!==revision)return;
+  frames.forEach((f,j)=>f.boxes=boxes[j]);
+  const [a,b]=boxes;
+  let pairs=0;
+  for(const u of [...a].sort((p,q)=>q.y-p.y)){
+   const v=match(u,b);
+   if(!v||v.y<u.y-4||match(v,a)!==u||frames[0].points[u.i])continue;
+   frames[0].points[u.i]=[u.x,u.y];frames[1].points[u.i]=[v.x,v.y];pairs++
+  }
+  status.textContent=boxes.map((list,j)=>frames[j].img?('Slika '+(j+1)+' · '+list.length+' zaznav · '+names.map((n,i)=>n+' '+list.filter(v=>v.i===i).length).join(' / ')):'').filter(Boolean).join('\n')+'\nPredlagani pari po pasovih · '+pairs+'. Preveri oznake. Zaznava vključuje tudi premikajoča se vozila.';
+  render()
+ }catch(err){
+  if(id===revision)status.textContent='Zaznava ni uspela. Preveri povezavo do modela ali označi vozila ročno.'
+ }finally{auto.disabled=false}
+};
 function render(){
  buttons.forEach((b,i)=>b.className=i===lane?'active':'');
- for(const {ctx,img,points} of frames){
+ for(const {ctx,img,points,boxes} of frames){
   if(!img)continue;
   ctx.putImageData(img,0,0);
+  for(const v of boxes||[]){ctx.lineWidth=3;ctx.strokeStyle=colors[v.i];ctx.strokeRect(v.l,v.t,v.w,v.h)}
   points.forEach(([x,y],i)=>{
    ctx.beginPath();ctx.arc(x,y,9,0,2*Math.PI);ctx.strokeStyle='black';ctx.lineWidth=7;ctx.stroke();ctx.strokeStyle=colors[i];ctx.lineWidth=4;ctx.stroke();
    ctx.font='bold 20px system-ui';ctx.lineWidth=4;ctx.strokeStyle='black';ctx.strokeText(names[i],x+12,y);ctx.fillStyle=colors[i];ctx.fillText(names[i],x+12,y)
@@ -32,7 +118,7 @@ function render(){
  }
  const out=$('output'),detail=$('#details');detail.textContent='';
  const [a,b]=frames,dt=Number($('#dt').value);
- if(!a.img||!b.img){out.textContent='Čakam na obe sliki.';return}
+ if(!a.img||!b.img){out.textContent='Čakam na obe sliki za primerjavo.';return}
  if(!$('#dt').checkValidity()||dt<1){out.textContent='Preveri časovni razmik.';return}
  let changed=0;
  for(let y=145;y<450;y+=2)for(let x=0;x<510;x+=2){
@@ -52,14 +138,14 @@ function render(){
  });
  scores.sort((a,b)=>b.rate-a.rate);
  detail.textContent+=scores.map(s=>s.name+' '+s.rate.toFixed(3)).join('  ·  ')+(scores.length?' (relativni premik/s)':'');
- if(scores.length<2){out.textContent='Označi vsaj dva para vozil.';return}
+ if(scores.length<2){out.textContent='Za primerjavo označi vsaj dva para vozil.';return}
  const [first,second]=scores;
  out.textContent=first.rate-first.error>second.rate+second.error? 'Največji ocenjeni premik med označenimi vozili · '+first.name+' pas':'Razlika je premajhna za primerjavo.'
 }
 document.querySelectorAll('input[type=file]').forEach((input,i)=>{
  const f=frames[i];
  input.onchange=async()=>{
-  const v=++f.version; f.img=null;f.c.hidden=true;f.points=[];render();
+  resetAuto();const v=++f.version; f.img=null;f.c.hidden=true;f.points=[];render();
   if(!input.files.length)return;
   try{
    const pic=await createImageBitmap(input.files[0]);
