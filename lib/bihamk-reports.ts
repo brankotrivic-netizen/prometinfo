@@ -107,6 +107,10 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "na regionalnoj cesti R-437 na mostu Ostrožac, zbog radova od 08 do 16 sati svakog radnog dana, povremeno se obustavlja saobraćaj (jedan sat obustava, jedan sat propuštanje vozila)."
    },
    {
+    "title": "Kakanj-Visoko",
+    "text": "U mjestu Ćatići (od mosta preko rijeke Bosne prema raskrsnici sa R-466), zbog postavljanja završnog sloja asfalta, do kraja godine, u vremenu od 07 do 17 sati obustavlja se saobraćaj."
+   },
+   {
     "title": "Rudo-Granični prelaz Uvac",
     "text": "Zbog oštećenja mosta, zabranjen je saobraćaj za teretna vozila i autobuse, dok je za putnička vozila brzina kretanja na mostu ograničena na 20 km/h."
    }
