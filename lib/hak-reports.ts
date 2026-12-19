@@ -3,33 +3,33 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "19.12.2026. 16:07",
-  "text": "Kolnici su mjestimice mokri ili vlažni i skliski. Zbog mjestimice obilnijih pljuskova moguće je zadržavanje veće količine vode na kolniku. Na cestama u gorju i duž Jadranske magistrale (DC8) veća je opasnost od odrona. Promet je povremeno pojačan na gradskim prometnicama i obilaznicama. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te ne kreću na put bez obavezne zimske opreme. Zbog vjetra zabrana je za motocikle, vozila s prikolicama i autobuse na kat (I. skupina vozila) na državnoj cesti DC1 između Gornjeg Vaganca i Ondića. IZVANREDNI PROMETNI DOGAĐAJI: OPREZ! životinja (pas) na autocesti A1 između 479.+804 km i napla…"
+  "updated": "19.12.2026. 20:03",
+  "text": "Kolnici su mokri ili vlažni i skliski u većem dijelu zemlje. Zbog mjestimice obilnijih pljuskova moguće je zadržavanje veće količine vode na kolniku. Mogući su i odroni, a ponegdje ima i magle. Promet je povremeno pojačan na gradskim prometnicama i obilaznicama. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te ne kreću na put bez obavezne zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: OPREZ! uočen je pješak na autocesti A2 između naplatne postaje Zaprešić i čvora Zagreb zapad A1 Zagreb-Split-Dubrovnik dionica Bisko-Split u smjeru Zagreba otvorena je za promet, no zbog radova i rekonstrukcije čvora Split (Dugopolje) privre…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "19.12.2026. 16:07",
-  "text": "Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određeni za međunarodni promet. Njegovom primjenom automatski se bilježe osobni podaci, pod…"
+  "updated": "19.12.2026. 19:36",
+  "text": "Od 18:30 do daljnjega zatvara se GP Gunja (HR) - Brčko (BiH) zbog oštećenja na mostu. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremeno određ…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "19.12.2026. 16:07",
-  "text": "U prekidu su: katamaranske linije: Pula-Zadar, Novalja-Rab-Rijeka, Rijeka-Cres-Mali Lošinj , Šibenik-Kaprije-Žirje, Korčula-Hvar-Split, Split-Hvar-Vela Luka-Ubli i Ubli - Korčula - Dubrovnik brodska linija: Zadar-Preko Izmjene u redu plovidbe: 19. prosinca trajekt na liniji 832 Prapratno-Sobra isplovit će iz luke Sobra u 11:10 umjesto u 10:00 te popodne u 16:15 umjesto u 15:00 zbog loših vremenskih uvjeta u luci Prapratno 19 . prosinca brodska linija 807 Dubrovnik-Koločep-Lopud-Suđurađ u prekidu od 14:00 sati, linija će se uspostaviti u 16:30 s polaskom iz Dubrovnika 19. prosinca t rajektna linija 606 Trogir (Soline) - Drvenik Veli - Drvenik Mali i povratno od 15:30 do kraja dana plovi bez p…"
+  "updated": "19.12.2026. 19:36",
+  "text": "U prekidu su: katamaranske linije: Pula-Zadar, Novalja-Rab-Rijeka, Rijeka-Cres-Mali Lošinj , Šibenik-Kaprije-Žirje, Korčula-Hvar-Split, Split-Hvar-Vela Luka-Ubli i Ubli - Korčula - Dubrovnik trajektna linija: Dubrovnik-Koločep-Lopud-Suđurađ brodska linija: Zadar-Preko Izmjene u redu plovidbe: 19. prosinca t rajektna linija 632 Sućuraj-Drvenik s polaskom iz luke Sućuraj u 21:30 sati te povratkom iz luke Drvenik u 22:10 sati bit će u prekidu 20. prosinca u prekidu će biti katamaran Pula-Zadar-Pula i Šibenik-Kaprije-Žirje 20. prosinca t rajektna linija 632 Sućuraj - Drvenik s polakom iz luke Sućuraj u 07:30 sati te povratkom iz luke Drvenik u 08:15 sati bit će u prekidu 24. prosinca (četvrtak) …"
  },
  {
   "title": "Željeznički promet",
-  "updated": "19.12.2026. 16:07",
+  "updated": "19.12.2026. 17:49",
   "text": "Stanje u željezničkom putničkom prometu 18. prosinca 2026. u 8.00 sati. Dana 18. prosinca autobusima će biti prevezeni putnici sljedećih vlakova: - 4802 Rijeka 10.30 – Permani stj. 11.19 - 4803 Permani stj. 11.27 – Rijeka 12.17 - 4804 Rijeka 12.23 – Permani stj. 12.57 - 4805 Permani stj. 13.05 – Rijeka 13.39. Od 14. do 31. prosinca, osim vikendom i blagdanom, autobusom će biti prevezeni putnici vlaka 5829 Perković 13.26 – Šibenik 13.56. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putn…"
  },
  {
   "title": "Ograničenja za teretna vozila",
-  "updated": "19.12.2026. 09:49",
+  "updated": "19.12.2026. 18:01",
   "text": "NAREDBU O OGRANIČENJU PROMETA NA CESTAMA I. Ograničava se promet teretnim automobilima s ili bez prikolice čija najveća dopuštena masa prelazi 7,5 tona, vozilima koja su sama ili s priključnim vozilima dulja od 14 m (u daljnjem tekstu: teretni automobili), traktorima, zaprežnim vozilima, radnim vozilima i drugim strojevima te vozilima koji se na ravnoj cesti ne mogu kretati brzinom većom od 40 km/sat i vozilima za osposobljavanje kandidata za vozače (kada se obavlja obuka iz nastavnog predmeta upravljanje vozilom), na državnim trajektnim lukama Split i Zadar te na sljedećim državnim cestama: 1. na dijelu državne ceste D8, na relaciji: raskrižje s D40 (čvor Bakar) – Zadar – Split – granični p…"
  },
  {
   "title": "Prometna prognoza",
-  "updated": "19.12.2026. 05:38",
-  "text": "Prometna prognoza za Hrvatsku za 19. prosinca 2026. Vozit će se po mokrim ili vlažnim i skliskim kolnicima, osobito u priobalju. Mogući su i odroni, osobito na cestama u gorju i na Jadranskoj magistrali (DC8). Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Zbog veće gustoće prometa vozit će se usporeno na gradskim prometnicama i obilaznicama i pojedinim dionicama autocesta, a zastoji su mogući u zonama radova i privremene regulacije prometa. Tijekom dana bit će pojačan promet osobnih i teretnih vozila na graničnim prijelazima s Bosnom i Hercegovinom, Srbijom i Crnom Gorom, o…"
+  "updated": "19.12.2026. 18:01",
+  "text": "Prometna prognoza za Hrvatsku za 20. prosinca 2026. Vozit će se po mokrim ili vlažnim i skliskim kolnicima, osobito u priobalju. U drugom dijelu dana zbog lokalno obilnije kiše, osobito na širem riječkom području i u Gorskom kotaru, moguće je zadržavanje veće količine vode na kolniku, a mogući su i odroni. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Zbog veće gustoće prometa vozit će se usporeno na gradskim prometnicama i obilaznicama i pojedinim dionicama autocesta, a zastoji su mogući u zonama radova i privremene regulacije prometa. Tijekom dana očekujemo pojačan promet…"
  },
  {
   "title": "Obaveza zimske opreme",
