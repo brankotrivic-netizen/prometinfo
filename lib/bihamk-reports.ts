@@ -70,10 +70,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Zbog izgradnje pješačke staze, svakog radnog dana, u vremenu od 7 do 18 sati, saobraća se usporeno-jednom trakom."
    },
    {
-    "title": "Tasovčići-Stolac",
-    "text": "Na dionici Jančica-Bobanovo zbog sanacionih radova, svakog radnog dana u vremenu od 07 do 16 sati, saobraća se usporeno-jednom trakom."
-   },
-   {
     "title": "Turbe-Nević Polje",
     "text": "Na magistralnoj cesti Turbe-Nević Polje zbog neophodnih radova svakog radnog dana od 07 do 16 sati na mjestu radova saobraća se naizmjenično, jednom trakom."
    },
