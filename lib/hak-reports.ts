@@ -3,18 +3,18 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "20.12.2026. 20:20",
-  "text": "Kolnici su mjestimice mokri ili vlažni i skliski. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Ponegdje u unutrašnjosti ima i magle. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Zbog jakog vjetra samo za osobna vozila otvorene su: autocesta A6 Rijeka-Zagreb između čvorova Delnice i Kikovica (obilazak za ostale skupine je državnom cestom DC3 kroz Gorski kotar); Jadranska magistrala (DC8) između čvorova Prapratno i Zaton Doli (obilazak za ostale je preko Stona) omiška obilaznica (DC553). Na državnim cestama DC1 između mjesta Donji Vaganac …"
+  "updated": "20.12.2026. 23:19",
+  "text": "Kolnici su mjestimice mokri ili vlažni i skliski. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Ponegdje u unutrašnjosti ima i magle. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Zbog jakog vjetra samo za osobna vozila otvorene su: Jadranska magistrala (DC8) između čvorova Prapratno i Zaton Doli (obilazak za ostale skupine vozila je preko Stona). omiška obilaznica (DC553). Na autocesti A7 između čvorova Rijeka istok i Šmrika i državnim cestama DC1 između mjesta Donji Vaganac i Ondić i DC217 između mjesta Ličko Petrovo Selo i Novo Selo Kor…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "20.12.2026. 19:08",
+  "updated": "20.12.2026. 22:09",
   "text": "Od 19. prosinca do daljnjega zatvara se GP Gunja (HR) - Brčko (BiH) zbog oštećenja na mostu. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremen…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "20.12.2026. 19:25",
-  "text": "U prekidu su: trajektne linije: Lopar-Valbiska, Brestova-Porozina, Sućuraj-Drvenik, Prapratno-Sobra, Makarska-Sumartin, Šibenik-Kaprije-Žirije, Ploče-Trpanj katamaranske linije: Zadar-Sali-Zaglav, Zadar-Molat-Brgulje-Zapuntel-Ist, Pula-Zadar, Novalja-Rab-Rijeka, Mali Lošinj-Cres-Rijeka, Šibenik-Kaprije-Žirje, Korčula-Hvar-Split, Split-Hvar-Vela Luka-Ubli, Split-Vis, Split-Bol-Jelsa, Ubli-Korčula-Dubrovnik, Sobra-Šipanska luka-Dubrovnik, Split-Rogač-Milna, Olib-Silba-Premuda-Zadar, Brbinj-Božava-Zverinac-Sestrunj-Rivanj-Zadar brodske linije: Mali Lošinj-Vele Srakane-Unije-Susak, Zadar-Preko, Vodice-Prvić Šepurine-Zlarin-Šibenik, Dubrovnik-Koločep-Lopud-Suđurađ, Komiža-Biševo, Zadar-Mali Iž-Ve…"
+  "updated": "20.12.2026. 22:50",
+  "text": "U prekidu su: trajektne linije: Sućuraj-Drvenik, Prapratno-Sobra, Makarska-Sumartin, Šibenik-Kaprije-Žirije, Ploče-Trpanj, Vis-Split katamaranske linije: Zadar-Sali-Zaglav, Zadar-Molat-Brgulje-Zapuntel-Ist, Pula-Zadar, Mali Lošinj-Cres-Rijeka, Šibenik-Kaprije-Žirje, Korčula-Hvar-Split, Split-Hvar-Vela Luka-Ubli, Split-Vis, Split-Bol-Jelsa, Ubli-Korčula-Dubrovnik, Sobra-Šipanska luka-Dubrovnik, Split-Rogač-Milna, Olib-Silba-Premuda-Zadar, Brbinj-Božava-Zverinac-Sestrunj-Rivanj-Zadar brodske linije: Zadar-Preko, Vodice-Prvić Šepurine-Zlarin-Šibenik, Dubrovnik-Koločep-Lopud-Suđurađ, Zadar-Mali Iž-Veli Iž-Mala Rava-Rava. Linije u prekidu 21. prosinca: trajektne linije: Sućuraj-Drvenik, Dubrovnik…"
  },
  {
   "title": "Željeznički promet",
