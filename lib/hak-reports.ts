@@ -3,22 +3,22 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "20.12.2026. 16:24",
-  "text": "Kolnici su mokri ili vlažni i skliski u većem dijelu zemlje. Zbog lokalno obilnije kiše moguće je zadržavanje veće količine vode na kolniku, a mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Zbog jakog vjetra: na autocesti A7 između čvorova Rijeka istok i Šmrika zabrana je prometa za autobuse na kat, motocikle i vozila s priključnim vozilom (I. skupina) na DC1 između mjesta Donji Vaganac i Ondić, državnoj cesti DC217 između mjesta Ličko Petrovo Selo i Novo Selo Koreničko zabrana je za autobuse na…"
+  "updated": "20.12.2026. 20:20",
+  "text": "Kolnici su mjestimice mokri ili vlažni i skliski. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Ponegdje u unutrašnjosti ima i magle. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te na put ne kreću bez obavezne zimske opreme. Zbog jakog vjetra samo za osobna vozila otvorene su: autocesta A6 Rijeka-Zagreb između čvorova Delnice i Kikovica (obilazak za ostale skupine je državnom cestom DC3 kroz Gorski kotar); Jadranska magistrala (DC8) između čvorova Prapratno i Zaton Doli (obilazak za ostale je preko Stona) omiška obilaznica (DC553). Na državnim cestama DC1 između mjesta Donji Vaganac …"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "20.12.2026. 16:13",
+  "updated": "20.12.2026. 19:08",
   "text": "Od 19. prosinca do daljnjega zatvara se GP Gunja (HR) - Brčko (BiH) zbog oštećenja na mostu. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike Hrvatske i Bosne i Hercegovine privremen…"
  },
  {
   "title": "Pomorski promet",
-  "updated": "20.12.2026. 16:13",
-  "text": "U prekidu su: trajektne linije: Stinica-Mišnjak, Lopar-Valbiska, Brestova-Porozina, Sućuraj-Drvenik, Prapratno-Sobra, Makarska-Sumartin , Šibenik-Kaprije-Žirije, Ploče-Trpanj katamaranske linije: Zadar-Sali-Zaglav , Zadar-Molat-Brgulje-Zapuntel-Ist, Pula-Zadar, Novalja-Rab-Rijeka, Mali Lošinj-Cres-Rijeka , Šibenik-Kaprije-Žirje, Korčula-Hvar-Split, Split-Hvar-Vela Luka-Ubli, Split-Vis, Split-Bol-Jelsa, Ubli-Korčula-Dubrovnik, Sobra-Šipanska luka-Dubrovnik , Split-Rogač-Milna , Olib-Silba-Premuda-Zadar , Brbinj-Božava-Zverinac-Sestrunj-Rivanj-Zadar brodske linije: Mali Lošinj-Vele Srakane-Unije-Susak , Zadar-Preko , Vodice-Prvić Šepurine-Zlarin-Šibenik, Dubrovnik-Koločep-Lopud-Suđurađ, Komiža…"
+  "updated": "20.12.2026. 19:25",
+  "text": "U prekidu su: trajektne linije: Lopar-Valbiska, Brestova-Porozina, Sućuraj-Drvenik, Prapratno-Sobra, Makarska-Sumartin, Šibenik-Kaprije-Žirije, Ploče-Trpanj katamaranske linije: Zadar-Sali-Zaglav, Zadar-Molat-Brgulje-Zapuntel-Ist, Pula-Zadar, Novalja-Rab-Rijeka, Mali Lošinj-Cres-Rijeka, Šibenik-Kaprije-Žirje, Korčula-Hvar-Split, Split-Hvar-Vela Luka-Ubli, Split-Vis, Split-Bol-Jelsa, Ubli-Korčula-Dubrovnik, Sobra-Šipanska luka-Dubrovnik, Split-Rogač-Milna, Olib-Silba-Premuda-Zadar, Brbinj-Božava-Zverinac-Sestrunj-Rivanj-Zadar brodske linije: Mali Lošinj-Vele Srakane-Unije-Susak, Zadar-Preko, Vodice-Prvić Šepurine-Zlarin-Šibenik, Dubrovnik-Koločep-Lopud-Suđurađ, Komiža-Biševo, Zadar-Mali Iž-Ve…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "20.12.2026. 16:13",
+  "updated": "20.12.2026. 19:08",
   "text": "Stanje u željezničkom putničkom prometu 18. prosinca 2026. u 8.00 sati. Dana 18. prosinca autobusima će biti prevezeni putnici sljedećih vlakova: - 4802 Rijeka 10.30 – Permani stj. 11.19 - 4803 Permani stj. 11.27 – Rijeka 12.17 - 4804 Rijeka 12.23 – Permani stj. 12.57 - 4805 Permani stj. 13.05 – Rijeka 13.39. Od 14. do 31. prosinca, osim vikendom i blagdanom, autobusom će biti prevezeni putnici vlaka 5829 Perković 13.26 – Šibenik 13.56. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putn…"
  },
  {
