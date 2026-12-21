@@ -38,28 +38,8 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na magistralnoj cesti Grude-Privalj, zbog radova na izgradnji pješačke staze svaki dan osim nedjelje od 05 do 16 sati saobraća se naizmjenično, jednom trakom."
    },
    {
-    "title": "Jablanica-Kosne Luke",
-    "text": "Na magistralnoj cesti Jablanica-Blidinje, na dionici Jablanica-Kosne Luke, zbog radova svakog dana (osim nedjelje) od 7 do 17 sati saobraća se usporeno, naizmjeničnim propuštanjem vozila."
-   },
-   {
     "title": "Lončari-Pelagićevo",
     "text": "U toku je izgradnja kružne raskrsnice, zbog čega se putnička vozila usmjeravaju na alernativni pravac, dok teretna vozila prolaze kroz raskrsnicu. Obavezno je poštivanje postavljene signalizacije."
-   },
-   {
-    "title": "Cazin–Srbljani",
-    "text": "Zbog izvođenja radova na magistralnoj cesti M-4.2, u mjestu Gnjilavac, saobraća se uspredno, svakog dana, osim nedjelje, u vremenu od 07 do 17 sati."
-   },
-   {
-    "title": "Ulica Jablanska (Bihać)",
-    "text": "Zbog sanacije kolovoza u ulici Jablanska, u vremenu od 07 do 17 sati, saobraća se naizmjenično, jednom trakom."
-   },
-   {
-    "title": "Gornje Bravsko-Ključ",
-    "text": "zbog sanacije kolovoza, u vremenu od 07 do 17 sati, saobraća se naizmjenično, jednom trakom."
-   },
-   {
-    "title": "Bihać -Ripač",
-    "text": "Na lokalitetu Orljani, u toku su radovi, zbog čega se radnim danima saobraća usporedno, jednom trakom."
    },
    {
     "title": "Izmjena režima saobraćaja u Bužimu",
@@ -68,10 +48,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    {
     "title": "Čevljanovići-Nišići",
     "text": "Zbog izgradnje pješačke staze, svakog radnog dana, u vremenu od 7 do 18 sati, saobraća se usporeno-jednom trakom."
-   },
-   {
-    "title": "Turbe-Nević Polje",
-    "text": "Na magistralnoj cesti Turbe-Nević Polje zbog neophodnih radova svakog radnog dana od 07 do 16 sati na mjestu radova saobraća se naizmjenično, jednom trakom."
    },
    {
     "title": "Husino-Šićki Brod",
@@ -93,10 +69,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    {
     "title": "Priboj–Sapna",
     "text": "Na regionalnoj cesti R-456 Priboj–Sapna zbog sanacionih radova svakog dana (osim nedjelje) u vremenu od 7 do 17 sati saobraća se usporeno, naizmjeničnim propuštanjem vozila."
-   },
-   {
-    "title": "Turbe-Skender Vakuf/Kneževo (Šešići-Smet)",
-    "text": "U toku su sanacioni radovi, zbog čega se svakim danom (osim nedjelje) u vremenu od 7 do 17 sati saobraća usporeno, jednom trakom."
    },
    {
     "title": "Most Ostrožac",
