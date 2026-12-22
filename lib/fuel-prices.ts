@@ -191,7 +191,7 @@ export const FUEL_PRICES: FuelRow[] = [
   "flag": "🇭🇺",
   "p95": "579,000 HUF (1,58 EUR)",
   "p98": "",
-  "diesel": "682,000 HUF (1,86 EUR)",
+  "diesel": "682,000 HUF (1,87 EUR)",
   "date": "20. 12. 2026"
  },
  {
@@ -221,17 +221,17 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Norveška",
   "flag": "🇳🇴",
-  "p95": "25,090 NOK (2,34 EUR)",
+  "p95": "25,090 NOK (2,36 EUR)",
   "p98": "",
-  "diesel": "24,600 NOK (2,30 EUR)",
+  "diesel": "24,600 NOK (2,31 EUR)",
   "date": "20. 12. 2026"
  },
  {
   "country": "Poljska",
   "flag": "🇵🇱",
-  "p95": "5,880 PLN (1,32 EUR)",
-  "p98": "6,762 PLN (1,52 EUR)",
-  "diesel": "7,060 PLN (1,59 EUR)",
+  "p95": "5,880 PLN (1,33 EUR)",
+  "p98": "6,762 PLN (1,53 EUR)",
+  "diesel": "7,060 PLN (1,60 EUR)",
   "date": "20. 12. 2026"
  },
  {
@@ -245,7 +245,7 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Romunija",
   "flag": "🇷🇴",
-  "p95": "8,960 RON (1,67 EUR)",
+  "p95": "8,960 RON (1,68 EUR)",
   "p98": "10,214 RON (1,91 EUR)",
   "diesel": "10,050 RON (1,88 EUR)",
   "date": "20. 12. 2026"
@@ -277,10 +277,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Slovenija",
   "flag": "🇸🇮",
-  "p95": "1,532 EUR",
-  "p98": "1,844 EUR",
-  "diesel": "1,678 EUR",
-  "date": "21. 12. 2026"
+  "p95": "1,530 EUR",
+  "p98": "1,852 EUR",
+  "diesel": "1,658 EUR",
+  "date": "22. 12. 2026"
  },
  {
   "country": "Španija",
@@ -301,9 +301,9 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Švedska",
   "flag": "🇸🇪",
-  "p95": "18,090 SEK (1,60 EUR)",
+  "p95": "18,090 SEK (1,61 EUR)",
   "p98": "19,175 SEK (1,70 EUR)",
-  "diesel": "22,140 SEK (1,96 EUR)",
+  "diesel": "22,140 SEK (1,97 EUR)",
   "date": "20. 12. 2026"
  },
  {
@@ -333,8 +333,8 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "V. Britanija",
   "flag": "🇬🇧",
-  "p95": "1,510 GBP (1,81 EUR)",
-  "p98": "1,670 GBP (2,00 EUR)",
+  "p95": "1,510 GBP (1,80 EUR)",
+  "p98": "1,670 GBP (1,99 EUR)",
   "diesel": "1,850 GBP (2,21 EUR)",
   "date": "21. 12. 2026"
  }
