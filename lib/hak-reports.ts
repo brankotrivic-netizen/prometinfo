@@ -3,17 +3,17 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "21.12.2026. 20:53",
-  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Mogući su odroni. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama te održavaju sigurnosni razmak između vozila. IZVANREDNI PROMETNI DOGAĐAJI: životinja (pas) na autocesti A3 na čvoru Lipovac. Promet se vodi po dvije prometne trake u oba smjera uz ograničenje brzine od 40 km/h. Molimo korisnike za oprez A1 Zagreb-Split-Dubrovnik dionica Bisko-Split u smjeru Zagreba otvorena je za promet, no zbog radova i rekonstrukcije čvora Split (Dugopolje) do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smjeru grada Splita. Obilazak: čvor Bisko (A1)-DC220-ŽC6260- DC1-Dugopolje/Split. od 376.+500 k…"
+  "updated": "22.12.2026. 02:46",
+  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Mogući su odroni. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama te održavaju sigurnosni razmak između vozila. IZVANREDNI PROMETNI DOGAĐAJI: - A1 Zagreb-Split-Dubrovnik dionica Bisko-Split u smjeru Zagreba otvorena je za promet, no zbog radova i rekonstrukcije čvora Split (Dugopolje) do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smjeru grada Splita. Obilazak: čvor Bisko (A1)-DC220-ŽC6260- DC1-Dugopolje/Split. od 376.+500 km do 378.+757 km (čvor Split) u smjeru Dubrovnika vozi se dvosmjerno, a vozila se isključuju na čvoru Split (naplata Dugopolje), polukružno se okreću na kružnom…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "21.12.2026. 20:26",
+  "updated": "21.12.2026. 21:25",
   "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "21.12.2026. 20:26",
+  "updated": "21.12.2026. 21:25",
   "text": "Zbog vjetra u prekidu su: trajektne linije: Prapratno-Sobra i Dubrovnik-Koločep-Lopud-Suđurađ katamaranske linije : Pula-Zadar-Pula, Ubli-Vela Luka-Hvar-Split i Ubli-Korčula-Dubrovnik brodske linije : Dubrovnik-Koločep-Lopud-Suđurađ i Komiža-Biševo Izmjene u redu plovidbe: 22. prosinca trajekt na liniji Dubrovnik-Koločep-Lopud-Suđurađ prometovat će prema redu plovidbe za ponedjeljak, ali bez polaska iz luke Sudurad u 07:00 24. prosinca (četvrtak) katamaran na liniji 9403 Ist - Zapuntel - Brgulje - Molat - Zadar će u povratnom putovanju iz luke Zadar isploviti u 17:00 sati (dolazak u luku Ist u 18:50 sati) umjesto u 11:00 sati 24. prosinca (četvrtak) trajekt će iz luke Zadar/Gaženica za luku …"
  },
  {
