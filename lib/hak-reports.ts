@@ -3,17 +3,17 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "24.12.2026. 18:37",
-  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Mogući su odroni. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama te održavaju sigurnosni razmak između vozila. Pojačan je promet na autocesti A3 Bregana-Lipovac u smjeru Lipovca, a čekanja su na većini graničnih prijelaza s Bosnom i Hercegovinom, Srbijom i Crnom Gorom na izlazu iz Hrvatske. Zastoji su mogući u zonama radova i privremene regulacije prometa. IZVANREDNI PROMETNI DOGAĐAJI: životinja (divlja svinja) na autocesti A7 između tunela Burlica i čvora Šmrika, vozi se po dva prometna traka u oba smjera uz ograničenje brzine 60 km/h, molimo vozače za oprez. AUTOCESTE A1 Zagreb-Split-Dubrovnik dionica Bisko…"
+  "updated": "24.12.2026. 22:57",
+  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Mogući su odroni. Magla, mjestimice vrlo gusta, smanjuje vidljivost na cestama u unutrašnjosti. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama te održavaju sigurnosni razmak između vozila. Pojačan je promet na autocesti A3 Bregana-Lipovac u smjeru Lipovca, a čekanja su na većini graničnih prijelaza s Bosnom i Hercegovinom, Srbijom i Crnom Gorom na izlazu iz Hrvatske. Zastoji su mogući u zonama radova i privremene regulacije prometa. IZVANREDNI PROMETNI DOGAĐAJI: vozilo u kvaru (osobno vozilo) na autocesti A6 u tunelu Javorova Kosa na kolniku u smjeru Zagreba na ugibalištu. Promet se vodi po dvije prometne tra…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "24.12.2026. 18:37",
+  "updated": "24.12.2026. 22:58",
   "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "24.12.2026. 18:37",
+  "updated": "24.12.2026. 22:58",
   "text": "U pomorskom prometu nema poteškoća. Izmjene u redu plovidbe: 24. prosinca (četvrtak) katamaran na liniji 9403 Ist - Zapuntel - Brgulje - Molat - Zadar će u povratnom putovanju iz luke Zadar isploviti u 17:00 sati (dolazak u luku Ist u 18:50 sati) umjesto u 11:00 sati 24. prosinca (četvrtak) trajekt će iz luke Zadar/Gaženica za luku Iž Mali/Bršanj isploviti u 13:30 sati, a iz luke Iž Mali/Bršanj za luku Zadar/Gaženica u 17:30 sati do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovi…"
  },
  {
