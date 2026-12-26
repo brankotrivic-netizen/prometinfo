@@ -3,22 +3,22 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "26.12.2026. 21:11",
-  "text": "Kolnici su mjestimice vlažni i skliski. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te ne kreću na put bez obavezne zimske opreme. Zbog jakog vjetra na Jadranskoj magistrali (DC8) između Karlobaga i Svete Marije Magdalene zabrana je prometa za motocikle, vozila s prikolicama, autobuse na kat, dostavna i vozila s natkrivenim teretnim prostorom (I. i II. skupina). IZVANREDNI PROMETNI DOGAĐAJI: - AUTOCESTE A1 Zagreb-Split-Dubrovnik dionica Bisko-Split u smjeru Zagreba otvorena je za promet, no zbog radova i rekonstrukcije čvora Split (Dugopo…"
+  "updated": "26.12.2026. 23:39",
+  "text": "Kolnici su mjestimice vlažni i skliski. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te ne kreću na put bez obavezne zimske opreme. Zbog jakog vjetra na Jadranskoj magistrali (DC8) između Karlobaga i Svete Marije Magdalene zabrana je prometa za motocikle, vozila s prikolicama, autobuse na kat, dostavna i vozila s natkrivenim teretnim prostorom (I. i II. skupina). IZVANREDNI PROMETNI DOGAĐAJI: -Zbog teže prometne nesreće nastupa zabrana prometa za sva vozila na državnoj cesti DC102 u mjestu Vrh, Krk. AUTOCESTE A1 Zagreb-Split-Dubrovnik dion…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "26.12.2026. 21:11",
+  "updated": "26.12.2026. 23:27",
   "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "26.12.2026. 21:11",
+  "updated": "26.12.2026. 23:27",
   "text": "U pomorskom prometu nema poteškoća. Izmjene u redu plovidbe: do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske linije (redovi plovidbe s cjenicima za 2026. godinu) https://agencija-zolpp.hr/linije / Prema Uredbi o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske od 2. siječnja 2023. »Stalni granični prijelazi za međunarodni promet putnika i roba u pomorskom prometu s…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "26.12.2026. 21:11",
+  "updated": "26.12.2026. 21:46",
   "text": "Stanje u željezničkom putničkom prometu Od 14. do 31. prosinca, osim vikendom i blagdanom, autobusom će biti prevezeni putnici vlaka 5829 Perković 13.26 – Šibenik 13.56. Dana 24., 28., 29., 30. i 31. prosinca 2026. te 4., 5., 7., i 8. siječnja 2027. putnici vlaka 5201 Sunja 15.15- Novska 16.05 bit će prevezeni zamjenskim autobusom. Između kolodvora Koprivnica i Varaždin umjesto vlaka 3604 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Pleternica i Čaglin umjesto vlakova 6703 i 6702 od ponedjeljka do petka, osim praznikom i blagdanom, putnike prevoze autobusi. Između kolodvora Križevci i Koprivnica umjesto vlaka 2251 od ponedjeljka do petka, os…"
  },
  {
