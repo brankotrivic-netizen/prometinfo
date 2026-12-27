@@ -3,18 +3,18 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "27.12.2026. 18:03",
-  "text": "Kolnici su mjestimice mokti ili vlažni i skliski. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Tijekom noćnih sati zbog niskih temperatura u unutrašnjosti moguća je i poledica. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te ne kreću na put bez obavezne zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: životinja (pas) na autocesti A4 između čvorova Varaždin i Varaždinske Toplice, vozi se uz ograničenje brzine 60 km/h, molimo vozače za oprez vozilo u kvaru (osobno vozilo) na autocesti A1 između tunela Ledenik i odmorišta Marune na kolniku u smjeru Zagreba. Promet se vodi po dvije prometne …"
+  "updated": "27.12.2026. 22:10",
+  "text": "Kolnici su mjestimice mokri ili vlažni i skliski, a ponegdje ima i magle. Mogući su i odroni, osobito na cestama u gorju i duž Jadranske magistrale (DC8). Tijekom noćnih sati zbog niskih temperatura moguća je i poledica. Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama, održavaju sigurnosni razmak između vozila te ne kreću na put bez obavezne zimske opreme. Zbog jakog vjetra: autocesta A1 između čvorova Sveti Rok i Posedarje otvorena je samo za osobna vozila, obilazak je državnim cestama preko Karina, Obrovca i Gračaca na autocesti A6 na dionici između čvorova Delnice i Kikovica rizičnim skupinama vozila (motocikli, autobusi na kat, kamp prikolice, hladnjače i furg…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "27.12.2026. 18:03",
+  "updated": "27.12.2026. 21:52",
   "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "27.12.2026. 17:47",
-  "text": "U pomorskom prometu nema poteškoća. Izmjene u redu plovidbe: do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske linije (redovi plovidbe s cjenicima za 2026. godinu) https://agencija-zolpp.hr/linije / Prema Uredbi o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske od 2. siječnja 2023. »Stalni granični prijelazi za međunarodni promet putnika i roba u pomorskom prometu s…"
+  "updated": "27.12.2026. 22:02",
+  "text": "Zbog jakog vjetra u prekidu je trajektna linija Stinica-Mišnjak . Brodska linija 505 Vodice-Prvić Šepurine-Zlarin-Šepurine s polaskom iz luke Vodice u 04:35 sati otkazana, linija će se uspostaviti polaskom iz luke Šibenik u 05:50 sati. Izmjene u redu plovidbe: do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske linije (redovi plovidbe s cjenicima za 2026. godinu) https://agencija…"
  },
  {
   "title": "Željeznički promet",
