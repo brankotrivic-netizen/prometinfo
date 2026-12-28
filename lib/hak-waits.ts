@@ -1,3 +1,65 @@
-// SAMODEJNO ZAJETO: zive cakalne dobe HAK/MUP. Trenutno brez objavljenih cakanj.
+// SAMODEJNO ZAJETO: zive cakalne dobe na mejnih prehodih (HAK / MUP RH).
+// Objavljeni le prehodi s trenutnim cakanjem. ulaz=vstop v HR, izlaz=izstop iz HR (osebna vozila).
 export interface HakWait { id: string; name: string; ulazMin: number | null; izlazMin: number | null; ulazTxt: string; izlazTxt: string; truckUlazMin: number | null; truckIzlazMin: number | null; truckUlazTxt: string; truckIzlazTxt: string; level: string; waitMinutes: number | null; ulazTs: string; izlazTs: string; ulazTsISO: string; izlazTsISO: string; ts: string; tsISO: string }
-export const HAK_WAITS: HakWait[] = [];
+export const HAK_WAITS: HakWait[] = [
+ {
+  "id": "ba-gradiska",
+  "name": "Gornji Varoš (Gradiška (novi most))",
+  "ulazMin": 30,
+  "izlazMin": 30,
+  "ulazTxt": "do 30 min.",
+  "izlazTxt": "do 30 min.",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "low",
+  "waitMinutes": 30,
+  "ulazTs": "28.12.2026. 12:48:16",
+  "izlazTs": "28.12.2026. 12:20:16",
+  "ulazTsISO": "2026-12-28T12:48:16+02:00",
+  "izlazTsISO": "2026-12-28T12:20:16+02:00",
+  "ts": "28.12.2026. 12:48:16",
+  "tsISO": "2026-12-28T12:48:16+02:00"
+ },
+ {
+  "id": "ba-velika-kladusa",
+  "name": "Maljevac (Velika Kladuša)",
+  "ulazMin": 30,
+  "izlazMin": 60,
+  "ulazTxt": "do 30 min.",
+  "izlazTxt": "1 h",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "moderate",
+  "waitMinutes": 60,
+  "ulazTs": "28.12.2026. 10:19:25",
+  "izlazTs": "28.12.2026. 12:09:55",
+  "ulazTsISO": "2026-12-28T10:19:25+02:00",
+  "izlazTsISO": "2026-12-28T12:09:55+02:00",
+  "ts": "28.12.2026. 10:19:25",
+  "tsISO": "2026-12-28T10:19:25+02:00"
+ },
+ {
+  "id": "hr-bajakovo",
+  "name": "Bajakovo (Batrovci)",
+  "ulazMin": 60,
+  "izlazMin": 30,
+  "ulazTxt": "1 h",
+  "izlazTxt": "do 30 min.",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "moderate",
+  "waitMinutes": 60,
+  "ulazTs": "28.12.2026. 12:34:03",
+  "izlazTs": "28.12.2026. 11:23:21",
+  "ulazTsISO": "2026-12-28T12:34:03+02:00",
+  "izlazTsISO": "2026-12-28T11:23:21+02:00",
+  "ts": "28.12.2026. 12:34:03",
+  "tsISO": "2026-12-28T12:34:03+02:00"
+ }
+];
