@@ -79,6 +79,10 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "U mjestu Ćatići (od mosta preko rijeke Bosne prema raskrsnici sa R-466), zbog postavljanja završnog sloja asfalta, do kraja godine, u vremenu od 07 do 17 sati obustavlja se saobraćaj."
    },
    {
+    "title": "Zenica-Lašva",
+    "text": "Na raskrsnici regionalnih cesta R-445 i R-457, u mjestu Raspotočje, zbog radova za danas je, u vremenu od 09 do 13 sati, planirana obustava saobraćaja."
+   },
+   {
     "title": "Rudo-Granični prelaz Uvac",
     "text": "Zbog oštećenja mosta, zabranjen je saobraćaj za teretna vozila i autobuse, dok je za putnička vozila brzina kretanja na mostu ograničena na 20 km/h."
    }

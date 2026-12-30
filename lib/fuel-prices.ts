@@ -21,18 +21,18 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Avstrija",
   "flag": "🇦🇹",
-  "p95": "1,640 EUR",
-  "p98": "1,902 EUR",
-  "diesel": "1,890 EUR",
-  "date": "24. 12. 2026"
+  "p95": "1,650 EUR",
+  "p98": "1,914 EUR",
+  "diesel": "1,910 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Belgija",
   "flag": "🇧🇪",
-  "p95": "1,720 EUR",
-  "p98": "1,944 EUR",
-  "diesel": "1,980 EUR",
-  "date": "20. 12. 2026"
+  "p95": "1,760 EUR",
+  "p98": "1,989 EUR",
+  "diesel": "2,040 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Belorusija",
@@ -55,8 +55,8 @@ export const FUEL_PRICES: FuelRow[] = [
   "flag": "🇧🇬",
   "p95": "1,410 EUR",
   "p98": "1,636 EUR",
-  "diesel": "1,710 EUR",
-  "date": "24. 12. 2026"
+  "diesel": "1,670 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Češka",
@@ -77,66 +77,66 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Danska",
   "flag": "🇩🇰",
-  "p95": "14,440 DKK (1,93 EUR)",
-  "p98": "16,750 DKK (2,24 EUR)",
-  "diesel": "15,540 DKK (2,08 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "14,760 DKK (1,97 EUR)",
+  "p98": "17,122 DKK (2,29 EUR)",
+  "diesel": "15,760 DKK (2,11 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Estonija",
   "flag": "🇪🇪",
   "p95": "1,690 EUR",
   "p98": "1,910 EUR",
-  "diesel": "1,970 EUR",
-  "date": "24. 12. 2026"
+  "diesel": "1,960 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Finska",
   "flag": "🇫🇮",
-  "p95": "1,980 EUR",
-  "p98": "2,218 EUR",
-  "diesel": "2,350 EUR",
-  "date": "24. 12. 2026"
+  "p95": "2,030 EUR",
+  "p98": "2,274 EUR",
+  "diesel": "2,400 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Francija",
   "flag": "🇫🇷",
-  "p95": "1,870 EUR",
-  "p98": "2,132 EUR",
-  "diesel": "1,890 EUR",
-  "date": "24. 12. 2026"
+  "p95": "1,890 EUR",
+  "p98": "2,155 EUR",
+  "diesel": "1,910 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Grčija",
   "flag": "🇬🇷",
-  "p95": "1,880 EUR",
-  "p98": "2,087 EUR",
+  "p95": "1,890 EUR",
+  "p98": "2,098 EUR",
   "diesel": "1,800 EUR",
-  "date": "24. 12. 2026"
+  "date": "30. 12. 2026"
  },
  {
   "country": "Hrvaška",
   "flag": "🇭🇷",
-  "p95": "1,550 EUR",
-  "p98": "2,080 EUR",
-  "diesel": "1,670 EUR",
-  "date": "24. 12. 2026"
+  "p95": "1,580 EUR",
+  "p98": "2,100 EUR",
+  "diesel": "1,690 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Irska",
   "flag": "🇮🇪",
-  "p95": "1,730 EUR",
+  "p95": "1,690 EUR",
   "p98": "",
-  "diesel": "1,920 EUR",
-  "date": "24. 12. 2026"
+  "diesel": "1,870 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Islandija",
   "flag": "🇮🇸",
   "p95": "252,010 ISK (1,86 EUR)",
   "p98": "",
-  "diesel": "323,680 ISK (2,39 EUR)",
-  "date": "24. 12. 2026"
+  "diesel": "321,600 ISK (2,37 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Italija",
@@ -149,26 +149,26 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Kosovo",
   "flag": "🇽🇰",
-  "p95": "1,268 EUR",
+  "p95": "1,241 EUR",
   "p98": "",
-  "diesel": "1,533 EUR",
-  "date": "29. 12. 2026"
+  "diesel": "1,523 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Latvija",
   "flag": "🇱🇻",
-  "p95": "1,650 EUR",
-  "p98": "1,865 EUR",
-  "diesel": "1,850 EUR",
-  "date": "24. 12. 2026"
+  "p95": "1,640 EUR",
+  "p98": "1,853 EUR",
+  "diesel": "1,840 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Liechtenstein",
   "flag": "🇱🇮",
-  "p95": "1,760 CHF (1,91 EUR)",
+  "p95": "1,750 CHF (1,89 EUR)",
   "p98": "",
   "diesel": "2,110 CHF (2,28 EUR)",
-  "date": "24. 12. 2026"
+  "date": "30. 12. 2026"
  },
  {
   "country": "Litva",
@@ -197,55 +197,55 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Moldavija",
   "flag": "🇲🇩",
-  "p95": "28,180 MDL (1,40 EUR)",
+  "p95": "28,440 MDL (1,42 EUR)",
   "p98": "",
-  "diesel": "27,900 MDL (1,39 EUR)",
-  "date": "24. 12. 2026"
+  "diesel": "28,080 MDL (1,40 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Nemčija",
   "flag": "🇩🇪",
-  "p95": "1,840 EUR",
-  "p98": "2,079 EUR",
-  "diesel": "2,070 EUR",
-  "date": "24. 12. 2026"
+  "p95": "1,870 EUR",
+  "p98": "2,113 EUR",
+  "diesel": "2,090 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Nizozemska",
   "flag": "🇳🇱",
-  "p95": "2,090 EUR",
-  "p98": "2,320 EUR",
-  "diesel": "2,050 EUR",
-  "date": "24. 12. 2026"
+  "p95": "2,100 EUR",
+  "p98": "2,331 EUR",
+  "diesel": "2,040 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Norveška",
   "flag": "🇳🇴",
-  "p95": "25,430 NOK (2,39 EUR)",
+  "p95": "25,080 NOK (2,36 EUR)",
   "p98": "",
   "diesel": "24,580 NOK (2,31 EUR)",
-  "date": "24. 12. 2026"
+  "date": "30. 12. 2026"
  },
  {
   "country": "Poljska",
   "flag": "🇵🇱",
-  "p95": "5,820 PLN (1,31 EUR)",
-  "p98": "6,693 PLN (1,51 EUR)",
-  "diesel": "6,770 PLN (1,52 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "5,800 PLN (1,31 EUR)",
+  "p98": "6,670 PLN (1,50 EUR)",
+  "diesel": "6,710 PLN (1,51 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Portugalska",
   "flag": "🇵🇹",
-  "p95": "1,830 EUR",
-  "p98": "2,086 EUR",
-  "diesel": "1,910 EUR",
-  "date": "24. 12. 2026"
+  "p95": "1,840 EUR",
+  "p98": "2,098 EUR",
+  "diesel": "1,920 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Romunija",
   "flag": "🇷🇴",
-  "p95": "8,960 RON (1,68 EUR)",
+  "p95": "8,960 RON (1,67 EUR)",
   "p98": "10,214 RON (1,91 EUR)",
   "diesel": "10,170 RON (1,90 EUR)",
   "date": "24. 12. 2026"
@@ -253,10 +253,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Rusija",
   "flag": "🇷🇺",
-  "p95": "74,760 RUB (0,83 EUR)",
+  "p95": "",
   "p98": "",
   "diesel": "81,160 RUB (0,90 EUR)",
-  "date": "1. 12. 2026"
+  "date": "30. 12. 2026"
  },
  {
   "country": "Severna Makedonija",
@@ -271,70 +271,70 @@ export const FUEL_PRICES: FuelRow[] = [
   "flag": "🇸🇰",
   "p95": "1,540 EUR",
   "p98": "1,756 EUR",
-  "diesel": "1,760 EUR",
-  "date": "24. 12. 2026"
+  "diesel": "1,720 EUR",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Slovenija",
   "flag": "🇸🇮",
-  "p95": "1,551 EUR",
-  "p98": "1,873 EUR",
+  "p95": "1,552 EUR",
+  "p98": "1,870 EUR",
   "diesel": "1,678 EUR",
-  "date": "29. 12. 2026"
+  "date": "30. 12. 2026"
  },
  {
   "country": "Španija",
   "flag": "🇪🇸",
-  "p95": "1,430 EUR",
-  "p98": "1,630 EUR",
+  "p95": "1,440 EUR",
+  "p98": "1,642 EUR",
   "diesel": "1,600 EUR",
-  "date": "24. 12. 2026"
+  "date": "30. 12. 2026"
  },
  {
   "country": "Srbija",
   "flag": "🇷🇸",
-  "p95": "190,000 RSD (1,61 EUR)",
-  "p98": "210,900 RSD (1,79 EUR)",
-  "diesel": "227,000 RSD (1,93 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "187,000 RSD (1,59 EUR)",
+  "p98": "207,570 RSD (1,76 EUR)",
+  "diesel": "226,000 RSD (1,92 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Švedska",
   "flag": "🇸🇪",
-  "p95": "18,240 SEK (1,62 EUR)",
-  "p98": "19,334 SEK (1,72 EUR)",
-  "diesel": "22,540 SEK (2,01 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "18,340 SEK (1,63 EUR)",
+  "p98": "19,440 SEK (1,73 EUR)",
+  "diesel": "22,290 SEK (1,98 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Švica",
   "flag": "🇨🇭",
-  "p95": "1,770 CHF (1,92 EUR)",
-  "p98": "2,036 CHF (2,20 EUR)",
-  "diesel": "2,120 CHF (2,30 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "1,760 CHF (1,90 EUR)",
+  "p98": "2,024 CHF (2,19 EUR)",
+  "diesel": "2,120 CHF (2,29 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Turčija",
   "flag": "🇹🇷",
-  "p95": "75,010 TRY (1,36 EUR)",
-  "p98": "81,011 TRY (1,47 EUR)",
-  "diesel": "89,180 TRY (1,62 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "77,360 TRY (1,40 EUR)",
+  "p98": "83,549 TRY (1,52 EUR)",
+  "diesel": "89,220 TRY (1,62 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "Ukrajina",
   "flag": "🇺🇦",
-  "p95": "78,570 UAH (1,60 EUR)",
-  "p98": "87,998 UAH (1,79 EUR)",
-  "diesel": "92,250 UAH (1,88 EUR)",
-  "date": "24. 12. 2026"
+  "p95": "76,350 UAH (1,56 EUR)",
+  "p98": "85,512 UAH (1,74 EUR)",
+  "diesel": "89,580 UAH (1,83 EUR)",
+  "date": "30. 12. 2026"
  },
  {
   "country": "V. Britanija",
   "flag": "🇬🇧",
   "p95": "1,480 GBP (1,77 EUR)",
-  "p98": "1,640 GBP (1,96 EUR)",
+  "p98": "1,640 GBP (1,97 EUR)",
   "diesel": "1,820 GBP (2,18 EUR)",
   "date": "24. 12. 2026"
  }
