@@ -3,17 +3,17 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "29.12.2026. 19:54",
-  "text": "Zbog radova večeras (29./30. prosinca) od 22:00 do 04:00 ujutro na autocesti A6 Rijeka-Zagreb bit će zatvorena dionica između čvorova Delnice i Kikovica (uključujući i čvorove Vrata i Oštrovica) u oba smjera. Obilazak je državnom cestom DC3 preko Gornjeg Jelenja. Zastoji su povremeno na dionicama cesta gdje traju radovi. Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama. IZVANREDNI PROMETNI DOGAĐAJI - AUTOCESTE A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smjeru grada Splita. Obilazak: čvor Bisko (A1)-DC220-ŽC6260- DC1-Dugopolje/Split u zoni čvora Split (od 376.+500 km do 378.+757 km) u smjeru Dubrov…"
+  "updated": "30.12.2026. 01:37",
+  "text": "Zbog radova večeras (29./30. prosinca) od 22:00 do 04:00 ujutro na autocesti A6 Rijeka-Zagreb zatvorena je dionica između čvorova Delnice i Kikovica (uključujući i čvorove Vrata i Oštrovica) u oba smjera. Obilazak je državnom cestom DC3 preko Gornjeg Jelenja. Zbog niskih temperatura u unutrašnjosti je moguća poledica, osobito na mostovima i nadvožnjacima. Zastoji su povremeno na dionicama cesta gdje traju radovi. Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama. IZVANREDNI PROMETNI DOGAĐAJI: AUTOCESTE A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smjeru grada Splita. Obilazak: čvor Bisko (A1)-DC220-Ž…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "29.12.2026. 19:54",
+  "updated": "30.12.2026. 01:37",
   "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "29.12.2026. 19:14",
+  "updated": "30.12.2026. 01:37",
   "text": "U pomorskom prometu nema poteškoća. Izmjene u redu plovidbe: do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i subotom u 23:00 sata pomiču se na 00:30 sati sljedećeg kalendarskog dana, odnosno na subotu i nedjelju u 00:30 sati. Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske linije (redovi plovidbe s cjenicima za 2026. godinu) https://agencija-zolpp.hr/linije / Prema Uredbi o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske od 2. siječnja 2023. »Stalni granični prijelazi za međunarodni promet putnika i roba u pomorskom prometu s…"
  },
  {
