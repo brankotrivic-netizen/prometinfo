@@ -38,10 +38,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
     "text": "Na magistralnoj cesti Grude-Privalj, zbog radova na izgradnji pješačke staze svaki dan osim nedjelje od 05 do 16 sati saobraća se naizmjenično, jednom trakom."
    },
    {
-    "title": "Lončari-Pelagićevo",
-    "text": "U toku je izgradnja kružne raskrsnice, zbog čega se putnička vozila usmjeravaju na alernativni pravac, dok teretna vozila prolaze kroz raskrsnicu. Obavezno je poštivanje postavljene signalizacije."
-   },
-   {
     "title": "Izmjena režima saobraćaja u Bužimu",
     "text": "Na magistralnoj cesti M-4.3 u Bužimu, zbog urušavanja potpornog zida i pješačke staze na dionici između Doma zdravlja i Osnovne škole u Bužimu ( dužini od 35 metara) putnička vozila saobraćaju naizmjenično, jednom trakom, dok je saobaćaj obustavljen za teretna vozila."
    },
@@ -73,10 +69,6 @@ export const BIHAMK_REPORTS: BihReportGroup[] = [
    {
     "title": "Most Ostrožac",
     "text": "na regionalnoj cesti R-437 na mostu Ostrožac, zbog radova od 08 do 16 sati svakog radnog dana, povremeno se obustavlja saobraćaj (jedan sat obustava, jedan sat propuštanje vozila)."
-   },
-   {
-    "title": "Kakanj-Visoko",
-    "text": "U mjestu Ćatići (od mosta preko rijeke Bosne prema raskrsnici sa R-466), zbog postavljanja završnog sloja asfalta, do kraja godine, u vremenu od 07 do 17 sati obustavlja se saobraćaj."
    },
    {
     "title": "Rudo-Granični prelaz Uvac",

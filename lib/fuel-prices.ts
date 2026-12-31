@@ -46,9 +46,9 @@ export const FUEL_PRICES: FuelRow[] = [
   "country": "BIH",
   "flag": "🇧🇦",
   "p95": "2,780 BAM (1,42 EUR)",
-  "p98": "3,210 BAM (1,64 EUR)",
-  "diesel": "3,380 BAM (1,73 EUR)",
-  "date": "28. 12. 2026"
+  "p98": "3,200 BAM (1,64 EUR)",
+  "diesel": "3,370 BAM (1,72 EUR)",
+  "date": "31. 12. 2026"
  },
  {
   "country": "Bolgarija",
@@ -149,10 +149,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Kosovo",
   "flag": "🇽🇰",
-  "p95": "1,241 EUR",
+  "p95": "1,242 EUR",
   "p98": "",
-  "diesel": "1,523 EUR",
-  "date": "30. 12. 2026"
+  "diesel": "1,524 EUR",
+  "date": "31. 12. 2026"
  },
  {
   "country": "Latvija",
@@ -253,10 +253,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Rusija",
   "flag": "🇷🇺",
-  "p95": "",
+  "p95": "74,760 RUB (0,83 EUR)",
   "p98": "",
   "diesel": "81,160 RUB (0,90 EUR)",
-  "date": "30. 12. 2026"
+  "date": "31. 12. 2026"
  },
  {
   "country": "Severna Makedonija",
