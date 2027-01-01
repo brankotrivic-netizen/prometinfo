@@ -1,3 +1,85 @@
-// SAMODEJNO ZAJETO: zive cakalne dobe HAK/MUP. Trenutno brez objavljenih cakanj.
+// SAMODEJNO ZAJETO: zive cakalne dobe na mejnih prehodih (HAK / MUP RH).
+// Objavljeni le prehodi s trenutnim cakanjem. ulaz=vstop v HR, izlaz=izstop iz HR (osebna vozila).
 export interface HakWait { id: string; name: string; ulazMin: number | null; izlazMin: number | null; ulazTxt: string; izlazTxt: string; truckUlazMin: number | null; truckIzlazMin: number | null; truckUlazTxt: string; truckIzlazTxt: string; level: string; waitMinutes: number | null; ulazTs: string; izlazTs: string; ulazTsISO: string; izlazTsISO: string; ts: string; tsISO: string }
-export const HAK_WAITS: HakWait[] = [];
+export const HAK_WAITS: HakWait[] = [
+ {
+  "id": "ba-gradiska",
+  "name": "Gornji Varoš (Gradiška (novi most))",
+  "ulazMin": 30,
+  "izlazMin": 30,
+  "ulazTxt": "do 30 min.",
+  "izlazTxt": "do 30 min.",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "low",
+  "waitMinutes": 30,
+  "ulazTs": "1.1.2027. 10:12:25",
+  "izlazTs": "1.1.2027. 11:43:33",
+  "ulazTsISO": "2027-01-01T10:12:25+02:00",
+  "izlazTsISO": "2027-01-01T11:43:33+02:00",
+  "ts": "1.1.2027. 10:12:25",
+  "tsISO": "2027-01-01T10:12:25+02:00"
+ },
+ {
+  "id": "ba-velika-kladusa",
+  "name": "Maljevac (Velika Kladuša)",
+  "ulazMin": 60,
+  "izlazMin": null,
+  "ulazTxt": "1 h",
+  "izlazTxt": "-",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "moderate",
+  "waitMinutes": 60,
+  "ulazTs": "1.1.2027. 10:45:53",
+  "izlazTs": "Nema podataka",
+  "ulazTsISO": "2027-01-01T10:45:53+02:00",
+  "izlazTsISO": "",
+  "ts": "1.1.2027. 10:45:53",
+  "tsISO": "2027-01-01T10:45:53+02:00"
+ },
+ {
+  "id": "ba-izacic",
+  "name": "Ličko Petrovo Selo (Izačić)",
+  "ulazMin": 60,
+  "izlazMin": null,
+  "ulazTxt": "1 h",
+  "izlazTxt": "-",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "moderate",
+  "waitMinutes": 60,
+  "ulazTs": "1.1.2027. 12:44:55",
+  "izlazTs": "Nema podataka",
+  "ulazTsISO": "2027-01-01T12:44:55+02:00",
+  "izlazTsISO": "",
+  "ts": "1.1.2027. 12:44:55",
+  "tsISO": "2027-01-01T12:44:55+02:00"
+ },
+ {
+  "id": "hr-bajakovo",
+  "name": "Bajakovo (Batrovci)",
+  "ulazMin": 120,
+  "izlazMin": null,
+  "ulazTxt": "2 h",
+  "izlazTxt": "-",
+  "truckUlazMin": null,
+  "truckIzlazMin": null,
+  "truckUlazTxt": "-",
+  "truckIzlazTxt": "-",
+  "level": "high",
+  "waitMinutes": 120,
+  "ulazTs": "1.1.2027. 12:17:42",
+  "izlazTs": "Nema podataka",
+  "ulazTsISO": "2027-01-01T12:17:42+02:00",
+  "izlazTsISO": "",
+  "ts": "1.1.2027. 12:17:42",
+  "tsISO": "2027-01-01T12:17:42+02:00"
+ }
+];

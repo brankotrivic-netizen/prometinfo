@@ -21,10 +21,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Avstrija",
   "flag": "🇦🇹",
-  "p95": "1,650 EUR",
-  "p98": "1,914 EUR",
-  "diesel": "1,910 EUR",
-  "date": "30. 12. 2026"
+  "p95": "1,640 EUR",
+  "p98": "1,902 EUR",
+  "diesel": "1,890 EUR",
+  "date": "1. 1. 2027"
  },
  {
   "country": "Belgija",
@@ -103,16 +103,16 @@ export const FUEL_PRICES: FuelRow[] = [
   "flag": "🇫🇷",
   "p95": "1,890 EUR",
   "p98": "2,155 EUR",
-  "diesel": "1,910 EUR",
-  "date": "30. 12. 2026"
+  "diesel": "1,890 EUR",
+  "date": "1. 1. 2027"
  },
  {
   "country": "Grčija",
   "flag": "🇬🇷",
-  "p95": "1,890 EUR",
-  "p98": "2,098 EUR",
+  "p95": "1,880 EUR",
+  "p98": "2,087 EUR",
   "diesel": "1,800 EUR",
-  "date": "30. 12. 2026"
+  "date": "1. 1. 2027"
  },
  {
   "country": "Hrvaška",
@@ -213,10 +213,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Nizozemska",
   "flag": "🇳🇱",
-  "p95": "2,100 EUR",
-  "p98": "2,331 EUR",
-  "diesel": "2,040 EUR",
-  "date": "30. 12. 2026"
+  "p95": "2,090 EUR",
+  "p98": "2,320 EUR",
+  "diesel": "2,050 EUR",
+  "date": "1. 1. 2027"
  },
  {
   "country": "Norveška",
@@ -229,10 +229,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Poljska",
   "flag": "🇵🇱",
-  "p95": "5,800 PLN (1,31 EUR)",
-  "p98": "6,670 PLN (1,50 EUR)",
-  "diesel": "6,710 PLN (1,51 EUR)",
-  "date": "30. 12. 2026"
+  "p95": "5,820 PLN (1,31 EUR)",
+  "p98": "6,693 PLN (1,51 EUR)",
+  "diesel": "6,770 PLN (1,53 EUR)",
+  "date": "1. 1. 2027"
  },
  {
   "country": "Portugalska",
@@ -277,10 +277,10 @@ export const FUEL_PRICES: FuelRow[] = [
  {
   "country": "Slovenija",
   "flag": "🇸🇮",
-  "p95": "1,552 EUR",
-  "p98": "1,870 EUR",
-  "diesel": "1,678 EUR",
-  "date": "30. 12. 2026"
+  "p95": "1,562 EUR",
+  "p98": "1,884 EUR",
+  "diesel": "1,699 EUR",
+  "date": "1. 1. 2027"
  },
  {
   "country": "Španija",
