@@ -3,18 +3,18 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "31.12.2026. 19:42",
-  "text": "Kolnici su mjestimice mokri ili vlažni i skliski, a ponegdje na cestama u unutrašnjosti ima i magle. Zbog jakog vjetra zabrane su za pojedine skupine vozila na autocesti A7 i državnim cestama u Lici ( više u popisu cesta ). Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama. IZVANREDNI PROMETNI DOGAĐAJI: - A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smjeru grada Splita. Obilazak: čvor Bisko (A1)-DC220-ŽC6260- DC1-Dugopolje/Split u zoni čvora Split (od 376.+500 km do 378.+757 km) u smjeru Dubrovnika vozi se dvosmjerno, a vozila se isključuju na čvoru Split (naplata Dugopolje), polukružno se okreću na …"
+  "updated": "1.1.2027. 01:12",
+  "text": "Kolnici su mjestimice mokri ili vlažni i skliski, a ponegdje na cestama u unutrašnjosti ima i magle. Zbog jakog vjetra zabrane su za pojedine skupine vozila na omiškoj obilaznici i državnim cestama u Lici ( više u popisu cesta ). Vozače upozoravamo da prilagode brzinu i način vožnje uvjetima na cestama. IZVANREDNI PROMETNI DOGAĐAJI: - A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smjeru grada Splita. Obilazak: čvor Bisko (A1)-DC220-ŽC6260- DC1-Dugopolje/Split u zoni čvora Split (od 376.+500 km do 378.+757 km) u smjeru Dubrovnika vozi se dvosmjerno, a vozila se isključuju na čvoru Split (naplata Dugopolje), polukružno se okre…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "31.12.2026. 19:42",
+  "updated": "1.1.2027. 01:12",
   "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "31.12.2026. 19:42",
-  "text": "U prekidu su; trajektna linija Ploče-Trpanj brodske linije: Komiža-Biševo i Dubrovnik-Koločep-Lopud-Suđurađ katamaranske linije: Pula-Zadar-Pula, Ubli - Korčula - Dubrovnik, Split- Hvar- Vela Luka- Ubli, Mali Lošinj-Cres-Rijeka i Rijeka-Rab-Novalja . Izmjene u redu plovidbe: brod Proversa koji je na liniji br 960 Korčula-Prigradica -Hvar i obratno danas 31.12.2026 sa polaskom iz Splita u 16:00 sati neće pristati u luku Hvar zbog nepovoljnih vremenskih uvjeta i svoje putovanje nastavlja direktno za luku Korčula 01. siječnja 2027. godine trajekt će iz luke Rogač za luku Split isploviti u 10:00 sati ( umjesto u 07:00 sati) te iz luke Split u 11:15 sati ( umjesto u 08:30 sati) do 31. prosinca po…"
+  "updated": "1.1.2027. 01:12",
+  "text": "U prekidu su; brodske linije: Komiža-Biševo katamaranske linije: Pula-Zadar-Pula, Ubli - Korčula - Dubrovnik, Split- Hvar- Vela Luka- Ubli Izmjene u redu plovidbe: brod Proversa koji je na liniji br 960 Korčula-Prigradica -Hvar i obratno danas 31.12.2026 sa polaskom iz Splita u 16:00 sati neće pristati u luku Hvar zbog nepovoljnih vremenskih uvjeta i svoje putovanje nastavlja direktno za luku Korčula 01. siječnja 2027. godine trajekt će iz luke Rogač za luku Split isploviti u 10:00 sati ( umjesto u 07:00 sati) te iz luke Split u 11:15 sati ( umjesto u 08:30 sati) do 31. prosinca polasci trajekta iz luke Zadar/Gaženica prema luci Preko, prema objavljenom redu plovidbe, predviđeni petkom i sub…"
  },
  {
   "title": "Željeznički promet",
