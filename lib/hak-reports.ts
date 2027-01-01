@@ -3,27 +3,27 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "1.1.2027. 12:55",
-  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Na cestama u gorju i duž Jadranske magistrale (DC8) veća je opasnost od odrona. Zbog vjetra zabrane su za pojedine skupine vozila na državnim cestama u Lici ( vidjeti popis cesta ). Vozačima savjetujemo da prilagode brzinu i način vožnje uvjetima na cestama te održavaju sigurnosni razmak između vozila. IZVANREDNI PROMETNI DOGAĐAJI: OPREZ! vozilo u kvaru na brzoj cesti Solin-Klis (DC1) u tunelu Klis-Kosa u smjeru Dugopolja - vozi se uz ograničenje brzine od 40 km/h vozila u kvaru na Krčkom mostu (DC102) u smjeru kopna - vozi se otežano A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dub…"
+  "updated": "1.1.2027. 19:45",
+  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Na cestama u gorju i duž Jadranske magistrale (DC8) veća je opasnost od odrona. Zbog vjetra zabrane su za pojedine skupine vozila na državnim cestama u Lici ( opširnije u izvješću ). Pozivamo vozače da brzinu i način vožnje prilagode uvjetima na cestama, pripaze na sigurnosni razmak između vozila te zbog najavljenog snijega ne kreću na put bez zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: prometna nesreća na autocesti A3 na 187+000 km između čvora Nova Gradiška i čvora Lužani u smjeru Lipovca, vozi se uz ograničenje brzine A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smj…"
  },
  {
   "title": "Granični prijelazi",
-  "updated": "1.1.2027. 12:47",
-  "text": "Od 1. siječnja, prekinut je promet preko graničnog prijelaza Kordunski Ljeskovac-Tržačka Raštela, zbog tehničkog kvara. Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na s…"
+  "updated": "1.1.2027. 17:49",
+  "text": "Od 21. prosinca u 15:00 sati granični prijelaz Gunja (HR) - Brčko (BiH) otvoren je za promet vozilima do 3,5t, bicikliste i pješake. Granični prijelaz Stara Gradiška (HR) i Gradiška (BiH) otvoren je za osobna vozila i teretna vozila koja ne podliježu carinskom pregledu i teretna vozila čija ukupna masa ne prelazi 20 tona. Sva vozila koja podliježu carinskom pregledu upućuju se na granični prijelaz Gornji Varoš. Od 19. svibnja otvoren je granični prijelaz Gornji Varoš (HR)-Gradiška (BiH). Novi sustav ulaska/izlaska (Entry/Exit System - EES) Europske unije primjenjuje se na svim međunarodnim graničnim prijelazima, kao i na onim pograničnim prijelazima koji su temeljem Ugovora između Republike …"
  },
  {
   "title": "Pomorski promet",
-  "updated": "1.1.2027. 12:32",
-  "text": "U prekidu je katamaranska linija Pula–Zadar–Pula. Izmjene u redu plovidbe: 01. siječnja 2027. godine trajekt će iz luke Rogač za luku Split isploviti u 10:00 sati (umjesto u 07:00 sati) te iz luke Split u 11:15 sati (umjesto u 08:30 sati) Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske linije (redovi plovidbe s cjenicima za 2026. godinu) https://agencija-zolpp.hr/linije / Prema Uredbi o izmjenama Uredbe o graničnim prijelazima Republike Hrvatske od 2. siječnja 2023. »Stalni granični prijelazi za međunarodni promet putnika i roba u pomorskom prometu su: Rijeka, Ploče, Zadar, Šibenik, Split, Dubrovnik i Raša-Bršica, …"
+  "updated": "1.1.2027. 18:39",
+  "text": "U prekidu su katamaranske linije: Pula–Zadar–Pula, Novalja-Rab-Rijeka, Ubli-Korčula-Dubrovnik i Ubli-Vela Luka-Hvar-Split . Izmjene u redu plovidbe: brodska linija 505 Vodice - Prvić Šepurine - Zlarin - Šibenik s polaskom iz luke Vodice 2. siječnja u 04:35 sati otkazana je. Uspostavit će se s polaskom iz luke Šibenik u 05:50 sati. brod Proversa na liniji br. 9608 Korčula-Prigradica-Hvar i obratno danas dana 01.01.2027 sa polaskom iz Splita u 16:00 sati neće pristati u luku Hvar zbog nepovoljnih vremenskih uvjeta i svoje putovanje nastavlja direktno za luku Korčula Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske lin…"
  },
  {
   "title": "Željeznički promet",
-  "updated": "1.1.2027. 12:32",
+  "updated": "1.1.2027. 17:50",
   "text": "Stanje u željezničkom putničkom prometu Danas, 31. prosinca 2026. putnike prevoze autobusi umjesto vlakova: - 4802 Rijeka 10.30 – Permani 11.19 - 4803 Permani 11.27 – Rijeka 12.17 - 4804 Rijeka 12.23 – Permani 12.57 - 4805 Permani 13.05 – Rijeka 13.39 - 4806 Rijeka 14.40 – Permani 15.14 - 4807 Permani 15.22 – Rijeka 15.56 - 6617 Nova Kapela-Batrina 18.44 – Velika 19.51 - 6618 Velika 20.44 – Nova Kapela-Batrina 22.15 Od 14. do 31. prosinca, osim vikendom i blagdanom, autobusom će biti prevezeni putnici vlaka 5829 Perković 13.26 – Šibenik 13.56. Dana 31. prosinca 2026. te 4., 5., 7., i 8. siječnja 2027. putnici vlaka 5201 Sunja 15.15 – Novska 16.05 bit će prevezeni zamjenskim autobusom. Između…"
  },
  {
   "title": "Ograničenja za teretna vozila",
-  "updated": "1.1.2027. 12:32",
+  "updated": "1.1.2027. 14:46",
   "text": "NAREDBU O OGRANIČENJU PROMETA NA CESTAMA I. Ograničava se promet teretnim automobilima s ili bez prikolice čija najveća dopuštena masa prelazi 7,5 tona, vozilima koja su sama ili s priključnim vozilima dulja od 14 m (u daljnjem tekstu: teretni automobili), traktorima, zaprežnim vozilima, radnim vozilima i drugim strojevima te vozilima koji se na ravnoj cesti ne mogu kretati brzinom većom od 40 km/sat i vozilima za osposobljavanje kandidata za vozače (kada se obavlja obuka iz nastavnog predmeta upravljanje vozilom), na državnim trajektnim lukama Split i Zadar te na sljedećim državnim cestama: 1. na dijelu državne ceste D8, na relaciji: raskrižje s D40 (čvor Bakar) – Zadar – Split – granični p…"
  },
  {
