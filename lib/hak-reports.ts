@@ -3,8 +3,8 @@ export interface HakReport { title: string; updated: string; text: string }
 export const HAK_REPORTS: HakReport[] = [
  {
   "title": "Prohodnost cesta",
-  "updated": "1.1.2027. 19:45",
-  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Na cestama u gorju i duž Jadranske magistrale (DC8) veća je opasnost od odrona. Zbog vjetra zabrane su za pojedine skupine vozila na državnim cestama u Lici ( opširnije u izvješću ). Pozivamo vozače da brzinu i način vožnje prilagode uvjetima na cestama, pripaze na sigurnosni razmak između vozila te zbog najavljenog snijega ne kreću na put bez zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: prometna nesreća na autocesti A3 na 187+000 km između čvora Nova Gradiška i čvora Lužani u smjeru Lipovca, vozi se uz ograničenje brzine A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni krak čvora Split iz smjera Dubrovnika u smj…"
+  "updated": "1.1.2027. 23:17",
+  "text": "Kolnici su mjestimice mokri ili samo vlažni i skliski. Na cestama u gorju i duž Jadranske magistrale (DC8) veća je opasnost od odrona. Zbog vjetra zabrane su za pojedine skupine vozila na državnim cestama u Lici ( opširnije u izvješću ). Pozivamo vozače da brzinu i način vožnje prilagode uvjetima na cestama, pripaze na sigurnosni razmak između vozila te zbog najavljenog snijega ne kreću na put bez zimske opreme. IZVANREDNI PROMETNI DOGAĐAJI: prometna nesreća na autocesti A3 na 62+000 km između čvora Ivanić Grad i čvora Rugvica u smjeru Bregane. Promet se vodi po dvije prometne trake uz ograničenje brzine od 60 km/h A1 Zagreb-Split-Dubrovnik zbog radova do 11. siječnja zatvoren je izlazni kra…"
  },
  {
   "title": "Granični prijelazi",
@@ -13,8 +13,8 @@ export const HAK_REPORTS: HakReport[] = [
  },
  {
   "title": "Pomorski promet",
-  "updated": "1.1.2027. 18:39",
-  "text": "U prekidu su katamaranske linije: Pula–Zadar–Pula, Novalja-Rab-Rijeka, Ubli-Korčula-Dubrovnik i Ubli-Vela Luka-Hvar-Split . Izmjene u redu plovidbe: brodska linija 505 Vodice - Prvić Šepurine - Zlarin - Šibenik s polaskom iz luke Vodice 2. siječnja u 04:35 sati otkazana je. Uspostavit će se s polaskom iz luke Šibenik u 05:50 sati. brod Proversa na liniji br. 9608 Korčula-Prigradica-Hvar i obratno danas dana 01.01.2027 sa polaskom iz Splita u 16:00 sati neće pristati u luku Hvar zbog nepovoljnih vremenskih uvjeta i svoje putovanje nastavlja direktno za luku Korčula Jadrolinijin red plovidbe za 2026. godinu https://www.jadrolinija.hr/hr/p utovanja . Državne trajektne, brodske i brzobrodske lin…"
+  "updated": "1.1.2027. 21:29",
+  "text": "Zbog nepovoljnih vremenskih uvjeta u prekidu su: - trajektna linija: Lopar-Valbiska - katamaranske linije: Pula–Zadar–Pula, Novalja-Rab-Rijeka, Ubli-Korčula-Dubrovnik i Ubli-Vela Luka-Hvar-Split . Izmjene u redu plovidbe: brodska linija 505 Vodice - Prvić Šepurine - Zlarin - Šibenik s polaskom iz luke Vodice 2. siječnja u 04:35 sati otkazana je. Uspostavit će se s polaskom iz luke Šibenik u 05:50 sati. brod Proversa na liniji br. 9608 Korčula-Prigradica-Hvar i obratno danas dana 01.01.2027 sa polaskom iz Splita u 16:00 sati neće pristati u luku Hvar zbog nepovoljnih vremenskih uvjeta i svoje putovanje nastavlja direktno za luku Korčula Jadrolinijin red plovidbe za 2026. godinu https://www.ja…"
  },
  {
   "title": "Željeznički promet",

@@ -3,8 +3,8 @@
 export interface HakWait { id: string; name: string; ulazMin: number | null; izlazMin: number | null; ulazTxt: string; izlazTxt: string; truckUlazMin: number | null; truckIzlazMin: number | null; truckUlazTxt: string; truckIzlazTxt: string; level: string; waitMinutes: number | null; ulazTs: string; izlazTs: string; ulazTsISO: string; izlazTsISO: string; ts: string; tsISO: string }
 export const HAK_WAITS: HakWait[] = [
  {
-  "id": "ba-gradiska",
-  "name": "Gornji Varoš (Gradiška (novi most))",
+  "id": "ba-velika-kladusa",
+  "name": "Maljevac (Velika Kladuša)",
   "ulazMin": 30,
   "izlazMin": null,
   "ulazTxt": "do 30 min.",
@@ -15,51 +15,11 @@ export const HAK_WAITS: HakWait[] = [
   "truckIzlazTxt": "-",
   "level": "low",
   "waitMinutes": 30,
-  "ulazTs": "1.1.2027. 18:00:37",
+  "ulazTs": "1.1.2027. 21:06:02",
   "izlazTs": "Nema podataka",
-  "ulazTsISO": "2027-01-01T18:00:37+02:00",
+  "ulazTsISO": "2027-01-01T21:06:02+02:00",
   "izlazTsISO": "",
-  "ts": "1.1.2027. 18:00:37",
-  "tsISO": "2027-01-01T18:00:37+02:00"
- },
- {
-  "id": "ba-izacic",
-  "name": "Ličko Petrovo Selo (Izačić)",
-  "ulazMin": 60,
-  "izlazMin": null,
-  "ulazTxt": "1 h",
-  "izlazTxt": "-",
-  "truckUlazMin": null,
-  "truckIzlazMin": null,
-  "truckUlazTxt": "-",
-  "truckIzlazTxt": "-",
-  "level": "moderate",
-  "waitMinutes": 60,
-  "ulazTs": "1.1.2027. 18:35:28",
-  "izlazTs": "Nema podataka",
-  "ulazTsISO": "2027-01-01T18:35:28+02:00",
-  "izlazTsISO": "",
-  "ts": "1.1.2027. 18:35:28",
-  "tsISO": "2027-01-01T18:35:28+02:00"
- },
- {
-  "id": "hr-bajakovo",
-  "name": "Bajakovo (Batrovci)",
-  "ulazMin": 60,
-  "izlazMin": 30,
-  "ulazTxt": "1 h",
-  "izlazTxt": "do 30 min.",
-  "truckUlazMin": null,
-  "truckIzlazMin": null,
-  "truckUlazTxt": "-",
-  "truckIzlazTxt": "-",
-  "level": "moderate",
-  "waitMinutes": 60,
-  "ulazTs": "1.1.2027. 17:41:06",
-  "izlazTs": "1.1.2027. 17:32:09",
-  "ulazTsISO": "2027-01-01T17:41:06+02:00",
-  "izlazTsISO": "2027-01-01T17:32:09+02:00",
-  "ts": "1.1.2027. 17:41:06",
-  "tsISO": "2027-01-01T17:41:06+02:00"
+  "ts": "1.1.2027. 21:06:02",
+  "tsISO": "2027-01-01T21:06:02+02:00"
  }
 ];
